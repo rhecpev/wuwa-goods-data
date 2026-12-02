@@ -224,8 +224,8 @@
     "goodsChara": "몬스터",
     "goodsCategory": "인형키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/1.0버전_버전_2024-07-04/goods/몬스터_인형키링_49위안_거북이.webp",
-    "goodsMemo": "거북이"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/1.0버전_버전_2024-07-04/goods/몬스터_인형키링_49위안_타입1.webp",
+    "goodsMemo": "타입1"
   },
   {
     "goodsId": 0,
@@ -236,8 +236,8 @@
     "goodsChara": "몬스터",
     "goodsCategory": "인형키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/1.0버전_버전_2024-07-04/goods/몬스터_인형키링_49위안_꾹꾹복어.webp",
-    "goodsMemo": "꾹꾹복어"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/1.0버전_버전_2024-07-04/goods/몬스터_인형키링_49위안_타입2.webp",
+    "goodsMemo": "타입2"
   },
   {
     "goodsId": 0,
@@ -3560,8 +3560,8 @@
     "goodsChara": "남랑자",
     "goodsCategory": "피규어",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.0버전_버전_2025-02-21/goods/남랑자_피규어_88위안_욕조견.webp",
-    "goodsMemo": "욕조견"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.0버전_버전_2025-02-21/goods/남랑자_피규어_88위안_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -3836,8 +3836,8 @@
     "goodsChara": "여랑자",
     "goodsCategory": "피규어",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.0버전_버전_2025-02-21/goods/여랑자_피규어_88위안_욕조견.webp",
-    "goodsMemo": "욕조견"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.0버전_버전_2025-02-21/goods/여랑자_피규어_88위안_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -7504,11 +7504,11 @@
     "goodsUid": 611,
     "goodsReleaseDate": "2025-07-11",
     "goodsSeries": "2.4버전",
-    "goodsPrice": "신권의검",
+    "goodsPrice": "타입1",
     "goodsChara": "카르티시아",
     "goodsCategory": "목걸이",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_목걸이_신권의검_목걸이세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_목걸이_타입1_목걸이세트.webp",
     "goodsMemo": "목걸이세트"
   },
   {
@@ -7516,11 +7516,11 @@
     "goodsUid": 612,
     "goodsReleaseDate": "2025-07-11",
     "goodsSeries": "2.4버전",
-    "goodsPrice": "인권의검",
+    "goodsPrice": "타입2",
     "goodsChara": "카르티시아",
     "goodsCategory": "목걸이",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_목걸이_인권의검_목걸이세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_목걸이_타입2_목걸이세트.webp",
     "goodsMemo": "목걸이세트"
   },
   {
@@ -8732,8 +8732,8 @@
     "goodsChara": "플로로",
     "goodsCategory": "레이저티켓",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_레이저티켓_구성품_피안의멜로디세트.webp",
-    "goodsMemo": "피안의멜로디세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_레이저티켓_구성품_플로로테마세트2.webp",
+    "goodsMemo": "플로로테마세트2"
   },
   {
     "goodsId": 0,
@@ -8816,8 +8816,8 @@
     "goodsChara": "플로로",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_세트_65위안_피안의멜로디세트.webp",
-    "goodsMemo": "피안의멜로디세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_세트_65위안_플로로테마세트2.webp",
+    "goodsMemo": "플로로테마세트2"
   },
   {
     "goodsId": 0,
@@ -9056,8 +9056,8 @@
     "goodsChara": "플로로",
     "goodsCategory": "책갈피",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_책갈피_타입1_피안의멜로디세트.webp",
-    "goodsMemo": "피안의멜로디세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_책갈피_타입1_플로로테마세트2.webp",
+    "goodsMemo": "플로로테마세트2"
   },
   {
     "goodsId": 0,
@@ -9068,8 +9068,8 @@
     "goodsChara": "플로로",
     "goodsCategory": "책갈피",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_책갈피_타입2_피안의멜로디세트.webp",
-    "goodsMemo": "피안의멜로디세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_책갈피_타입2_플로로테마세트2.webp",
+    "goodsMemo": "플로로테마세트2"
   },
   {
     "goodsId": 0,
@@ -9080,8 +9080,8 @@
     "goodsChara": "플로로",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_카드_구성품_피안의멜로디세트.webp",
-    "goodsMemo": "피안의멜로디세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_카드_구성품_플로로테마세트2.webp",
+    "goodsMemo": "플로로테마세트2"
   },
   {
     "goodsId": 0,
@@ -9140,8 +9140,8 @@
     "goodsChara": "플로로",
     "goodsCategory": "캔뱃지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_캔뱃지_구성품_피안의멜로디세트.webp",
-    "goodsMemo": "피안의멜로디세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.5버전_버전_2025-08-22/goods/플로로_캔뱃지_구성품_플로로테마세트2.webp",
+    "goodsMemo": "플로로테마세트2"
   },
   {
     "goodsId": 0,
@@ -9212,8 +9212,8 @@
     "goodsChara": "아우구스타",
     "goodsCategory": "디퓨저카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_디퓨저카드_구성품_아우구스타온트렌드세트.webp",
-    "goodsMemo": "아우구스타온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_디퓨저카드_구성품_아우구스타세트.webp",
+    "goodsMemo": "아우구스타세트"
   },
   {
     "goodsId": 0,
@@ -9272,8 +9272,8 @@
     "goodsChara": "아우구스타",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_세트_35위안_아우구스타온트렌드세트.webp",
-    "goodsMemo": "아우구스타온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_세트_35위안_아우구스타세트.webp",
+    "goodsMemo": "아우구스타세트"
   },
   {
     "goodsId": 0,
@@ -9464,8 +9464,8 @@
     "goodsChara": "아우구스타",
     "goodsCategory": "캔뱃지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_캔뱃지_구성품_아우구스타온트렌드세트.webp",
-    "goodsMemo": "아우구스타온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_캔뱃지_구성품_아우구스타세트.webp",
+    "goodsMemo": "아우구스타세트"
   },
   {
     "goodsId": 0,
@@ -9560,8 +9560,8 @@
     "goodsChara": "아우구스타",
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_포토카드_구성품_아우구스타온트렌드세트.webp",
-    "goodsMemo": "아우구스타온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/아우구스타_포토카드_구성품_아우구스타세트.webp",
+    "goodsMemo": "아우구스타세트"
   },
   {
     "goodsId": 0,
@@ -9596,8 +9596,8 @@
     "goodsChara": "유노",
     "goodsCategory": "디퓨저카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_디퓨저카드_구성품_유노온트렌드세트.webp",
-    "goodsMemo": "유노온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_디퓨저카드_구성품_유노세트.webp",
+    "goodsMemo": "유노세트"
   },
   {
     "goodsId": 0,
@@ -9680,8 +9680,8 @@
     "goodsChara": "유노",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_세트_35위안_유노온트렌드세트.webp",
-    "goodsMemo": "유노온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_세트_35위안_유노세트.webp",
+    "goodsMemo": "유노세트"
   },
   {
     "goodsId": 0,
@@ -9908,8 +9908,8 @@
     "goodsChara": "유노",
     "goodsCategory": "캔뱃지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_캔뱃지_구성품_유노온트렌드세트.webp",
-    "goodsMemo": "유노온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_캔뱃지_구성품_유노세트.webp",
+    "goodsMemo": "유노세트"
   },
   {
     "goodsId": 0,
@@ -10016,8 +10016,8 @@
     "goodsChara": "유노",
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_포토카드_구성품_유노온트렌드세트.webp",
-    "goodsMemo": "유노온트렌드세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/유노_포토카드_구성품_유노세트.webp",
+    "goodsMemo": "유노세트"
   },
   {
     "goodsId": 0,
@@ -37460,8 +37460,8 @@
     "goodsChara": "시그리카",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.2버전_버전_2026-04-29/goods/시그리카_세트_32위안_봄날의날개세트.webp",
-    "goodsMemo": "봄날의날개세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.2버전_버전_2026-04-29/goods/시그리카_세트_32위안_시그리카세트2.webp",
+    "goodsMemo": "시그리카세트2"
   },
   {
     "goodsId": 0,
@@ -37616,8 +37616,8 @@
     "goodsChara": "시그리카",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.2버전_버전_2026-04-29/goods/시그리카_키링_구성품_봄날의날개세트.webp",
-    "goodsMemo": "봄날의날개세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.2버전_버전_2026-04-29/goods/시그리카_키링_구성품_시그리카세트2.webp",
+    "goodsMemo": "시그리카세트2"
   },
   {
     "goodsId": 0,
@@ -37640,8 +37640,8 @@
     "goodsChara": "시그리카",
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.2버전_버전_2026-04-29/goods/시그리카_포토카드_구성품_봄날의날개세트.webp",
-    "goodsMemo": "봄날의날개세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.2버전_버전_2026-04-29/goods/시그리카_포토카드_구성품_시그리카세트2.webp",
+    "goodsMemo": "시그리카세트2"
   },
   {
     "goodsId": 0,
