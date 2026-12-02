@@ -793,7 +793,7 @@ SNS | SNS | SNS | SNS
 바람의가호 | Wind's Blessing | 風の加護 | 风之加护
 봄날의날개 | Wings of Spring | 春の翼 | 春日之翼
 피안의멜로디 | Melody of the Other Shore | 彼岸のメロディ | 彼岸的旋律
-조수와뭇별 | Tides and Stars | 潮と星々 | 潮汐与群星
+조수와뭇별 | Tides and Stars | 潮音と群星 | 潮声与群星
 여별 | Hsin | 心 | 心
 현령 | Xuanling | 玄翎 | 玄翎
 에미메스 | Aemeath | エイメス | 爱弥斯
