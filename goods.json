@@ -10136,8 +10136,8 @@
     "goodsChara": "파수인",
     "goodsCategory": "인형",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/파수인_인형_구성품_파우인인형세트.webp",
-    "goodsMemo": "파우인인형세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.6버전_버전_2025-09-30/goods/파수인_인형_구성품_파수인인형세트.webp",
+    "goodsMemo": "파수인인형세트"
   },
   {
     "goodsId": 0,
@@ -29740,48 +29740,48 @@
     "goodsUid": 2404,
     "goodsReleaseDate": "2026-07-31",
     "goodsSeries": "2026chinajoy",
-    "goodsPrice": "행사참여",
+    "goodsPrice": "증정품",
     "goodsChara": "치사",
     "goodsCategory": "자석",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_자석_행사참여_증정픔.webp",
-    "goodsMemo": "증정픔"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_자석_증정품_증정품.webp",
+    "goodsMemo": "증정품"
   },
   {
     "goodsId": 0,
     "goodsUid": 2405,
     "goodsReleaseDate": "2026-07-31",
     "goodsSeries": "2026chinajoy",
-    "goodsPrice": "행사참여",
+    "goodsPrice": "증정품",
     "goodsChara": "치사",
     "goodsCategory": "캔뱃지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_캔뱃지_행사참여_증정픔.webp",
-    "goodsMemo": "증정픔"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_캔뱃지_증정품_증정품.webp",
+    "goodsMemo": "증정품"
   },
   {
     "goodsId": 0,
     "goodsUid": 2406,
     "goodsReleaseDate": "2026-07-31",
     "goodsSeries": "2026chinajoy",
-    "goodsPrice": "행사참여",
+    "goodsPrice": "증정품",
     "goodsChara": "치사",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_쿠션_행사참여_증정픔.webp",
-    "goodsMemo": "증정픔"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_쿠션_증정품_증정품.webp",
+    "goodsMemo": "증정품"
   },
   {
     "goodsId": 0,
     "goodsUid": 2407,
     "goodsReleaseDate": "2026-07-31",
     "goodsSeries": "2026chinajoy",
-    "goodsPrice": "행사참여",
+    "goodsPrice": "증정품",
     "goodsChara": "치사",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_키링_행사참여_증정픔.webp",
-    "goodsMemo": "증정픔"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026chinajoy_중국_2026-07-31/goods/치사_키링_증정품_증정품.webp",
+    "goodsMemo": "증정품"
   },
   {
     "goodsId": 0,
@@ -41164,12 +41164,12 @@
     "goodsUid": 3348,
     "goodsReleaseDate": "2026-10-01",
     "goodsSeries": "3.5 샤오홍슈",
-    "goodsPrice": "사은푼",
+    "goodsPrice": "사은품",
     "goodsChara": "수수",
     "goodsCategory": "책갈피",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.5 샤오홍슈_중국_2026-10-01/goods/수수_책갈피_사은푼_사은푼.webp",
-    "goodsMemo": "사은푼"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.5 샤오홍슈_중국_2026-10-01/goods/수수_책갈피_사은품_사은품.webp",
+    "goodsMemo": "사은품"
   },
   {
     "goodsId": 0,
@@ -46012,11 +46012,11 @@
     "goodsUid": 3586,
     "goodsReleaseDate": "2024-07-12",
     "goodsSeries": "BilibiliWorld2024",
-    "goodsPrice": "월컴세트",
+    "goodsPrice": "웰컴세트",
     "goodsChara": "금희,장리,산화",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/BilibiliWorld2024_중국_2024-07-12/goods/금희,장리,산화_세트_월컴세트_세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/BilibiliWorld2024_중국_2024-07-12/goods/금희,장리,산화_세트_웰컴세트_세트.webp",
     "goodsMemo": "세트"
   },
   {
