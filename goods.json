@@ -16528,12 +16528,12 @@
     "goodsUid": 1363,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프",
+    "goodsPrice": "증정품",
     "goodsChara": "남랑자,여랑자",
     "goodsCategory": "리딤코드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/남랑자,여랑자_리딤코드_스탬프_바이크.webp",
-    "goodsMemo": "바이크"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/남랑자,여랑자_리딤코드_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -16729,26 +16729,26 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 1380,
+    "goodsUid": 1381,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "2차",
+    "goodsPrice": "타입1",
     "goodsChara": "린네",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/린네_클립_2차_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/린네_클립_타입1_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
     "goodsId": 0,
-    "goodsUid": 1381,
+    "goodsUid": 1380,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프",
+    "goodsPrice": "타입2",
     "goodsChara": "린네",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/린네_클립_스탬프_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/린네_클립_타입2_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
@@ -16984,11 +16984,11 @@
     "goodsUid": 1401,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프1차",
+    "goodsPrice": "행사참여",
     "goodsChara": "유노,페비,치사,린네",
     "goodsCategory": "콜렉터북",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_콜렉터북_스탬프1차_띠부씰전용.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_콜렉터북_행사참여_띠부씰전용.webp",
     "goodsMemo": "띠부씰전용"
   },
   {
@@ -16996,36 +16996,36 @@
     "goodsUid": 1402,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프1차",
+    "goodsPrice": "행사참여",
     "goodsChara": "유노,페비,치사,린네",
     "goodsCategory": "콜렉터북",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_콜렉터북_스탬프1차_포토카드전용.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_콜렉터북_행사참여_포토카드전용.webp",
     "goodsMemo": "포토카드전용"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 1403,
-    "goodsReleaseDate": "2025-12-31",
-    "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프1차",
-    "goodsChara": "유노,페비,치사,린네",
-    "goodsCategory": "키캡",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_키캡_스탬프1차_SD.webp",
-    "goodsMemo": "SD"
   },
   {
     "goodsId": 0,
     "goodsUid": 1404,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프2차",
+    "goodsPrice": "증정품",
     "goodsChara": "유노,페비,치사,린네",
     "goodsCategory": "키캡",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_키캡_스탬프2차_LD.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_키캡_증정품_LD.webp",
     "goodsMemo": "LD"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 1403,
+    "goodsReleaseDate": "2025-12-31",
+    "goodsSeries": "2025 GS25",
+    "goodsPrice": "증정품",
+    "goodsChara": "유노,페비,치사,린네",
+    "goodsCategory": "키캡",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노,페비,치사,린네_키캡_증정품_SD.webp",
+    "goodsMemo": "SD"
   },
   {
     "goodsId": 0,
@@ -17113,26 +17113,26 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 1412,
+    "goodsUid": 1413,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "2차",
+    "goodsPrice": "타입1",
     "goodsChara": "유노",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노_클립_2차_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노_클립_타입1_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
     "goodsId": 0,
-    "goodsUid": 1413,
+    "goodsUid": 1412,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프",
+    "goodsPrice": "타입2",
     "goodsChara": "유노",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노_클립_스탬프_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/유노_클립_타입2_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
@@ -17377,26 +17377,26 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 1434,
+    "goodsUid": 1435,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "2차",
+    "goodsPrice": "타입1",
     "goodsChara": "치사",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/치사_클립_2차_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/치사_클립_타입1_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
     "goodsId": 0,
-    "goodsUid": 1435,
+    "goodsUid": 1434,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프",
+    "goodsPrice": "타입2",
     "goodsChara": "치사",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/치사_클립_스탬프_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/치사_클립_타입2_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
@@ -17773,26 +17773,26 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 1467,
+    "goodsUid": 1468,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "2차",
+    "goodsPrice": "타입1",
     "goodsChara": "페비",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/페비_클립_2차_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/페비_클립_타입1_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
     "goodsId": 0,
-    "goodsUid": 1468,
+    "goodsUid": 1467,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "2025 GS25",
-    "goodsPrice": "스탬프",
+    "goodsPrice": "타입2",
     "goodsChara": "페비",
     "goodsCategory": "클립",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/페비_클립_스탬프_랜덤.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/goods/페비_클립_타입2_랜덤.webp",
     "goodsMemo": "랜덤"
   },
   {
@@ -43828,11 +43828,11 @@
     "goodsUid": 7806,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "10",
+    "goodsPrice": "타입10",
     "goodsChara": "경연",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_10_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_타입10_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -43840,11 +43840,11 @@
     "goodsUid": 7807,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "6",
+    "goodsPrice": "타입6",
     "goodsChara": "경연",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_6_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_타입6_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -43852,11 +43852,11 @@
     "goodsUid": 7808,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "7",
+    "goodsPrice": "타입7",
     "goodsChara": "경연",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_7_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_타입7_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -43864,11 +43864,11 @@
     "goodsUid": 7809,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "8",
+    "goodsPrice": "타입8",
     "goodsChara": "경연",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_8_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_타입8_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -43876,11 +43876,11 @@
     "goodsUid": 7810,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "9",
+    "goodsPrice": "타입9",
     "goodsChara": "경연",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_9_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/경연_엽서_타입9_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -43924,11 +43924,11 @@
     "goodsUid": 7812,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "1",
+    "goodsPrice": "타입1",
     "goodsChara": "남랑자,여랑자,쇄명,여우의 별자리",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/남랑자,여랑자,쇄명,여우의 별자리_엽서_1_C세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/남랑자,여랑자,쇄명,여우의 별자리_엽서_타입1_C세트.webp",
     "goodsMemo": "C세트"
   },
   {
@@ -43960,11 +43960,11 @@
     "goodsUid": 7814,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "1",
+    "goodsPrice": "타입1",
     "goodsChara": "남랑자,여랑자,청초,경연",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/남랑자,여랑자,청초,경연_엽서_1_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/남랑자,여랑자,청초,경연_엽서_타입1_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -44416,11 +44416,11 @@
     "goodsUid": 7815,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "10",
+    "goodsPrice": "타입10",
     "goodsChara": "쇄명",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_10_C세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_타입10_C세트.webp",
     "goodsMemo": "C세트"
   },
   {
@@ -44428,11 +44428,11 @@
     "goodsUid": 7816,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "7",
+    "goodsPrice": "타입7",
     "goodsChara": "쇄명",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_7_C세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_타입7_C세트.webp",
     "goodsMemo": "C세트"
   },
   {
@@ -44440,11 +44440,11 @@
     "goodsUid": 7817,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "8",
+    "goodsPrice": "타입8",
     "goodsChara": "쇄명",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_8_C세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_타입8_C세트.webp",
     "goodsMemo": "C세트"
   },
   {
@@ -44452,11 +44452,11 @@
     "goodsUid": 7818,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "9",
+    "goodsPrice": "타입9",
     "goodsChara": "쇄명",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_9_C세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/쇄명_엽서_타입9_C세트.webp",
     "goodsMemo": "C세트"
   },
   {
@@ -44644,11 +44644,11 @@
     "goodsUid": 7820,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "1",
+    "goodsPrice": "타입1",
     "goodsChara": "수수,양양현령,여우의 별자리,남랑자,여랑자,청초,경연",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수,양양현령,여우의 별자리,남랑자,여랑자,청초,경연_엽서_1_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수,양양현령,여우의 별자리,남랑자,여랑자,청초,경연_엽서_타입1_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44716,11 +44716,11 @@
     "goodsUid": 7821,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "6",
+    "goodsPrice": "타입6",
     "goodsChara": "수수",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수_엽서_6_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수_엽서_타입6_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44728,11 +44728,11 @@
     "goodsUid": 7822,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "7",
+    "goodsPrice": "타입7",
     "goodsChara": "수수",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수_엽서_7_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수_엽서_타입7_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44740,11 +44740,11 @@
     "goodsUid": 7823,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "8",
+    "goodsPrice": "타입8",
     "goodsChara": "수수",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수_엽서_8_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/수수_엽서_타입8_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44776,11 +44776,11 @@
     "goodsUid": 7824,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "10",
+    "goodsPrice": "타입10",
     "goodsChara": "양양현령,수수",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령,수수_엽서_10_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령,수수_엽서_타입10_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44788,11 +44788,11 @@
     "goodsUid": 7825,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "5",
+    "goodsPrice": "타입5",
     "goodsChara": "양양현령,수수",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령,수수_엽서_5_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령,수수_엽서_타입5_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44800,11 +44800,11 @@
     "goodsUid": 7826,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "9",
+    "goodsPrice": "타입9",
     "goodsChara": "양양현령,수수",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령,수수_엽서_9_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령,수수_엽서_타입9_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44872,11 +44872,11 @@
     "goodsUid": 7827,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "2",
+    "goodsPrice": "타입2",
     "goodsChara": "양양현령",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령_엽서_2_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령_엽서_타입2_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44884,11 +44884,11 @@
     "goodsUid": 7828,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "3",
+    "goodsPrice": "타입3",
     "goodsChara": "양양현령",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령_엽서_3_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령_엽서_타입3_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -44896,11 +44896,11 @@
     "goodsUid": 7829,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "4",
+    "goodsPrice": "타입4",
     "goodsChara": "양양현령",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령_엽서_4_A세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/양양현령_엽서_타입4_A세트.webp",
     "goodsMemo": "A세트"
   },
   {
@@ -45181,66 +45181,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 7830,
-    "goodsReleaseDate": "2026-11-11",
-    "goodsSeries": "3.7버전",
-    "goodsPrice": "2",
-    "goodsChara": "여우의 별자리",
-    "goodsCategory": "엽서",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_2_C세트.webp",
-    "goodsMemo": "C세트"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 7831,
-    "goodsReleaseDate": "2026-11-11",
-    "goodsSeries": "3.7버전",
-    "goodsPrice": "3",
-    "goodsChara": "여우의 별자리",
-    "goodsCategory": "엽서",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_3_C세트.webp",
-    "goodsMemo": "C세트"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 7832,
-    "goodsReleaseDate": "2026-11-11",
-    "goodsSeries": "3.7버전",
-    "goodsPrice": "4",
-    "goodsChara": "여우의 별자리",
-    "goodsCategory": "엽서",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_4_C세트.webp",
-    "goodsMemo": "C세트"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 7833,
-    "goodsReleaseDate": "2026-11-11",
-    "goodsSeries": "3.7버전",
-    "goodsPrice": "5",
-    "goodsChara": "여우의 별자리",
-    "goodsCategory": "엽서",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_5_C세트.webp",
-    "goodsMemo": "C세트"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 7834,
-    "goodsReleaseDate": "2026-11-11",
-    "goodsSeries": "3.7버전",
-    "goodsPrice": "6",
-    "goodsChara": "여우의 별자리",
-    "goodsCategory": "엽서",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_6_C세트.webp",
-    "goodsMemo": "C세트"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 7762,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
@@ -45250,6 +45190,66 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_구성품_여별아크릴스탠드세트.webp",
     "goodsMemo": "여별아크릴스탠드세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 7830,
+    "goodsReleaseDate": "2026-11-11",
+    "goodsSeries": "3.7버전",
+    "goodsPrice": "타입2",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_타입2_C세트.webp",
+    "goodsMemo": "C세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 7831,
+    "goodsReleaseDate": "2026-11-11",
+    "goodsSeries": "3.7버전",
+    "goodsPrice": "타입3",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_타입3_C세트.webp",
+    "goodsMemo": "C세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 7832,
+    "goodsReleaseDate": "2026-11-11",
+    "goodsSeries": "3.7버전",
+    "goodsPrice": "타입4",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_타입4_C세트.webp",
+    "goodsMemo": "C세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 7833,
+    "goodsReleaseDate": "2026-11-11",
+    "goodsSeries": "3.7버전",
+    "goodsPrice": "타입5",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_타입5_C세트.webp",
+    "goodsMemo": "C세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 7834,
+    "goodsReleaseDate": "2026-11-11",
+    "goodsSeries": "3.7버전",
+    "goodsPrice": "타입6",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/여우의 별자리_엽서_타입6_C세트.webp",
+    "goodsMemo": "C세트"
   },
   {
     "goodsId": 0,
@@ -45544,11 +45544,11 @@
     "goodsUid": 7835,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "2",
+    "goodsPrice": "타입2",
     "goodsChara": "청초",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_2_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_타입2_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -45556,11 +45556,11 @@
     "goodsUid": 7836,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "3",
+    "goodsPrice": "타입3",
     "goodsChara": "청초",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_3_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_타입3_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -45568,11 +45568,11 @@
     "goodsUid": 7837,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "4",
+    "goodsPrice": "타입4",
     "goodsChara": "청초",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_4_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_타입4_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -45580,11 +45580,11 @@
     "goodsUid": 7838,
     "goodsReleaseDate": "2026-11-11",
     "goodsSeries": "3.7버전",
-    "goodsPrice": "5",
+    "goodsPrice": "타입5",
     "goodsChara": "청초",
     "goodsCategory": "엽서",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_5_B세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.7버전_버전_2026-11-11/goods/청초_엽서_타입5_B세트.webp",
     "goodsMemo": "B세트"
   },
   {
@@ -51292,11 +51292,11 @@
     "goodsUid": 4026,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "감심",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/감심_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/감심_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51316,11 +51316,11 @@
     "goodsUid": 4028,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "금희",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51340,11 +51340,11 @@
     "goodsUid": 4030,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "금희",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -51364,11 +51364,11 @@
     "goodsUid": 4032,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "금희",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51376,11 +51376,11 @@
     "goodsUid": 4033,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "금희",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -51388,11 +51388,11 @@
     "goodsUid": 4034,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "금희",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/금희_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -51400,11 +51400,11 @@
     "goodsUid": 4035,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "기염",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/기염_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/기염_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51436,11 +51436,11 @@
     "goodsUid": 4038,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "벨리나",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -51460,11 +51460,11 @@
     "goodsUid": 4040,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "벨리나",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51472,11 +51472,11 @@
     "goodsUid": 4041,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "벨리나",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -51484,11 +51484,11 @@
     "goodsUid": 4042,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "벨리나",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/벨리나_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -51496,11 +51496,11 @@
     "goodsUid": 4043,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "상리요",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/상리요_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/상리요_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51520,11 +51520,11 @@
     "goodsUid": 4045,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "580",
+    "goodsPrice": "580NT",
     "goodsChara": "설지",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_아크릴스탠드_580_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_아크릴스탠드_580NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51544,11 +51544,11 @@
     "goodsUid": 4047,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "설지",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51568,11 +51568,11 @@
     "goodsUid": 4049,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "설지",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -51592,11 +51592,11 @@
     "goodsUid": 4051,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "설지",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51604,11 +51604,11 @@
     "goodsUid": 4052,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "설지",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -51616,11 +51616,11 @@
     "goodsUid": 4053,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "설지",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/설지_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -51640,11 +51640,11 @@
     "goodsUid": 4055,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "580",
+    "goodsPrice": "580NT",
     "goodsChara": "앙코",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_아크릴스탠드_580_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_아크릴스탠드_580NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51664,11 +51664,11 @@
     "goodsUid": 4057,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "앙코",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51688,11 +51688,11 @@
     "goodsUid": 4059,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "앙코",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -51712,11 +51712,11 @@
     "goodsUid": 4061,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "앙코",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51724,11 +51724,11 @@
     "goodsUid": 4062,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "앙코",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -51736,11 +51736,11 @@
     "goodsUid": 4063,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "앙코",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/앙코_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -51760,11 +51760,11 @@
     "goodsUid": 4065,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "580",
+    "goodsPrice": "580NT",
     "goodsChara": "양양",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_아크릴스탠드_580_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_아크릴스탠드_580NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51784,11 +51784,11 @@
     "goodsUid": 4067,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "양양",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51808,11 +51808,11 @@
     "goodsUid": 4069,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "양양",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -51832,11 +51832,11 @@
     "goodsUid": 4071,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "양양",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51844,11 +51844,11 @@
     "goodsUid": 4072,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "양양",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -51856,11 +51856,11 @@
     "goodsUid": 4073,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "양양",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/양양_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -51916,11 +51916,11 @@
     "goodsUid": 4078,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "580",
+    "goodsPrice": "580NT",
     "goodsChara": "음림",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_아크릴스탠드_580_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_아크릴스탠드_580NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -51940,11 +51940,11 @@
     "goodsUid": 4080,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "음림",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -51964,11 +51964,11 @@
     "goodsUid": 4082,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "음림",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -51988,11 +51988,11 @@
     "goodsUid": 4084,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "음림",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -52000,11 +52000,11 @@
     "goodsUid": 4085,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "음림",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -52012,11 +52012,11 @@
     "goodsUid": 4086,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "음림",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/음림_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -52036,11 +52036,11 @@
     "goodsUid": 4088,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "장리",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -52060,11 +52060,11 @@
     "goodsUid": 4090,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "장리",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -52084,11 +52084,11 @@
     "goodsUid": 4092,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "장리",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -52096,11 +52096,11 @@
     "goodsUid": 4093,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "장리",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -52108,11 +52108,11 @@
     "goodsUid": 4094,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "장리",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/장리_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -52132,11 +52132,11 @@
     "goodsUid": 4096,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "300",
+    "goodsPrice": "300NT",
     "goodsChara": "절지",
     "goodsCategory": "카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_카드_300_3D.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_카드_300NT_3D.webp",
     "goodsMemo": "3D"
   },
   {
@@ -52156,11 +52156,11 @@
     "goodsUid": 4098,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "절지",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -52180,11 +52180,11 @@
     "goodsUid": 4100,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "절지",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -52192,11 +52192,11 @@
     "goodsUid": 4101,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "절지",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -52204,11 +52204,11 @@
     "goodsUid": 4102,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "절지",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/절지_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -52240,11 +52240,11 @@
     "goodsUid": 4105,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "치샤",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -52264,11 +52264,11 @@
     "goodsUid": 4107,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "치샤",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -52276,11 +52276,11 @@
     "goodsUid": 4108,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "치샤",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -52288,11 +52288,11 @@
     "goodsUid": 4109,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "치샤",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/치샤_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -52324,11 +52324,11 @@
     "goodsUid": 4112,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "250",
+    "goodsPrice": "250NT",
     "goodsChara": "카카루",
     "goodsCategory": "코스터",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_코스터_250_규조토.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_코스터_250NT_규조토.webp",
     "goodsMemo": "규조토"
   },
   {
@@ -52348,11 +52348,11 @@
     "goodsUid": 4114,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "800",
+    "goodsPrice": "800NT",
     "goodsChara": "카카루",
     "goodsCategory": "쿠션",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_쿠션_800_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_쿠션_800NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -52360,11 +52360,11 @@
     "goodsUid": 4115,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "카카루",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_키링_200_단품1.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_키링_200NT_단품1.webp",
     "goodsMemo": "단품1"
   },
   {
@@ -52372,11 +52372,11 @@
     "goodsUid": 4116,
     "goodsReleaseDate": "2024-10-16",
     "goodsSeries": "KIRABASE",
-    "goodsPrice": "200",
+    "goodsPrice": "200NT",
     "goodsChara": "카카루",
     "goodsCategory": "키링",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_키링_200_단품2.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/KIRABASE_대만_2024-10-16/goods/카카루_키링_200NT_단품2.webp",
     "goodsMemo": "단품2"
   },
   {
@@ -62092,11 +62092,11 @@
     "goodsUid": 4880,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "금희",
     "goodsCategory": "냉장고자석",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/금희_냉장고자석_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/금희_냉장고자석_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62104,11 +62104,11 @@
     "goodsUid": 4881,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "160",
+    "goodsPrice": "160NT",
     "goodsChara": "금희",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/금희_아크릴스탠드_160_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/금희_아크릴스탠드_160NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62116,11 +62116,11 @@
     "goodsUid": 4882,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "기염",
     "goodsCategory": "냉장고자석",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/기염_냉장고자석_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/기염_냉장고자석_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62128,11 +62128,11 @@
     "goodsUid": 4883,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "160",
+    "goodsPrice": "160NT",
     "goodsChara": "기염",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/기염_아크릴스탠드_160_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/기염_아크릴스탠드_160NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62140,11 +62140,11 @@
     "goodsUid": 4884,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "상리요",
     "goodsCategory": "냉장고자석",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/상리요_냉장고자석_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/상리요_냉장고자석_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62152,11 +62152,11 @@
     "goodsUid": 4885,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "160",
+    "goodsPrice": "160NT",
     "goodsChara": "상리요",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/상리요_아크릴스탠드_160_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/상리요_아크릴스탠드_160NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62164,11 +62164,11 @@
     "goodsUid": 4886,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "장리",
     "goodsCategory": "냉장고자석",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/장리_냉장고자석_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/장리_냉장고자석_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62176,11 +62176,11 @@
     "goodsUid": 4887,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "160",
+    "goodsPrice": "160NT",
     "goodsChara": "장리",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/장리_아크릴스탠드_160_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/장리_아크릴스탠드_160NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62200,11 +62200,11 @@
     "goodsUid": 4889,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "카멜리아",
     "goodsCategory": "냉장고자석",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_냉장고자석_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_냉장고자석_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62212,11 +62212,11 @@
     "goodsUid": 4890,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "카멜리아",
     "goodsCategory": "세뱃돈봉투",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_세뱃돈봉투_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_세뱃돈봉투_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62224,11 +62224,11 @@
     "goodsUid": 4891,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "240",
+    "goodsPrice": "240NT",
     "goodsChara": "카멜리아",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_세트_240_카멜리아세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_세트_240NT_카멜리아세트.webp",
     "goodsMemo": "카멜리아세트"
   },
   {
@@ -62236,11 +62236,11 @@
     "goodsUid": 4892,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "160",
+    "goodsPrice": "160NT",
     "goodsChara": "카멜리아",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_아크릴스탠드_160_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_아크릴스탠드_160NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62248,11 +62248,11 @@
     "goodsUid": 4893,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "350",
+    "goodsPrice": "350NT",
     "goodsChara": "카멜리아",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_아크릴스탠드_350_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/카멜리아_아크릴스탠드_350NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62284,11 +62284,11 @@
     "goodsUid": 4896,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "파수인",
     "goodsCategory": "냉장고자석",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_냉장고자석_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_냉장고자석_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62296,11 +62296,11 @@
     "goodsUid": 4897,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "800이상주문",
+    "goodsPrice": "증정품",
     "goodsChara": "파수인",
     "goodsCategory": "세뱃돈봉투",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_세뱃돈봉투_800이상주문_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_세뱃돈봉투_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62308,11 +62308,11 @@
     "goodsUid": 4898,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "240",
+    "goodsPrice": "240NT",
     "goodsChara": "파수인",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_세트_240_파수인세트.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_세트_240NT_파수인세트.webp",
     "goodsMemo": "파수인세트"
   },
   {
@@ -62320,11 +62320,11 @@
     "goodsUid": 4899,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "160",
+    "goodsPrice": "160NT",
     "goodsChara": "파수인",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_아크릴스탠드_160_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_아크릴스탠드_160NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -62332,11 +62332,11 @@
     "goodsUid": 4900,
     "goodsReleaseDate": "2025-01-08",
     "goodsSeries": "대만스시로",
-    "goodsPrice": "350",
+    "goodsPrice": "350NT",
     "goodsChara": "파수인",
     "goodsCategory": "아크릴스탠드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_아크릴스탠드_350_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/대만스시로_대만_2025-01-08/goods/파수인_아크릴스탠드_350NT_단품.webp",
     "goodsMemo": "단품"
   },
   {
