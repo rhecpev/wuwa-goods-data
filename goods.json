@@ -7172,8 +7172,8 @@
     "goodsChara": "남랑자",
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/남랑자_포토카드_구성품_바람의가호세트.webp",
-    "goodsMemo": "바람의가호세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/남랑자_포토카드_구성품_카르티시아세트.webp",
+    "goodsMemo": "카르티시아세트"
   },
   {
     "goodsId": 0,
@@ -7280,8 +7280,8 @@
     "goodsChara": "여랑자",
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/여랑자_포토카드_구성품_바람의가호세트.webp",
-    "goodsMemo": "바람의가호세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/여랑자_포토카드_구성품_카르티시아세트.webp",
+    "goodsMemo": "카르티시아세트"
   },
   {
     "goodsId": 0,
@@ -7472,8 +7472,8 @@
     "goodsChara": "카르티시아",
     "goodsCategory": "디오라마",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_디오라마_구성품_바람의가호세트.webp",
-    "goodsMemo": "바람의가호세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_디오라마_구성품_카르티시아세트.webp",
+    "goodsMemo": "카르티시아세트"
   },
   {
     "goodsId": 0,
@@ -7525,18 +7525,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 613,
-    "goodsReleaseDate": "2025-07-11",
-    "goodsSeries": "2.4버전",
-    "goodsPrice": "구성품",
-    "goodsChara": "카르티시아",
-    "goodsCategory": "뱃지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_뱃지_구성품_바람의가호세트.webp",
-    "goodsMemo": "바람의가호세트"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 614,
     "goodsReleaseDate": "2025-07-11",
     "goodsSeries": "2.4버전",
@@ -7546,6 +7534,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_뱃지_구성품_카르티시아뱃지세트.webp",
     "goodsMemo": "카르티시아뱃지세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 613,
+    "goodsReleaseDate": "2025-07-11",
+    "goodsSeries": "2.4버전",
+    "goodsPrice": "구성품",
+    "goodsChara": "카르티시아",
+    "goodsCategory": "뱃지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_뱃지_구성품_카르티시아세트.webp",
+    "goodsMemo": "카르티시아세트"
   },
   {
     "goodsId": 0,
@@ -7568,8 +7568,8 @@
     "goodsChara": "카르티시아",
     "goodsCategory": "세트",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_세트_149위안_바람의가호세트.webp",
-    "goodsMemo": "바람의가호세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_세트_149위안_카르티시아세트.webp",
+    "goodsMemo": "카르티시아세트"
   },
   {
     "goodsId": 0,
@@ -7784,8 +7784,8 @@
     "goodsChara": "카르티시아",
     "goodsCategory": "캔뱃지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_캔뱃지_타입1_바람의가호세트.webp",
-    "goodsMemo": "바람의가호세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_캔뱃지_타입1_카르티시아세트.webp",
+    "goodsMemo": "카르티시아세트"
   },
   {
     "goodsId": 0,
@@ -7808,8 +7808,8 @@
     "goodsChara": "카르티시아",
     "goodsCategory": "캔뱃지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_캔뱃지_타입2_바람의가호세트.webp",
-    "goodsMemo": "바람의가호세트"
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2.4버전_버전_2025-07-11/goods/카르티시아_캔뱃지_타입2_카르티시아세트.webp",
+    "goodsMemo": "카르티시아세트"
   },
   {
     "goodsId": 0,
