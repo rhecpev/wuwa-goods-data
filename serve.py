@@ -25,6 +25,43 @@ import webbrowser
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
+# 굿즈 데이터 번역표(i18n/source.txt → en/ja/zh.json). 번역 탭과 올리기가 쓴다.
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "i18n"))
+import build as i18n_build  # noqa: E402
+
+i18n_lock = threading.Lock()
+
+# 캐릭터 공식 이름: encore.moe API(명조 대미지 계산기와 같은 곳)에서 언어별 목록을 받아 Id 로 맞춘다. 하루 동안 기억한다.
+ENCORE_LIST = "https://api-v2.encore.moe/api/{lang}/character"
+ENCORE_LANGS = (("ko", "ko"), ("en", "en"), ("ja", "ja"), ("zh", "zh-Hans"))
+# 굿즈 데이터의 이름과 API 이름이 다른 캐릭터
+ENCORE_ALIAS = {"양양현령": "양양 · 현령", "루크": "루크 · 헤르센"}
+_encore_cache = {"time": 0, "names": None}
+
+
+def encore_names():
+    """{한국어 이름: [영어, 일본어, 중국어]}. 못 받으면 빈 사전."""
+    if _encore_cache["names"] is not None and time.time() - _encore_cache["time"] < 86400:
+        return _encore_cache["names"]
+    import urllib.request
+    lists = {}
+    try:
+        for key, code in ENCORE_LANGS:
+            req = urllib.request.Request(ENCORE_LIST.format(lang=code), headers={"User-Agent": "wuwa-goods-data"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                lists[key] = {row["Id"]: row["Name"] for row in json.loads(r.read().decode("utf-8")).get("roleList", [])}
+    except Exception as e:
+        print(f"encore 캐릭터 목록 받기 실패: {e}")
+        return _encore_cache["names"] or {}
+    names = {}
+    for rid, ko in lists["ko"].items():
+        names.setdefault(ko.strip(), [lists[k].get(rid, "") for k in ("en", "ja", "zh")])
+    for mine, theirs in ENCORE_ALIAS.items():
+        if theirs in names:
+            names[mine] = names[theirs]
+    _encore_cache.update(time=time.time(), names=names)
+    return names
+
 # 저장을 허용하는 파일 (이 외의 이름은 거부)
 SAVE_FILES = ("series.json", "goods.json", "categories.json")
 
@@ -179,10 +216,16 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path == "/api/git/status":
             self.git_status()
             return
+        if self.path == "/api/i18n":
+            self.i18n_status()
+            return
+        if self.path == "/api/i18n/encore":
+            self.reply(200, {"names": encore_names()})
+            return
         super().do_GET()
 
     def do_POST(self):
-        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/git/push"):
+        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/git/push", "/api/i18n"):
             self.reply(404, {"error": "없는 주소"})
             return
 
@@ -212,6 +255,8 @@ class Handler(SimpleHTTPRequestHandler):
             self.add_goods(raw)
         elif self.path == "/api/goods/edit":
             self.edit_goods(body)
+        elif self.path == "/api/i18n":
+            self.i18n_save(body)
         else:
             self.git_push(body)
 
@@ -648,6 +693,44 @@ class Handler(SimpleHTTPRequestHandler):
             "changes": changes,
         })
 
+    def i18n_status(self):
+        """번역 탭: 지금 번역표 전체와, 데이터에서 아직 번역이 안 된 값(추천 포함)."""
+        try:
+            with i18n_lock:
+                tables = i18n_build.load()
+                missing = i18n_build.find_missing(tables)
+        except Exception as e:
+            self.reply(500, {"error": f"번역표를 읽지 못했습니다: {e}"})
+            return
+        # 빠진 캐릭터는 encore API 공식 이름을 추천으로 채운다
+        official = encore_names() if any(m["section"] == "chara" for m in missing) else {}
+        for m in missing:
+            if m["section"] == "chara" and m["ko"] in official and all(official[m["ko"]]):
+                en, ja, zh = official[m["ko"]]
+                m["suggest"] = {"en": en, "ja": ja, "zh": zh}
+                m["sample"] = "encore.moe 공식 이름"
+        entries = {}
+        for section in i18n_build.SECTIONS:
+            entries[section] = {ko: [tables[l][section].get(ko, "") for l in i18n_build.LANGS] for ko in tables["en"][section]}
+        self.reply(200, {"entries": entries, "missing": missing, "sections": i18n_build.SECTIONS})
+
+    def i18n_save(self, body):
+        """번역 넣기/고치기: {entries: [{section, ko, en, ja, zh}]} → source.txt 에 적고 en/ja/zh.json 을 다시 만든다."""
+        entries = body.get("entries") if isinstance(body, dict) else None
+        if not isinstance(entries, list) or not entries:
+            self.reply(400, {"error": "저장할 번역이 없습니다"})
+            return
+        try:
+            with i18n_lock:
+                i18n_build.upsert([dict(e) for e in entries])
+                version = i18n_build.write_tables()
+                missing = i18n_build.find_missing()
+        except Exception as e:
+            self.reply(400, {"error": str(e)})
+            return
+        print(f"번역 저장: {len(entries)}개 (version {version})")
+        self.reply(200, {"saved": len(entries), "version": version, "missing": missing})
+
     def git_push(self, body):
         message = str(body.get("message", "")).strip()
         if not message:
@@ -675,6 +758,11 @@ class Handler(SimpleHTTPRequestHandler):
                     save_ids(self.directory, registry)
                     write_text(goods_path, text)
                     log.append("goods.json에 빠진 굿즈 번호를 채웠습니다")
+            # 번역 원본(source.txt)을 직접 고쳤어도 올리는 번역표가 원본과 같도록 다시 만든다
+            with i18n_lock:
+                i18n_build.write_tables()
+                untranslated = len(i18n_build.find_missing())
+            log.append("번역표(i18n/en·ja·zh.json)를 다시 만들었습니다" + (f" · 번역 안 된 값 {untranslated}개" if untranslated else ""))
             if run("add", "-A") != 0:
                 raise RuntimeError("git add 실패")
             # 올릴 변경이 있을 때만 커밋한다 (지난번에 커밋만 되고 푸시가 실패했으면 푸시만)

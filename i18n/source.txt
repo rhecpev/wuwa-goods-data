@@ -1,0 +1,817 @@
+# 굿즈 데이터 번역 원본. 한 줄: 한국어 | English | 日本語 | 简体中文
+# [구역] 줄 아래가 그 구역이다. build.py 가 en.json / ja.json / zh.json 을 만든다.
+#  chara    : 캐릭터 이름(공식 표기). 여러 명("A,B")은 앱이 한 명씩 바꾼다.
+#  country  : 시리즈 나라 칸
+#  series   : 시리즈 이름(통째로). "3.8버전" 같은 버전 시리즈는 앱이 규칙으로 바꾼다.
+#  category : 종류(통째로)
+#  memo     : 메모(통째로). 없으면 아래 word 로 쪼개 바꾼다.
+#  price    : 가격 단위·숫자 없는 가격(통째로). "59위안" 은 숫자 + 단위로 바꾼다.
+#  word     : 메모·가격·종류를 쪼갤 때 쓰는 낱말. 캐릭터 이름·종류도 함께 쓰인다(긴 낱말부터 맞춘다).
+# 캐릭터 공식 이름은 encore.moe API(관리자 사이트의 "공식 이름 불러오기")에서 가져왔다. API에 없는 이름(남랑자·여랑자·아브·아브대마왕·몬스터)만 직접 적었다.
+
+[chara]
+갈브레나 | Galbrena | ガルブレーナ | 嘉贝莉娜
+감심 | Jianxin | 鑑心 | 鉴心
+구원 | Qiuyuan | 仇遠 | 仇远
+금희 | Jinhsi | 今汐 | 今汐
+기염 | Jiyan | 忌炎 | 忌炎
+남랑자 | Rover (M) | 漂泊者（男） | 漂泊者（男）
+여랑자 | Rover (F) | 漂泊者（女） | 漂泊者（女）
+능양 | Lingyang | 凌陽 | 凌阳
+단근 | Danjin | 丹瑾 | 丹瑾
+데니아 | Denia | ダーニャ | 达妮娅
+도기 | Taoqi | 桃祈 | 桃祈
+레베카 | Rebecca | レベッカ | 丽贝卡
+로코코 | Roccia | ロココ | 洛可可
+루미 | Lumi | 灯灯 | 灯灯
+루시 | Lucy | ルーシー | 露西
+루크 | Luuk Herssen | リューク・ヘルセン | 陆·赫斯
+루파 | Lupa | ルパ | 露帕
+린네 | Lynae | リンネー | 琳奈
+모니에 | Mornye | モーニエ | 莫宁
+모르테피 | Mortefi | モルトフィー | 莫特斐
+몬스터 | Monsters | モンスター | 怪物
+벨리나 | Verina | ヴェリーナ | 维里奈
+복링 | Buling | 卜霊 | 卜灵
+브렌트 | Brant | ブラント | 布兰特
+산화 | Sanhua | 散華 | 散华
+상리요 | Xiangli Yao | 相里要 | 相里要
+샤콘 | Ciaccona | シャコンヌ | 夏空
+시그리카 | Sigrika | シグリカ | 西格莉卡
+아브 | Abby | アブ | 阿布
+아우구스타 | Augusta | オーガスタ | 奥古斯塔
+알토 | Aalto | アールト | 秋水
+앙코 | Encore | アンコ | 安可
+양양 | Yangyang | 秧秧 | 秧秧
+에이메스 | Aemeath | エイメス | 爱弥斯
+연무 | Yuanwu | 淵武 | 渊武
+유노 | Iuno | ユーノ | 尤诺
+유호 | Youhu | 釉瑚 | 釉瑚
+음림 | Yinlin | 吟霖 | 吟霖
+장리 | Changli | 長離 | 长离
+절지 | Zhezhi | 折枝 | 折枝
+젠니 | Zani | ザンニー | 赞妮
+치사 | Chisa | 千咲 | 千咲
+치샤 | Chixia | 熾霞 | 炽霞
+카르티시아 | Cartethyia | カルテジア | 卡提希娅
+카를로타 | Carlotta | カルロッタ | 珂莱塔
+카멜리아 | Camellya | ツバキ | 椿
+카카루 | Calcharo | カカロ | 卡卡罗
+칸타렐라 | Cantarella | カンタレラ | 坎特蕾拉
+파수인 | Shorekeeper | ショアキーパー | 守岸人
+페비 | Phoebe | フィービー | 菲比
+플로로 | Phrolova | フローヴァ | 弗洛洛
+릴리 | Lily | リリー | 莉莉
+루실라 | Lucilla | ルシラー | 洛瑟菈
+히유키 | Hiyuki | 緋雪 | 绯雪
+설지 | Baizhi | 白芷 | 白芷
+양양현령 | Yangyang: Xuanling | 秧秧・玄翎 | 秧秧·玄翎
+수수 | Suisui | 穂穂 | 穗穗
+청초 | Qingxiao | 清宵 | 清宵
+경연 | Jingran | 景燃 | 景燃
+여우의 별자리 | Hsin | 心 | 心
+쇄명 | Suoming | 鎖暝 | 锁暝
+아브대마왕 | Abbowser | アブ大王 | 阿布王
+
+[country]
+기타 | Other | その他 | 其他
+대만 | Taiwan | 台湾 | 台湾
+버전 | Version | バージョン | 版本
+일본 | Japan | 日本 | 日本
+중국 | China | 中国 | 中国
+한국 | Korea | 韓国 | 韩国
+
+[series]
+미분류 | Uncategorized | 未分類 | 未分类
+1차새알심 | Cubie 1st | ダンゴ 第1弾 | 团子 第1弹
+2.1오사카팝업 | 2.1 Osaka Pop-up | 2.1 大阪ポップアップ | 2.1 大阪快闪店
+2023TGS | TGS 2023 | TGS 2023 | TGS 2023
+2024 GS25 | GS25 2024 | GS25 2024 | GS25 2024
+2024Gratte | Gratte 2024 | gratte 2024 | Gratte 2024
+2024TGS | TGS 2024 | TGS 2024 | TGS 2024
+2024달콤커피 | Dalkomm Coffee 2024 | DALKOMM COFFEE 2024 | DALKOMM COFFEE 2024
+2024랄라무브 | Lalamove 2024 | Lalamove 2024 | 货拉拉 2024
+2024맘스터치 | Mom's Touch 2024 | マムズタッチ 2024 | 妈妈手 2024
+2024반디카니발 | Bandi Carnival 2024 | バンディカーニバル 2024 | Bandi嘉年华 2024
+2024애니메이트 | animate 2024 | アニメイト 2024 | animate 2024
+2024코미케C105 | Comiket C105 (2024) | コミケ C105（2024） | Comiket C105（2024）
+2024파수인팝업 | Shorekeeper Pop-up 2024 | ショアキーパーポップアップ 2024 | 守岸人快闪店 2024
+2025 GS25 | GS25 2025 | GS25 2025 | GS25 2025
+2025CICF×AGF | CICF×AGF 2025 | CICF×AGF 2025 | CICF×AGF 2025
+2025Gratte | Gratte 2025 | gratte 2025 | Gratte 2025
+2025KUROFEST | KUROFEST 2025 | KUROFEST 2025 | KUROFEST 2025
+2025KUROFEST카니발 | KUROFEST Carnival 2025 | KUROFESTカーニバル 2025 | KUROFEST嘉年华 2025
+2025MOCHIPICO | MOCHIPICO 2025 | MOCHIPICO 2025 | MOCHIPICO 2025
+2025TGS | TGS 2025 | TGS 2025 | TGS 2025
+2025마루이 | Marui 2025 | マルイ 2025 | 丸井 2025
+2025반디카니발 | Bandi Carnival 2025 | バンディカーニバル 2025 | Bandi嘉年华 2025
+2025반딧불이 | Fireflies 2025 | ホタル 2025 | 萤火虫 2025
+2025반올림피자 | Banolim Pizza 2025 | バンオリムピザ 2025 | 半熟披萨 2025
+2025스니커즈 | Snickers 2025 | スニッカーズ 2025 | 士力架 2025
+2025아미아미 | AmiAmi 2025 | あみあみ 2025 | AmiAmi 2025
+2025아쿠아리움 | Aquarium 2025 | 水族館 2025 | 水族馆 2025
+2025이치방쿠지 | Ichiban Kuji 2025 | 一番くじ 2025 | 一番赏 2025
+2025중국교통카드 | China Transit Card 2025 | 中国交通カード 2025 | 中国交通卡 2025
+2025컴포즈 | Compose Coffee 2025 | COMPOSE COFFEE 2025 | COMPOSE COFFEE 2025
+2025피자헛 | Pizza Hut 2025 | ピザハット 2025 | 必胜客 2025
+2025할로윈 | Halloween 2025 | ハロウィン 2025 | 万圣节 2025
+2026 G-퓨전 | G-Fusion 2026 | G-Fusion 2026 | G-Fusion 2026
+2026 red Land | red Land 2026 | red Land 2026 | red Land 2026
+2026 게임스컴 아시아 | gamescom asia 2026 | gamescom asia 2026 | 科隆游戏展亚洲 2026
+2026 아이후이쇼우 | Aihuishou 2026 | 愛回収 2026 | 爱回收 2026
+2026 중과금 선물 박스 | Spender Gift Box 2026 | 課金者ギフトボックス 2026 | 氪金礼盒 2026
+2026 피자헛 | Pizza Hut 2026 | ピザハット 2026 | 必胜客 2026
+2026BOOKOFF | BOOKOFF 2026 | BOOKOFF 2026 | BOOKOFF 2026
+2026CICFxAGF | CICF×AGF 2026 | CICF×AGF 2026 | CICF×AGF 2026
+2026COMEBUY | COMEBUY 2026 | COMEBUY 2026 | COMEBUY 2026
+2026FUNUSM피규어 | FUNISM Figures 2026 | FUNISM フィギュア 2026 | FUNISM 手办 2026
+2026GIGO | GiGO 2026 | GiGO 2026 | GiGO 2026
+2026GLOBALWORK | GLOBAL WORK 2026 | GLOBAL WORK 2026 | GLOBAL WORK 2026
+2026Gratte | Gratte 2026 | gratte 2026 | Gratte 2026
+2026SANFU콜라보 | SANFU Collab 2026 | SANFUコラボ 2026 | 三福联动 2026
+2026TGS | TGS 2026 | TGS 2026 | TGS 2026
+2026bilibili2차콜라보 | bilibili Collab 2nd (2026) | bilibiliコラボ第2弾（2026） | bilibili第二弹联动（2026）
+2026bilibili | bilibili 2026 | bilibili 2026 | bilibili 2026
+2026chinajoy | ChinaJoy 2026 | ChinaJoy 2026 | ChinaJoy 2026
+2026miniso | MINISO 2026 | MINISO 2026 | 名创优品 2026
+2026네무네무 | Nemu Nemu 2026 | ねむねむ 2026 | 睡睡 2026
+2026대만교통카드2 | Taiwan Transit Card 2 (2026) | 台湾交通カード2（2026） | 台湾交通卡2（2026）
+2026대만교통카드 | Taiwan Transit Card 2026 | 台湾交通カード 2026 | 台湾交通卡 2026
+2026대만빼빼로 | Taiwan Pocky 2026 | 台湾ポッキー 2026 | 台湾Pocky 2026
+2026도도거 | Dodger 2026 | Dodger 2026 | Dodger 2026
+2026도미노 | Domino's 2026 | ドミノ・ピザ 2026 | 达美乐 2026
+2026도미노세미팝업 | Domino's Mini Pop-up 2026 | ドミノ・ピザ ミニポップアップ 2026 | 达美乐迷你快闪 2026
+2026롯데시네마 | Lotte Cinema 2026 | ロッテシネマ 2026 | 乐天影城 2026
+2026명조캠퍼스투어 | WuWa Campus Tour 2026 | 鳴潮キャンパスツアー 2026 | 鸣潮校园巡游 2026
+2026새알심 | Cubie 2026 | ダンゴ 2026 | 团子 2026
+2026신년 | New Year 2026 | 新年 2026 | 新年 2026
+2026이케부쿠로LIVE | Ikebukuro LIVE 2026 | 池袋LIVE 2026 | 池袋LIVE 2026
+2026카츠야 | Katsuya 2026 | かつや 2026 | Katsuya 2026
+2026컴포즈 | Compose Coffee 2026 | COMPOSE COFFEE 2026 | COMPOSE COFFEE 2026
+2026하이디라오 | Haidilao 2026 | 海底撈 2026 | 海底捞 2026
+2026할로윈 | Halloween 2026 | ハロウィン 2026 | 万圣节 2026
+3.5 bilibili 이벤트 | 3.5 bilibili Event | 3.5 bilibiliイベント | 3.5 bilibili活动
+3.5 샤오홍슈 | 3.5 Xiaohongshu | 3.5 小紅書 | 3.5 小红书
+3.5잡지 | 3.5 Magazine | 3.5 雑誌 | 3.5 杂志
+88vip 3.1버전 | 88VIP Ver. 3.1 | 88VIP Ver.3.1 | 88VIP 3.1版本
+88vip 3.5버전 | 88VIP Ver. 3.5 | 88VIP Ver.3.5 | 88VIP 3.5版本
+C107코미케 | Comiket C107 | コミケ C107 | Comiket C107
+Cayenne카페 | Cayenne Café | Cayenneカフェ | Cayenne咖啡
+M.RAGE 콜라보 | M.RAGE Collab | M.RAGEコラボ | M.RAGE联动
+NICEFUN 인형 | NICEFUN Plush | NICEFUN ぬいぐるみ | NICEFUN 玩偶
+PATH! 2025 04월호 | PATH! Apr 2025 | PATH! 2025年4月号 | PATH! 2025年4月刊
+PATH! 2025 11월호 | PATH! Nov 2025 | PATH! 2025年11月号 | PATH! 2025年11月刊
+PATH! 2026 10월호 | PATH! Oct 2026 | PATH! 2026年10月号 | PATH! 2026年10月刊
+REDMAGIC치사 | REDMAGIC Chisa | REDMAGIC 千咲 | 红魔 千咲
+REDMAGIC카멜리아 | REDMAGIC Camellya | REDMAGIC ツバキ | 红魔 椿
+TCG 카멜리아 대회 | TCG Camellya Tournament | TCG ツバキ大会 | TCG 椿比赛
+anan 2026 03 11호 | anan 2026/03/11 | anan 2026年3月11日号 | anan 2026年3月11日刊
+anideal향수 | anideal Perfume | anideal 香水 | anideal 香水
+funism콜라보 | FUNISM Collab | FUNISMコラボ | FUNISM联动
+게이한열차콜라보 | Keihan Railway Collab | 京阪電車コラボ | 京阪电车联动
+경덕진도자기 | Jingdezhen Porcelain | 景徳鎮磁器 | 景德镇陶瓷
+고양이우체국콜라보 | Cat Post Office Collab | ねこ郵便局コラボ | 猫咪邮局联动
+골든레코드 | Golden Record | ゴールデンレコード | 金唱片
+과일주스콜라보 | Fruit Juice Collab | フルーツジュースコラボ | 果汁联动
+교통카드2버전초반 | Transit Card (early 2.x) | 交通カード（2.x序盤） | 交通卡（2.x前期）
+금빛 파도의 무늬 교통카드 | Golden Wave Pattern Transit Card | 金波の紋様 交通カード | 金色波纹交通卡
+금희 장리 메이드 피규어 | Jinhsi & Changli Maid Figures | 今汐・長離 メイドフィギュア | 今汐 长离 女仆手办
+금희&장리넨도로이드 | Jinhsi & Changli Nendoroid | 今汐&長離 ねんどろいど | 今汐&长离 黏土人
+금희LD피규어 | Jinhsi LD Figure | 今汐 LDフィギュア | 今汐 LD手办
+기몽환영 | Dreamlike Illusions | 綺夢幻影 | 绮梦幻影
+나가사키바이오파크 | Nagasaki Bio Park | 長崎バイオパーク | 长崎生物公园
+단말기에코 | Terminal Echo | 端末エコー | 终端声骸
+대만 조월등화 | Taiwan Lantern Festival | 台湾 灯会 | 台湾灯会
+대만2주년 | Taiwan 2nd Anniversary | 台湾2周年 | 台湾2周年
+대만스시로 | Taiwan Sushiro | 台湾スシロー | 台湾寿司郎
+대만아이스크림 | Taiwan Ice Cream | 台湾アイスクリーム | 台湾冰淇淋
+데니아 레이저 오프라인 행사 | Denia Razer Offline Event | ダーニャ Razer オフラインイベント | 达妮娅 雷蛇线下活动
+데니아x레이저콜라보 | Denia × Razer Collab | ダーニャ×Razerコラボ | 达妮娅×雷蛇联动
+도쿄레드타워 | Tokyo Red Tower | 東京レッドタワー | 东京红塔
+띵조 월드 in AGF | WuWa World in AGF | 鳴潮ワールド in AGF | 鸣潮世界 in AGF
+띵조 카니발 in 용산 | WuWa Carnival in Yongsan | 鳴潮カーニバル in 龍山 | 鸣潮嘉年华 in 龙山
+띵조 카페 기억이 머무는 곳 | WuWa Café: Where Memories Stay | 鳴潮カフェ 記憶が留まる場所 | 鸣潮咖啡 记忆停留之处
+띵조 캠퍼스 위크 | WuWa Campus Week | 鳴潮キャンパスウィーク | 鸣潮校园周
+띵조 페스티벌 변함없이, 당신과 함께 | WuWa Festival: Always With You | 鳴潮フェスティバル 変わらずあなたと共に | 鸣潮节 始终与你同在
+띵조 페스티벌 빛나는 순간, 당신과 함께 | WuWa Festival: Shining Moments With You | 鳴潮フェスティバル 輝く瞬間をあなたと | 鸣潮节 闪耀时刻与你同在
+띵조마켓 in 신촌 | WuWa Market in Sinchon | 鳴潮マーケット in 新村 | 鸣潮市集 in 新村
+띵조파크 in 용산 | WuWa Park in Yongsan | 鳴潮パーク in 龍山 | 鸣潮公园 in 龙山
+라쿠스파 | Raku Spa | 楽スパ | 乐SPA
+라하이로이 블루투스 스피커 | Lahailoy Bluetooth Speaker | Lahailoy Bluetoothスピーカー | Lahailoy 蓝牙音箱
+로손1차(중국) | Lawson 1st (China) | ローソン第1弾（中国） | 罗森第一弹（中国）
+로손2차(중국,일본) | Lawson 2nd (China, Japan) | ローソン第2弾（中国・日本） | 罗森第二弹（中国、日本）
+린네 LD 피규어 | Lynae LD Figure | リンネー LDフィギュア | 琳奈 LD手办
+맑은날의약속카페 | Sunny Day Promise Café | 晴れの日の約束カフェ | 晴日之约咖啡
+맘스터치2차 | Mom's Touch 2nd | マムズタッチ第2弾 | 妈妈手第二弹
+명조 in 홍대 | WuWa in Hongdae | 鳴潮 in 弘大 | 鸣潮 in 弘大
+명조 카카오톡 2차 | WuWa KakaoTalk 2nd | 鳴潮 カカオトーク第2弾 | 鸣潮 KakaoTalk第二弹
+명조1차tcg굿즈 | WuWa TCG Goods 1st | 鳴潮TCGグッズ第1弾 | 鸣潮TCG周边第一弹
+명조2026음악회 | WuWa Concert 2026 | 鳴潮コンサート 2026 | 鸣潮音乐会 2026
+명조PS5 | WuWa PS5 | 鳴潮 PS5 | 鸣潮 PS5
+명조TCG1탄 | WuWa TCG Vol. 1 | 鳴潮TCG 第1弾 | 鸣潮TCG 第一弹
+명조xCoCo | WuWa × CoCo | 鳴潮×CoCo | 鸣潮×CoCo都可
+명조xKEEP | WuWa × KEEP | 鳴潮×KEEP | 鸣潮×KEEP
+명조xWESTLAKE | WuWa × WESTLAKE | 鳴潮×WESTLAKE | 鸣潮×WESTLAKE
+명조x나이쉐티 | WuWa × Nayuki | 鳴潮×奈雪の茶 | 鸣潮×奈雪的茶
+명조x도향촌 | WuWa × Daoxiangcun | 鳴潮×稲香村 | 鸣潮×稻香村
+명조x동북대판 | WuWa × Dongbei Dabanzi | 鳴潮×東北大板 | 鸣潮×东北大板
+명조x몽과장카페 | WuWa × Manager Meng Café | 鳴潮×孟課長カフェ | 鸣潮×孟科长咖啡
+명조x완다필름 | WuWa × Wanda Film | 鳴潮×万達映画 | 鸣潮×万达电影
+명조x왓슨스 | WuWa × Watsons | 鳴潮×ワトソンズ | 鸣潮×屈臣氏
+명조x칩스아호이 | WuWa × Chips Ahoy! | 鳴潮×チップスアホイ | 鸣潮×趣多多
+명조설정집 | WuWa Art Book | 鳴潮設定資料集 | 鸣潮设定集
+명조카페(릴리) | WuWa Café (Lily) | 鳴潮カフェ（リリー） | 鸣潮咖啡（莉莉）
+무신사 | MUSINSA | MUSINSA | MUSINSA
+베이통1차콜라보 | Beitong Collab 1st | Beitongコラボ第1弾 | 北通联动第一弹
+베이통2차콜라보 | Beitong Collab 2nd | Beitongコラボ第2弾 | 北通联动第二弹
+벨리나LD피규어 | Verina LD Figure | ヴェリーナ LDフィギュア | 维里奈 LD手办
+볼따구 | Cheeky | ほっぺ | 圆脸
+상리요팝업 | Xiangli Yao Pop-up | 相里要ポップアップ | 相里要快闪店
+수월우이어폰콜라보 | Suiyueyu Earphone Collab | Suiyueyu イヤホンコラボ | 水月雨耳机联动
+숲 속 | In the Forest | 森の中 | 林中
+식광수진 | Shiguang Shuzhen | 食光樹珍 | 食光树珍
+아니메엑스포 | Anime Expo | アニメエキスポ | Anime Expo
+아우구스타LD피규어 | Augusta LD Figure | オーガスタ LDフィギュア | 奥古斯塔 LD手办
+애니미디어2026 6월호 | Animedia Jun 2026 | アニメディア 2026年6月号 | Animedia 2026年6月刊
+에이메스 빅스비 | Aemeath Bixby | エイメス Bixby | 爱弥斯 Bixby
+에코 디저트 카페 | Echo Dessert Café | エコーデザートカフェ | 声骸甜品咖啡
+여름대작전 | Summer Operation | 夏の大作戦 | 夏日大作战
+유광비어 | Youguang Beer | 有光ビール | 有光啤酒
+유노 피규어 | Iuno Figure | ユーノ フィギュア | 尤诺 手办
+융칭팡등불축제 | Yongqingfang Lantern Festival | 永慶坊ランタン祭り | 永庆坊灯会
+음림LD피규어 | Yinlin LD Figure | 吟霖 LDフィギュア | 吟霖 LD手办
+음악회xAlipay | Concert × Alipay | コンサート×Alipay | 音乐会×支付宝
+음악회xTME | Concert × TME | コンサート×TME | 音乐会×腾讯音乐
+음악회x상하이교통카드 | Concert × Shanghai Transit Card | コンサート×上海交通カード | 音乐会×上海交通卡
+음악회팝업 | Concert Pop-up | コンサートポップアップ | 音乐会快闪店
+일본 굿즈샵 오픈 기념 캠페인 | Japan Goods Shop Opening Campaign | 日本グッズショップオープン記念キャンペーン | 日本周边店开业纪念活动
+일본1주년 | Japan 1st Anniversary | 日本1周年 | 日本1周年
+일본2주년 | Japan 2nd Anniversary | 日本2周年 | 日本2周年
+장리피규어 | Changli Figure | 長離フィギュア | 长离手办
+젠니특설굿즈 | Zani Special Goods | ザンニー特設グッズ | 赞妮特设周边
+젠니팝업 | Zani Pop-up | ザンニーポップアップ | 赞妮快闪店
+조류사진수집캠페인 | Bird Photo Campaign | 鳥の写真収集キャンペーン | 鸟类照片收集活动
+조석소회 | Tidal Gathering | 潮汐小会 | 潮汐小会
+중국1주년오프라인 | China 1st Anniversary Offline | 中国1周年オフライン | 中国1周年线下
+중국2주년오프라인 | China 2nd Anniversary Offline | 中国2周年オフライン | 中国2周年线下
+중국KFC | China KFC | 中国KFC | 中国肯德基
+징동 | JD.com | 京東 | 京东
+치사대만교통카드 | Chisa Taiwan Transit Card | 千咲 台湾交通カード | 千咲 台湾交通卡
+치사와 방과후의 약속 | After-School Promise with Chisa | 千咲と放課後の約束 | 与千咲的放学之约
+카르티시아 SSR LD 피규어 | Cartethyia SSR LD Figure | カルテジア SSR LDフィギュア | 卡提希娅 SSR LD手办
+카르티시아 대형 피규어 | Cartethyia Large Figure | カルテジア 大型フィギュア | 卡提希娅 大型手办
+카르티시아,파수인 SD피규어 | Cartethyia & Shorekeeper SD Figures | カルテジア・ショアキーパー SDフィギュア | 卡提希娅、守岸人 SD手办
+카멜리아UDX아키하바라 | Camellya UDX Akihabara | ツバキ UDX秋葉原 | 椿 UDX秋叶原
+카멜리아인형 | Camellya Plush | ツバキ ぬいぐるみ | 椿 玩偶
+카멜리아피규어 | Camellya Figure | ツバキ フィギュア | 椿 手办
+쿠로카페(에이메스) | Kuro Café (Aemeath) | クロカフェ（エイメス） | 库洛咖啡（爱弥斯）
+파수인LD피규어 | Shorekeeper LD Figure | ショアキーパー LDフィギュア | 守岸人 LD手办
+파수인피규어 | Shorekeeper Figure | ショアキーパーフィギュア | 守岸人手办
+페비LD피규어 | Phoebe LD Figure | フィービー LDフィギュア | 菲比 LD手办
+플릿스노우플러프를찾아라 | Find the Fleet Snowfluff | フリートスノーフラフを探せ | 寻找雪绒团
+하비사쿠라 모니에LD피규어 | Hobby Sakura Mornye LD Figure | ホビーサクラ モーニエ LDフィギュア | Hobby Sakura 莫宁 LD手办
+
+[category]
+캔뱃지 | Can badge | 缶バッジ | 吧唧
+아크릴스탠드 | Acrylic stand | アクリルスタンド | 亚克力立牌
+세트 | Set | セット | 套装
+포토카드 | Photo card | フォトカード | 小卡
+카드 | Card | カード | 卡片
+키링 | Keychain | キーホルダー | 钥匙扣
+엽서 | Postcard | ポストカード | 明信片
+스티커 | Sticker | ステッカー | 贴纸
+레이저티켓 | Laser ticket | レーザーチケット | 镭射票
+아크릴블록 | Acrylic block | アクリルブロック | 亚克力砖
+인형 | Plush | ぬいぐるみ | 玩偶
+코스터 | Coaster | コースター | 杯垫
+색지 | Shikishi | 色紙 | 色纸
+아크릴코스터 | Acrylic coaster | アクリルコースター | 亚克力杯垫
+아크릴색지 | Acrylic shikishi | アクリル色紙 | 亚克力色纸
+코롯토 | Korotto | コロット | 圆形挂件
+리딤코드 | Redeem code | 引き換えコード | 兑换码
+냉장고자석 | Fridge magnet | 冷蔵庫マグネット | 冰箱贴
+쿠션 | Cushion | クッション | 抱枕
+클리어파일 | Clear file | クリアファイル | 文件夹
+아크릴카드 | Acrylic card | アクリルカード | 亚克力卡
+띠부씰 | Sticker seal | シール | 贴贴纸
+피규어 | Figure | フィギュア | 手办
+뱃지 | Badge | バッジ | 徽章
+데코픽 | Deco pick | デコピック | 装饰签
+디오라마 | Diorama | ジオラマ | 立体场景
+인형키링 | Plush keychain | ぬいぐるみキーホルダー | 玩偶挂件
+박스 | Box | ボックス | 盒子
+포스터 | Poster | ポスター | 海报
+가방 | Bag | バッグ | 包
+마우스패드 | Mouse pad | マウスパッド | 鼠标垫
+족자봉 | Tapestry | タペストリー | 挂画
+책갈피 | Bookmark | しおり | 书签
+그립톡 | Phone grip | スマホグリップ | 手机支架
+키홀더 | Key holder | キーホルダー | 钥匙挂件
+부채 | Fan | うちわ | 扇子
+자석 | Magnet | マグネット | 磁铁
+응원봉 | Light stick | ペンライト | 应援棒
+아크릴장식 | Acrylic ornament | アクリル飾り | 亚克力摆件
+티셔츠 | T-shirt | Tシャツ | T恤
+인생네컷 | Photo booth strip | プリクラ | 大头贴
+키캡 | Keycap | キーキャップ | 键帽
+컵 | Cup | カップ | 杯子
+새알심 | Cubie | ダンゴ | 团子
+장패드 | Desk mat | デスクマット | 桌垫
+교통카드 | Transit card | 交通カード | 交通卡
+볼펜 | Ballpoint pen | ボールペン | 圆珠笔
+과자 | Snack | お菓子 | 零食
+파우치 | Pouch | ポーチ | 收纳包
+메모지 | Memo pad | メモ帳 | 便签
+종이 | Paper | 紙 | 纸
+포토프롭 | Photo prop | フォトプロップス | 拍照道具
+키홀더스탠드 | Key holder stand | キーホルダースタンド | 钥匙扣立牌
+쇼핑백 | Shopping bag | ショッパー | 购物袋
+클립 | Clip | クリップ | 夹子
+포토카드홀더 | Photo card holder | フォトカードホルダー | 卡套
+식탁보 | Tablecloth | テーブルクロス | 桌布
+우표 | Stamp | 切手 | 邮票
+담요 | Blanket | ブランケット | 毯子
+금속주화 | Metal coin | メタルコイン | 金属纪念币
+증명사진 | ID photo | 証明写真 | 证件照
+에코백 | Tote bag | エコバッグ | 帆布袋
+아크릴액자 | Acrylic frame | アクリルフレーム | 亚克力相框
+학생증 | Student ID | 学生証 | 学生证
+타올 | Towel | タオル | 毛巾
+안대 | Eye mask | アイマスク | 眼罩
+멀티클리너 | Multi cleaner | マルチクリーナー | 多用途擦拭布
+키보드 | Keyboard | キーボード | 键盘
+스트랩 | Strap | ストラップ | 挂绳
+팔찌 | Bracelet | ブレスレット | 手链
+브로치 | Brooch | ブローチ | 胸针
+문걸이표지 | Door hanger | ドアハンガー | 门挂牌
+물병 | Water bottle | 水筒 | 水瓶
+디퓨저카드 | Diffuser card | ディフューザーカード | 香薰卡
+음료컵 | Drink cup | ドリンクカップ | 饮料杯
+NFC키링 | NFC keychain | NFCキーホルダー | NFC钥匙扣
+핸드타올 | Hand towel | ハンドタオル | 手帕巾
+후드티 | Hoodie | パーカー | 卫衣
+노트 | Notebook | ノート | 笔记本
+아크릴클립 | Acrylic clip | アクリルクリップ | 亚克力夹
+컵홀더 | Cup holder | カップホルダー | 杯套
+캔버스 | Canvas | キャンバス | 画布
+책자 | Booklet | 冊子 | 小册子
+식기 | Tableware | 食器 | 餐具
+세뱃돈봉투 | Red envelope | お年玉袋 | 红包
+여권케이스 | Passport case | パスポートケース | 护照夹
+향수 | Perfume | 香水 | 香水
+핸드폰거치대 | Phone stand | スマホスタンド | 手机支架
+맥세이프 | MagSafe | MagSafe | MagSafe
+가사집 | Lyric book | 歌詞集 | 歌词本
+우산 | Umbrella | 傘 | 雨伞
+라이트박스 | Light box | ライトボックス | 灯箱
+이어폰 | Earphones | イヤホン | 耳机
+브로마이드 | Bromide | ブロマイド | 照片
+엽서북 | Postcard book | ポストカードブック | 明信片册
+PET아트지 | PET art paper | PETアートペーパー | PET艺术纸
+목걸이 | Necklace | ネックレス | 项链
+포토카드족자 | Photo card tapestry | フォトカードタペストリー | 小卡挂画
+무드등 | Mood light | ムードライト | 氛围灯
+콜렉터북 | Collector book | コレクターブック | 收藏册
+우산네임택 | Umbrella name tag | 傘ネームタグ | 雨伞名牌
+아크릴보드 | Acrylic board | アクリルボード | 亚克力板
+케이블 | Cable | ケーブル | 数据线
+행잉링 | Hanging ring | ハンギングリング | 挂环
+잡지 | Magazine | 雑誌 | 杂志
+케이프 | Cape | ケープ | 披肩
+스카프 | Scarf | スカーフ | 围巾
+북엔드 | Bookend | ブックエンド | 书立
+폰케이스 | Phone case | スマホケース | 手机壳
+달력 | Calendar | カレンダー | 日历
+의자 | Chair | 椅子 | 椅子
+사탕 | Candy | キャンディ | 糖果
+장식 | Ornament | 飾り | 装饰
+토트백 | Tote bag | トートバッグ | 托特包
+휴대폰클립 | Phone clip | スマホクリップ | 手机夹
+봉투 | Envelope | 封筒 | 信封
+플레이매트 | Playmat | プレイマット | 游戏垫
+다키마쿠라 | Body pillow | 抱き枕 | 抱枕
+리플렛 | Leaflet | リーフレット | 宣传单
+티백 | Tea bag | ティーバッグ | 茶包
+안경닦이천 | Glasses cloth | メガネ拭き | 眼镜布
+오르골 | Music box | オルゴール | 八音盒
+그림액자 | Framed art | 額装イラスト | 画框
+머리띠 | Headband | カチューシャ | 发箍
+모자 | Hat | 帽子 | 帽子
+점퍼 | Jacket | ジャンパー | 夹克
+음료수 | Drink | ドリンク | 饮料
+스트레스볼 | Stress ball | ストレスボール | 解压球
+찻잔 | Teacup | ティーカップ | 茶杯
+등신대 | Life-size standee | 等身大パネル | 等身立牌
+텀블러 | Tumbler | タンブラー | 随行杯
+슬리브 | Sleeve | スリーブ | 卡套
+팝콘통 | Popcorn bucket | ポップコーンバケツ | 爆米花桶
+게임패드 | Gamepad | ゲームパッド | 手柄
+수첩 | Planner | 手帳 | 手账
+그림 | Illustration | イラスト | 插画
+아티산키캡 | Artisan keycap | アーティザンキーキャップ | 艺术键帽
+종이티켓 | Paper ticket | 紙チケット | 纸质票
+천 | Cloth | 布 | 布
+물티슈 | Wet wipes | ウェットティッシュ | 湿巾
+앞치마 | Apron | エプロン | 围裙
+퍼즐 | Puzzle | パズル | 拼图
+필름 | Film | フィルム | 胶片
+CD | CD | CD | CD
+머그컵 | Mug | マグカップ | 马克杯
+USIM핀 | SIM pin | SIMピン | 卡针
+스마트폰 | Smartphone | スマートフォン | 智能手机
+충전기 | Charger | 充電器 | 充电器
+도자기 | Porcelain | 磁器 | 陶瓷
+넨도로이드 | Nendoroid | ねんどろいど | 黏土人
+PC | PC | PC | 电脑
+그래픽카드 | Graphics card | グラフィックボード | 显卡
+아이스크림 | Ice cream | アイスクリーム | 冰淇淋
+풋볼저지 | Football jersey | フットボールジャージ | 球衣
+패드플레이트 | Pad plate | パッドプレート | 手柄面板
+나무스탠드 | Wooden stand | 木製スタンド | 木质立牌
+티켓홀더 | Ticket holder | チケットホルダー | 票夹
+머들러 | Muddler | マドラー | 搅拌棒
+엽서수납앨범 | Postcard album | ポストカードアルバム | 明信片收纳册
+러기지택 | Luggage tag | ラゲッジタグ | 行李牌
+클립보드 | Clipboard | クリップボード | 写字板
+시계 | Clock | 時計 | 钟表
+스노우볼 | Snow globe | スノードーム | 水晶球
+카세트테이프 | Cassette tape | カセットテープ | 磁带
+풍선 | Balloon | 風船 | 气球
+커피 | Coffee | コーヒー | 咖啡
+럭키드로우 | Lucky draw | ラッキードロー | 抽奖
+캐리어 | Suitcase | スーツケース | 行李箱
+스피커 | Speaker | スピーカー | 音箱
+러버매트 | Rubber mat | ラバーマット | 橡胶垫
+북커버 | Book cover | ブックカバー | 书套
+맨투맨 | Sweatshirt | トレーナー | 卫衣
+슬링백 | Sling bag | スリングバッグ | 斜挎包
+후드집업 | Zip hoodie | ジップパーカー | 拉链卫衣
+그릇 | Bowl | 器 | 碗
+티슈박스 | Tissue box | ティッシュボックス | 纸巾盒
+레디백 | Ready bag | レディバッグ | 收纳包
+펠트보드 | Felt board | フェルトボード | 毛毡板
+포토북 | Photo book | フォトブック | 写真集
+액자 | Frame | 額縁 | 相框
+깃발 | Flag | 旗 | 旗帜
+LP그립 | LP grip | LPグリップ | LP支架
+레코드 | Record | レコード | 唱片
+마우스 | Mouse | マウス | 鼠标
+거울 | Mirror | ミラー | 镜子
+문진 | Paperweight | 文鎮 | 镇纸
+바인더북 | Binder | バインダー | 活页册
+발매트 | Bath mat | バスマット | 地垫
+핫팩 | Hand warmer | カイロ | 暖宝宝
+돗자리 | Picnic mat | レジャーシート | 野餐垫
+스탠드 | Stand | スタンド | 支架
+티슈 | Tissue | ティッシュ | 纸巾
+반지 | Ring | 指輪 | 戒指
+슬리퍼 | Slippers | スリッパ | 拖鞋
+블루투스스피커 | Bluetooth speaker | Bluetoothスピーカー | 蓝牙音箱
+방향제 | Air freshener | 芳香剤 | 香氛
+마스킹테이프 | Masking tape | マスキングテープ | 和纸胶带
+카드지갑 | Card wallet | カードケース | 卡包
+설정집 | Art book | 設定資料集 | 设定集
+스푼 | Spoon | スプーン | 勺子
+짐색 | Gym sack | ナップサック | 束口袋
+타포린백 | Tarpaulin bag | ターポリンバッグ | 防水袋
+손수건 | Handkerchief | ハンカチ | 手帕
+팜플렛 | Pamphlet | パンフレット | 宣传册
+명함 | Business card | 名刺 | 名片
+인증서 | Certificate | 証明書 | 证书
+구성품 | Set item | 構成品 | 单品
+
+[memo]
+단품 | Single | 単品 | 单品
+증정품 | Gift | ノベルティ | 赠品
+사은품 | Bonus gift | 購入特典 | 赠品
+랜덤 | Random | ランダム | 随机
+구성품 | Set item | 構成品 | 单品
+중국단독 | China exclusive | 中国限定 | 中国独占
+일본단독 | Japan exclusive | 日本限定 | 日本独占
+중국한정 | China only | 中国限定 | 中国限定
+오프라인한정 | Offline only | オフライン限定 | 线下限定
+온라인한정 | Online only | オンライン限定 | 线上限定
+회전 | Rotating | 回転 | 旋转
+검은색 | Black | ブラック | 黑色
+흰색 | White | ホワイト | 白色
+아이보리색 | Ivory | アイボリー | 象牙色
+렌티큘러 | Lenticular | レンチキュラー | 光栅
+규조토 | Diatomite | 珪藻土 | 硅藻土
+빅사이즈 | Big size | ビッグサイズ | 大号
+사각 | Square | スクエア | 方形
+원형 | Round | 丸型 | 圆形
+얼굴 | Face | 顔 | 脸
+별 | Star | 星 | 星星
+금속 | Metal | メタル | 金属
+소형 | Small | 小型 | 小号
+대형 | Large | 大型 | 大号
+가로 | Landscape | 横 | 横版
+세로 | Portrait | 縦 | 竖版
+낮버전 | Day version | 昼バージョン | 白天版
+밤버전 | Night version | 夜バージョン | 夜晚版
+봄 | Spring | 春 | 春
+여름 | Summer | 夏 | 夏
+가을 | Autumn | 秋 | 秋
+겨울 | Winter | 冬 | 冬
+1차 | 1st | 第1弾 | 第一弹
+2차 | 2nd | 第2弾 | 第二弹
+3차 | 3rd | 第3弾 | 第三弹
+보상 | Reward | 報酬 | 奖励
+본체 | Main unit | 本体 | 本体
+특전 | Bonus | 特典 | 特典
+행사참여 | Event participation | イベント参加 | 参与活动
+물음표뭔지모르겠음 | Unknown | 不明 | 不明
+음식들어가는봉투인데 다 찢어짐 | Food bag (torn) | 食品袋（破れ） | 食品袋（已破）
+시그리카아님주의 | Note: not Sigrika | 注意: シグリカではない | 注意：不是西格莉卡
+증정픔 | Gift | ノベルティ | 赠品
+사은푼 | Bonus gift | 購入特典 | 赠品
+여별 | Fox Constellation | 狐の星座 | 狐之星座
+_웰컴세트 | Welcome set | ウェルカムセット | 欢迎套装
+2장 | 2 pcs | 2枚 | 2张
+여랑자랑연결가능 | Connects with Rover (F) | 漂泊者（女）と連結可能 | 可与漂泊者（女）连接
+남랑자랑연결가능 | Connects with Rover (M) | 漂泊者（男）と連結可能 | 可与漂泊者（男）连接
+구매사은품 | Purchase bonus gift | 購入特典 | 购买赠品
+플레이트접시 | Plate | プレート皿 | 盘子
+도장기능있음 | With stamp function | スタンプ機能あり | 带印章功能
+조명기능있음 | With light | 照明機能あり | 带照明功能
+찍찍이있음 | With Velcro | マジックテープあり | 带魔术贴
+거울있음 | With mirror | ミラーあり | 带镜子
+앞에자석있음 | Magnet on front | 前面にマグネットあり | 正面带磁铁
+리딤포함 | Includes redeem code | 引き換えコード付き | 含兑换码
+스트랩포함 | Includes strap | ストラップ付き | 含挂绳
+메세지카드포함 | Includes message card | メッセージカード付き | 含留言卡
+받침대포함 | Includes base | 台座付き | 含底座
+특전엽서포함 | Includes bonus postcard | 特典ポストカード付き | 含特典明信片
+인게임프로필포함 | Includes in-game profile | ゲーム内プロフィール付き | 含游戏内头像
+가방포함 | Includes bag | バッグ付き | 含包
+밸크로3개포함 | Includes 3 Velcro strips | マジックテープ3個付き | 含3个魔术贴
+분리가능 | Detachable | 分離可能 | 可拆卸
+구성품개별구매가능 | Set items sold separately | 構成品は個別購入可能 | 单品可单独购买
+가운데캔뱃지설치가능 | Can badge fits in the middle | 中央に缶バッジ取付可能 | 中间可安装吧唧
+스탠드로활용가능 | Can be used as a stand | スタンドとして使用可能 | 可作支架使用
+피자구입시증정 | Gift with pizza purchase | ピザ購入時プレゼント | 购买披萨赠送
+7000엔이상구매증정 | Gift with 7000 JPY+ purchase | 7000円以上購入でプレゼント | 购满7000日元赠送
+7만원이상구매시랜덤 | Random with 70,000 KRW+ purchase | 7万ウォン以上購入でランダム | 购满7万韩元随机赠送
+일본중국같이판매 | Sold in both Japan and China | 日本・中国同時販売 | 日本中国同时销售
+오프라인온라인둘다 | Both offline and online | オフライン・オンライン両方 | 线下线上都有
+그 외 지류 | Other paper goods | その他紙類 | 其他纸品
+오프라인 이벤트 한정 | Offline event only | オフラインイベント限定 | 线下活动限定
+엽서세트구매사은품 | Gift with postcard set purchase | ポストカードセット購入特典 | 购买明信片套装赠品
+
+[price]
+위안 | CNY | %s元 | %s元
+원 | KRW | %sウォン | %s韩元
+엔 | JPY | %s円 | %s日元
+NT | TWD | %s台湾ドル | %s新台币
+TWD | TWD | %s台湾ドル | %s新台币
+타이완 | TWD | %s台湾ドル | %s新台币
+NY | TWD | %s台湾ドル | %s新台币
+미정 | TBD | 未定 | 未定
+모름 | Unknown | 不明 | 未知
+가격모름 | Price unknown | 価格不明 | 价格未知
+확인불가 | Unconfirmed | 確認不可 | 无法确认
+랜덤 | Random | ランダム | 随机
+구성품 | Set item | 構成品 | 单品
+행사참여 | Event participation | イベント参加 | 参与活动
+사은품 | Bonus gift | 購入特典 | 赠品
+증정품 | Gift | ノベルティ | 赠品
+tcg1탄 | TCG Vol. 1 | TCG第1弾 | TCG第一弹
+구매사은품 | Purchase bonus gift | 購入特典 | 购买赠品
+세트구성품 | Set item | セット構成品 | 套装单品
+세트구성품으로만 | Only as a set item | セット構成品のみ | 仅作为套装单品
+539세트만증정 | Only 539 sets given | 539セット限定プレゼント | 仅赠送539套
+포토카드세트종류 | Photo card set types | フォトカードセットの種類 | 小卡套装种类
+전체증정 | Given to all | 全員プレゼント | 全员赠送
+구매시증정 | Gift with purchase | 購入時プレゼント | 购买即赠
+단품구매가능 | Sold individually | 単品購入可能 | 可单独购买
+일러변경가능 | Art can be changed | イラスト変更可能 | 可换图
+캐릭세트굿즈포함 | Includes character set goods | キャラセットグッズ付き | 含角色套装周边
+발판포함 | Includes footrest | 足置き付き | 含脚踏
+음료구매시 | With drink purchase | ドリンク購入時 | 购买饮料时
+
+[word]
+세트 | Set | セット | 套装
+단품 | Single | 単品 | 单品
+타입 | Type | タイプ | 款式
+랜덤 | Random | ランダム | 随机
+증정품 | Gift | ノベルティ | 赠品
+증정 | Gift | プレゼント | 赠送
+사은품 | Bonus gift | 購入特典 | 赠品
+특전 | Bonus | 特典 | 特典
+구성품 | Set item | 構成品 | 单品
+테마 | Theme | テーマ | 主题
+스킨 | Skin | スキン | 皮肤
+포카 | Photo card | フォトカード | 小卡
+전신인형 | Full-body plush | 全身ぬいぐるみ | 全身玩偶
+전신 | Full-body | 全身 | 全身
+일러스트 | Illustration | イラスト | 插画
+온트렌드 | On-trend | オントレンド | 潮流
+한정 | Limited | 限定 | 限定
+단독 | Exclusive | 限定 | 独占
+중국 | China | 中国 | 中国
+일본 | Japan | 日本 | 日本
+대만 | Taiwan | 台湾 | 台湾
+한국 | Korea | 韓国 | 韩国
+싱가포르 | Singapore | シンガポール | 新加坡
+미국 | US | アメリカ | 美国
+오프라인 | Offline | オフライン | 线下
+온라인 | Online | オンライン | 线上
+이벤트 | Event | イベント | 活动
+행사참여 | Event participation | イベント参加 | 参与活动
+행사 | Event | イベント | 活动
+참여 | Participation | 参加 | 参与
+구매시 | With purchase | 購入時 | 购买时
+구매 | Purchase | 購入 | 购买
+구입시 | With purchase | 購入時 | 购买时
+구입 | Purchase | 購入 | 购买
+이상구매 | Purchase or more | 以上購入 | 以上购买
+이상주문 | Order or more | 以上注文 | 以上订单
+이상 | Or more | 以上 | 以上
+주문 | Order | 注文 | 订单
+음료 | Drink | ドリンク | 饮料
+음식 | Food | フード | 食物
+메뉴 | Menu | メニュー | 菜单
+피자 | Pizza | ピザ | 披萨
+핫도그 | Hot dog | ホットドッグ | 热狗
+추가 | Extra | 追加 | 追加
+웰컴 | Welcome | ウェルカム | 欢迎
+월컴 | Welcome | ウェルカム | 欢迎
+노벨티 | Novelty | ノベルティ | 赠品
+기념상자 | Commemorative box | 記念ボックス | 纪念盒
+기념표 | Commemorative ticket | 記念チケット | 纪念票
+기념 | Commemorative | 記念 | 纪念
+상자 | Box | 箱 | 盒
+개입 | pcs/pack | 個入り | 个装
+사각 | Square | スクエア | 方形
+원형 | Round | 丸型 | 圆形
+종 | kinds | 種 | 款
+개당 | Each | 1個 | 每个
+각 | Each | 各 | 各
+한팩당 | Per pack | 1パック | 每包
+팩 | Pack | パック | 包
+가능 | Available | 可能 | 可
+있음 | Included | あり | 有
+포함 | Included | 付き | 含
+전용 | Only | 専用 | 专用
+리빙 | Living | リビング | 生活
+수저 | Spoon & chopsticks | 箸とスプーン | 餐具
+핀뱃지 | Pin badge | ピンバッジ | 徽章
+클리어카드 | Clear card | クリアカード | 透明卡
+실링왁스 | Sealing wax | シーリングワックス | 火漆
+초콜릿 | Chocolate | チョコレート | 巧克力
+롤케익 | Roll cake | ロールケーキ | 蛋糕卷
+쟈스민티 | Jasmine tea | ジャスミンティー | 茉莉花茶
+고양이 | Cat | 猫 | 猫
+거북이 | Turtle | カメ | 乌龟
+꾹꾹복어 | Squishy pufferfish | ぷにぷにフグ | 捏捏河豚
+욕조견 | Bathtub dog | 湯船犬 | 浴缸狗
+바이크 | Bike | バイク | 摩托
+크로스백 | Crossbody bag | ショルダーバッグ | 斜挎包
+대길카드 | Good-luck card | 大吉カード | 大吉卡
+카드스티커 | Card sticker | カードステッカー | 卡贴
+노래나옴 | Plays music | 音楽が流れる | 会放音乐
+도장기능 | Stamp function | スタンプ機能 | 印章功能
+조명기능 | Light function | 照明機能 | 照明功能
+기능 | Function | 機能 | 功能
+LED | LED | LED | LED
+스탠드로활용 | Usable as stand | スタンドとして使用 | 可作支架
+활용 | Use | 活用 | 使用
+연결 | Connectable | 連結 | 可连接
+분리 | Detachable | 分離 | 可拆
+찍찍이 | Velcro | マジックテープ | 魔术贴
+밸크로 | Velcro | マジックテープ | 魔术贴
+받침대 | Base | 台座 | 底座
+앞에자석 | Magnet on front | 前面にマグネット | 正面带磁铁
+메세지카드 | Message card | メッセージカード | 留言卡
+특전엽서 | Bonus postcard | 特典ポストカード | 特典明信片
+리딤 | Redeem code | 引き換えコード | 兑换码
+인게임프로필 | In-game profile | ゲーム内プロフィール | 游戏内头像
+프로필 | Profile | プロフィール | 头像
+입장특전 | Admission bonus | 入場特典 | 入场特典
+입장 | Admission | 入場 | 入场
+일반 | General | 一般 | 普通
+일반판 | Standard edition | 通常版 | 普通版
+특별판 | Special edition | 特別版 | 特别版
+지지대 | Stand | スタンド | 支架
+태피스트리 | Tapestry | タペストリー | 挂毯
+오토바이 | Motorcycle | バイク | 摩托车
+VIP | VIP | VIP | VIP
+회원 | Member | 会員 | 会员
+비리비리 | bilibili | bilibili | bilibili
+티몰 | Tmall | Tmall | 天猫
+쿠로샵 | Kuro Shop | Kuroショップ | 库洛商城
+삼성팝업 | Samsung pop-up | Samsungポップアップ | 三星快闪
+팝업 | Pop-up | ポップアップ | 快闪店
+우승보상 | Winner reward | 優勝報酬 | 冠军奖励
+우승상품 | Winner prize | 優勝賞品 | 冠军奖品
+보상 | Reward | 報酬 | 奖励
+감사인사 | Thank-you note | お礼 | 感谢
+스탬프랠리 | Stamp rally | スタンプラリー | 集章活动
+스탬프투어 | Stamp tour | スタンプツアー | 集章巡游
+스탬프 | Stamp | スタンプ | 印章
+고득점 | High score | 高得点 | 高分
+랠리 | Rally | ラリー | 集章
+피날레 | Finale | フィナーレ | 终场
+대기줄 | Queue | 待機列 | 排队
+경품 | Prize | 景品 | 奖品
+추첨 | Lottery | 抽選 | 抽签
+뽑기 | Gacha | ガチャ | 抽取
+미니게임 | Mini game | ミニゲーム | 小游戏
+구호외치기 | Chant | 掛け声 | 喊口号
+코스하면줌 | Given for cosplay | コスプレで配布 | cos即送
+앱 | App | アプリ | APP
+시크릿 | Secret | シークレット | 隐藏款
+라스트원상 | Last One prize | ラストワン賞 | 最终赏
+상 | prize | 賞 | 赏
+석 | seat | 席 | 席
+티켓 | Ticket | チケット | 门票
+프리미엄 | Premium | プレミアム | 高级
+초회 | First-run | 初回 | 首批
+옵션에따라다름 | Varies by option | オプションによる | 视选项而定
+단체 | Group | 団体 | 团体
+재화 | Currency | 通貨 | 货币
+휘장 | Insignia | 徽章 | 徽章
+연각렙인증 | Level verification | レベル認証 | 等级认证
+갈축 | Brown switch | 茶軸 | 茶轴
+적축 | Red switch | 赤軸 | 红轴
+청축 | Blue switch | 青軸 | 青轴
+카일아이스크림프로축 | Kailh Ice Cream Pro switch | Kailh Ice Cream Pro軸 | 凯华冰淇淋Pro轴
+신권의검 | Sword of the New Era | 新権の剣 | 新权之剑
+인권의검 | Sword of Humanity | 人権の剣 | 人权之剑
+손인형 | Hand puppet | パペット | 手偶
+부품 | Part | パーツ | 部件
+눈뜬 | Eyes-open | 目開き | 睁眼
+손 | Hand | 手 | 手
+병 | Bottle | 瓶 | 瓶
+실크 | Silk | シルク | 丝绸
+일러변경 | Art change | イラスト変更 | 换图
+캐릭세트굿즈 | Character set goods | キャラセットグッズ | 角色套装周边
+굿즈박스 | Goods box | グッズボックス | 周边盒
+굿즈 | Goods | グッズ | 周边
+애니메이트 | animate | アニメイト | animate
+포인트 | points | ポイント | 积分
+패키지 | Package | パッケージ | 礼包
+전체 | All | 全員 | 全部
+트레이 | Tray | トレー | 托盘
+타투스티커 | Tattoo sticker | タトゥーシール | 纹身贴
+지류 | Paper goods | 紙類 | 纸品
+그 외 | Others | その他 | 其他
+종이봉투 | Paper bag | 紙袋 | 纸袋
+스탬프종이 | Stamp sheet | スタンプ用紙 | 集章纸
+접이식 | Foldable | 折りたたみ | 折叠
+가운데캔뱃지설치 | Can badge fits in the middle | 中央に缶バッジ取付 | 中间可装吧唧
+설치 | Mount | 取付 | 安装
+엽서세트구매사은품 | Postcard set purchase gift | ポストカードセット購入特典 | 明信片套装购买赠品
+일정갯수구매이상 | With a minimum purchase | 一定数以上購入 | 购满一定数量
+음료구매추가 | Extra with drink purchase | ドリンク購入で追加 | 购买饮料追加
+등신대사이즈 | Life size | 等身大サイズ | 等身尺寸
+사이즈 | Size | サイズ | 尺寸
+그네 | Swing | ブランコ | 秋千
+세라믹 | Ceramic | セラミック | 陶瓷
+입체 | 3D | 立体 | 立体
+쿠션키링 | Cushion keychain | クッションキーホルダー | 抱枕挂件
+접시 | Plate | 皿 | 盘子
+플레이트 | Plate | プレート | 盘
+수납시쿠션 | Becomes a cushion when folded | 収納時クッション | 收纳后为抱枕
+인형가방 | Plush bag | ぬいぐるみバッグ | 玩偶包
+개인 | Personal | 個人 | 个人
+SNS | SNS | SNS | SNS
+모니터 | Monitor | モニター | 显示器
+세트구성 | Set contents | セット構成 | 套装内容
+구성 | Contents | 構成 | 内容
+개별구매 | Sold separately | 個別購入 | 单独购买
+개별 | Individual | 個別 | 单独
+캔뱃지증정 | Can badge gift | 缶バッジプレゼント | 赠送吧唧
+버전 | version | バージョン | 版本
+같이판매 | Sold together | 同時販売 | 同时销售
+판매 | Sale | 販売 | 销售
+둘다 | Both | 両方 | 都有
+카카오톡 | KakaoTalk | カカオトーク | KakaoTalk
+솔라5 | Solar 5 | ソーラー5 | Solar 5
+도도거 | Dodger | Dodger | Dodger
+피자라 | PIZZA-LA | ピザーラ | PIZZA-LA
+바람의가호 | Wind's Blessing | 風の加護 | 风之加护
+봄날의날개 | Wings of Spring | 春の翼 | 春日之翼
+피안의멜로디 | Melody of the Other Shore | 彼岸のメロディ | 彼岸的旋律
+조수와뭇별 | Tides and Stars | 潮と星々 | 潮汐与群星
+여별 | Fox Constellation | 狐の星座 | 狐之星座
+현령 | Xianling | 県令 | 县令
+에미메스 | Aemeath | エイメス | 爱弥斯
+파우인 | Shorekeeper | ショアキーパー | 守岸人
+LD | LD | LD | LD
+SD | SD | SD | SD
+ID카드 | ID card | IDカード | ID卡
+포토카드 | Photo card | フォトカード | 小卡
+공식 | Official | 公式 | 官方
+위안 | CNY | 元 | 元
+엔 | JPY | 円 | 日元
+원 | KRW | ウォン | 韩元
+아크릴 | Acrylic | アクリル | 亚克力
+키트 | Kit | キット | 套件
+미터 | m | m | 米
+값 | Price | 代金 | 费用
+발판 | Footrest | 足置き | 脚踏
+바이퍼 | Viper | Viper | 蝰蛇
+블랙위도우 | BlackWidow | BlackWidow | 黑寡妇蜘蛛
+품으로만 | only as set item | 構成品のみ | 仅作为单品
+대마왕 | Great Demon King | 大魔王 | 大魔王

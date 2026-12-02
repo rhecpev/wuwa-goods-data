@@ -1155,6 +1155,29 @@
     #stitchTab .layout { grid-template-columns: 1fr; }
     #stitchTab .cell .remove { opacity: 1; }
   }
+  /* 번역 탭 */
+  .tr-form { margin-top: 6px; }
+  .tr-note { margin: 4px 0 0; font-size: 12px; }
+  .link-btn { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font-size: 12px; }
+  .tr-table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  .tr-table th, .tr-table td { border-bottom: 1px solid var(--line, #ddd); padding: 6px 4px; text-align: left; vertical-align: middle; font-size: 13px; }
+  .tr-table td.ko { white-space: nowrap; font-weight: 600; }
+  .tr-table td.ko small { display: block; font-weight: normal; color: var(--muted, #888); max-width: 260px; overflow: hidden; text-overflow: ellipsis; }
+  .tr-table input, #i18nSearch, #i18nPasteText {
+    width: 100%; box-sizing: border-box; min-width: 0;
+    height: 34px; padding: 0 10px;
+    border: 1px solid var(--line); border-radius: 8px;
+    background: var(--bg); color: var(--text);
+  }
+  #i18nPasteText { height: auto; padding: 8px 10px; }
+  .tr-table td.act button {
+    padding: 6px 12px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--surface-2); color: var(--text);
+  }
+  .tr-table td.act button:disabled { opacity: .45; }
+  .tr-table input.suggested { color: var(--muted, #888); font-style: italic; }
+  .tr-table td.act { width: 64px; text-align: right; }
+  textarea.full { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: 12px; }
 </style>
 </head>
 <body>
@@ -1171,6 +1194,7 @@
         <button role="tab" data-view="stitch" aria-selected="false">합치기</button>
         <button role="tab" data-view="build" aria-selected="false">JSON 생성</button>
         <button role="tab" data-view="issues" aria-selected="false">문제<small id="issuesTotal"></small></button>
+        <button role="tab" data-view="i18n" aria-selected="false">번역<small id="i18nTotal"></small></button>
         <button role="tab" data-view="push" aria-selected="false">올리기</button>
       </div>
     </div>
@@ -1247,6 +1271,12 @@
           <input id="charaFile" type="file" accept="image/*">
         </label>
       </div>
+      <div class="form tr-form">
+        <label>영어 이름 <input id="charaEn" type="text" autocomplete="off" placeholder="공식 표기 (예: Camellya)"></label>
+        <label>일본어 이름 <input id="charaJa" type="text" autocomplete="off" placeholder="公式表記 (例: ツバキ)"></label>
+        <label>중국어 이름 <input id="charaZh" type="text" autocomplete="off" placeholder="官方译名 (例: 椿)"></label>
+      </div>
+      <p class="muted tr-note">세 칸을 모두 채우면 번역표(i18n/source.txt)에도 저장합니다. 비워 두면 번역 탭에서 나중에 채울 수 있어요. <button id="charaOfficial" type="button" class="link-btn">encore.moe에서 공식 이름 불러오기</button></p>
       <div id="charaPreview" class="preview" hidden>
         <img id="charaPreviewImg" alt="">
         <div id="charaPreviewInfo" class="muted"></div>
@@ -1299,6 +1329,15 @@
           </label>
           <label>날짜
             <input id="addDate" type="date">
+          </label>
+          <label>영어 이름 <small class="muted">(번역 · 버전 시리즈는 비워도 됨)</small>
+            <input id="addNameEn" type="text" autocomplete="off" placeholder="예: KUROFEST 2025">
+          </label>
+          <label>일본어 이름
+            <input id="addNameJa" type="text" autocomplete="off">
+          </label>
+          <label>중국어 이름
+            <input id="addNameZh" type="text" autocomplete="off">
           </label>
           <div class="main-field">
             <div class="main-head">
@@ -1564,6 +1603,35 @@
     </div>
   </section>
 
+  <section id="i18nTab" hidden>
+    <div class="panel">
+      <h2>번역</h2>
+      <p>앱·웹의 영어·일본어·중국어 화면에 보일 굿즈 데이터 번역입니다. 원본은 <code>i18n/source.txt</code>이고, 저장하면 <code>i18n/en·ja·zh.json</code>이 바로 다시 만들어집니다. 올리기 탭에서 푸시하면 앱·웹이 다음 업데이트 때 받아 갑니다.</p>
+      <p class="muted">번역이 없는 값은 앱에서 한국어 그대로 보입니다. 메모·가격·종류는 아래 '낱말'만 채워도 조합해서 번역됩니다(예: 데니아 + 키보드 + 세트 + 특전). 회색 글씨로 채워진 칸은 이미 있는 낱말로 만든 추천이니 확인 후 저장하세요.</p>
+      <div class="row">
+        <button id="i18nRefresh" type="button">다시 검사</button>
+        <button id="i18nCopy" type="button">빠진 것 목록 복사</button>
+        <button id="i18nPasteToggle" type="button">붙여 넣어 채우기</button>
+        <span id="i18nStatus" class="muted"></span>
+      </div>
+      <div id="i18nPaste" hidden>
+        <p class="muted">한 줄에 <code>구역 | 한국어 | English | 日本語 | 简体中文</code> 형식으로 붙여 넣으세요. '빠진 것 목록 복사'로 복사한 목록을 Claude에게 번역을 맡긴 뒤 그대로 붙여 넣으면 됩니다. 구역: chara(캐릭터) · series(시리즈) · country(국가) · category(종류) · memo(메모 통째) · price(가격) · word(낱말)</p>
+        <textarea id="i18nPasteText" rows="8" class="full" spellcheck="false"></textarea>
+        <div class="row">
+          <button id="i18nPasteSave" type="button" class="primary">붙여 넣은 번역 저장</button>
+        </div>
+      </div>
+    </div>
+    <div id="i18nResult"></div>
+    <div class="panel">
+      <h3>번역표에서 찾아 고치기</h3>
+      <div class="row">
+        <input id="i18nSearch" type="search" class="full" autocomplete="off" placeholder="한국어·영어·일본어·중국어로 찾기">
+      </div>
+      <div id="i18nSearchResult"></div>
+    </div>
+  </section>
+
   <section id="pushTab" hidden>
     <div class="panel">
       <h2>올리기</h2>
@@ -1816,13 +1884,14 @@ function apply() {
   for (const tab of document.querySelectorAll(".tabs button")) {
     tab.setAttribute("aria-selected", String(tab.dataset.view === state.view));
   }
-  const isBuild = ["build", "issues", "chara", "add", "stitch", "push"].includes(state.view);
+  const isBuild = ["build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view);
   $("build").hidden = state.view !== "build";
   $("issues").hidden = state.view !== "issues";
   $("characters").hidden = state.view !== "chara";
   $("addTab").hidden = state.view !== "add";
   $("stitchTab").hidden = state.view !== "stitch";
   $("pushTab").hidden = state.view !== "push";
+  $("i18nTab").hidden = state.view !== "i18n";
   $("browse").hidden = isBuild;
   $("filters").hidden = isBuild;
   if (isBuild) {
@@ -1831,6 +1900,7 @@ function apply() {
     else if (state.view === "add") renderAdd();
     else if (state.view === "stitch") renderStitch();
     else if (state.view === "push") renderPush();
+    else if (state.view === "i18n") renderI18n();
     else if (!scanStarted) runScan();
     return;
   }
@@ -2026,7 +2096,7 @@ function readHash() {
     if (params.has(key)) state[key] = params.get(key);
   }
   if (state.sort !== "asc") state.sort = "desc";
-  if (!["series", "goods", "build", "issues", "chara", "add", "stitch", "push"].includes(state.view)) state.view = "series";
+  if (!["series", "goods", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view)) state.view = "series";
   if (state.series && !seriesByName.has(state.series)) state.series = "";
 }
 
@@ -2833,6 +2903,7 @@ function editCharacter(chara) {
   charaImage = null;
   $("charaName").value = chara ? chara.charaNm : "";
   $("charaFile").value = "";
+  fillCharaTranslation(chara ? chara.charaNm.trim() : "");
   $("charaStatus").textContent = "";
   renderCharacters();
   if (chara) $("characters").scrollIntoView({ block: "start" });
@@ -2929,8 +3000,10 @@ async function sendCharacter(body, doneMessage) {
     $("charaFile").value = "";
     scanStarted = false; // 캐릭터 목록이 바뀌었으니 다음에 생성·문제 탭을 열 때 다시 검사
     addReady = false;
+    const savedName = body.action === "delete" ? "" : (body.newName || body.name || "").trim();
+    const trNote = body.action === "delete" ? "" : await saveCharaTranslation(savedName);
     $("charaStatus").dataset.keep = "1";
-    $("charaStatus").textContent = doneMessage(data);
+    $("charaStatus").textContent = doneMessage(data) + trNote;
     await load();
   } catch (error) {
     $("charaStatus").dataset.keep = "1";
@@ -4096,6 +4169,8 @@ async function submitAdd() {
     const data = await res.json();
     if (!res.ok) throw new Error(data.error || res.status);
 
+    // 새 시리즈면 적어 둔 번역을 번역표에 넣는다(세 칸이 다 있을 때만)
+    if (!series.folder) await saveSeriesTranslation(series.name);
     // 넣은 사진을 JSON에 반영하도록 생성 탭으로 넘어간다
     clearAdd();
     addReady = false;
@@ -5215,6 +5290,9 @@ async function renderPush(log) {
     }
   }
 
+  const trBox = i18nWarnBox(await loadI18n());
+  if (trBox) out.append(trBox);
+
   const nothing = !status.changes.length && !status.ahead;
   if (nothing) {
     const fine = el("div", "issue ok");
@@ -5302,6 +5380,11 @@ async function runScan() {
     $("issuesTotal").textContent = problemCount(scanData.problems).toLocaleString();
     renderBuild(scanData);
     renderIssues(scanData);
+    // 번역도 데이터 검사의 하나로 같이 보여 준다(올리기를 막지는 않는다)
+    loadI18n().then((data) => {
+      const box = i18nWarnBox(data);
+      if (box) $("issuesResult").prepend(box);
+    });
   } catch (error) {
     for (const id of ["buildStatus", "issuesStatus"]) $(id).textContent = "";
     for (const id of ["buildResult", "issuesResult"]) {
@@ -5672,6 +5755,320 @@ load().catch((error) => {
   readHash();
   apply();
 });
+
+// ── 번역 탭: 굿즈 데이터 번역표(i18n/source.txt) ─────────────────────────────
+// 서버(serve.py)의 api/i18n 이 번역표 전체와 '데이터에서 아직 번역이 안 된 값'(추천 포함)을 준다.
+// 캐릭터 추가·시리즈 추가 화면에서 적은 번역도 같은 곳에 저장하고, 문제·올리기 탭은 빠진 개수를 알려 준다.
+
+const I18N_SECTION_LABEL = {
+  chara: "캐릭터",
+  country: "국가",
+  series: "시리즈",
+  category: "종류(카테고리)",
+  memo: "메모(통째)",
+  price: "가격",
+  word: "낱말 (메모·가격·종류를 쪼개 번역할 때 쓰는 말)",
+};
+const I18N_LANGS = [["en", "English"], ["ja", "日本語"], ["zh", "简体中文"]];
+let i18nData = null; // { entries: {section: {ko: [en, ja, zh]}}, missing: [...] }
+
+async function loadI18n() {
+  if (!(await checkServer())) return null;
+  try {
+    const res = await fetch("api/i18n", { cache: "no-store" });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || res.status);
+    i18nData = data;
+  } catch (error) {
+    console.warn("번역표 읽기 실패", error);
+    i18nData = null;
+  }
+  $("i18nTotal").textContent = i18nData && i18nData.missing.length ? i18nData.missing.length.toLocaleString() : "";
+  return i18nData;
+}
+
+/** 번역 저장. entries: [{section, ko, en, ja, zh}] */
+async function saveI18n(entries) {
+  const res = await fetch("api/i18n", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "X-Goods-Save": "1" },
+    body: JSON.stringify({ entries }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || res.status);
+  await loadI18n();
+  return data;
+}
+
+/** 한 줄: 한국어 | 영어 | 일본어 | 중국어 | 저장. initial 은 [en, ja, zh], suggested 면 추천값 표시 */
+function i18nRow(section, ko, note, initial, suggested, onSaved) {
+  const tr = el("tr");
+  const koCell = el("td", "ko", ko);
+  if (note) koCell.append(el("small", "", note));
+  tr.append(koCell);
+  const inputs = I18N_LANGS.map(([lang, label], i) => {
+    const input = el("input");
+    input.type = "text";
+    input.placeholder = label;
+    input.value = initial[i] || "";
+    input.dataset.lang = lang;
+    if (suggested && input.value) input.classList.add("suggested");
+    input.oninput = () => input.classList.remove("suggested");
+    const td = el("td");
+    td.append(input);
+    tr.append(td);
+    return input;
+  });
+  const button = el("button", "", "저장");
+  button.type = "button";
+  const act = el("td", "act");
+  act.append(button);
+  tr.append(act);
+  const entry = () => {
+    const [en, ja, zh] = inputs.map((x) => x.value.trim());
+    return en && ja && zh ? { section, ko, en, ja, zh } : null;
+  };
+  button.onclick = async () => {
+    const e = entry();
+    if (!e) {
+      $("i18nStatus").textContent = `'${ko}': 세 칸을 모두 채워야 저장합니다.`;
+      return;
+    }
+    button.disabled = true;
+    try {
+      await saveI18n([e]);
+      $("i18nStatus").textContent = `저장했습니다: ${ko}`;
+      onSaved?.();
+    } catch (error) {
+      $("i18nStatus").textContent = `저장 실패: ${error.message}`;
+      button.disabled = false;
+    }
+  };
+  tr.entry = entry;
+  return tr;
+}
+
+function i18nTable(rows) {
+  const table = el("table", "tr-table");
+  const head = el("tr");
+  for (const label of ["한국어", ...I18N_LANGS.map(([, l]) => l), ""]) head.append(el("th", "", label));
+  table.append(head, ...rows);
+  return table;
+}
+
+async function renderI18n() {
+  const out = $("i18nResult");
+  out.replaceChildren();
+  if (!(await checkServer())) {
+    $("i18nStatus").textContent = "python serve.py로 실행해야 번역을 저장할 수 있습니다.";
+    return;
+  }
+  $("i18nStatus").textContent = "번역 안 된 값 찾는 중…";
+  const data = await loadI18n();
+  if (!data) {
+    $("i18nStatus").textContent = "번역표를 읽지 못했습니다(i18n/source.txt 확인).";
+    return;
+  }
+  const missing = data.missing;
+  $("i18nStatus").textContent = missing.length ? `번역 안 된 값 ${missing.length}개` : "";
+  if (!missing.length) {
+    const fine = el("div", "issue ok");
+    fine.append(el("b", "", "데이터의 캐릭터·시리즈·종류·메모·가격이 모두 번역되어 있습니다."));
+    out.append(fine);
+  }
+  const bySection = new Map();
+  for (const m of missing) {
+    if (!bySection.has(m.section)) bySection.set(m.section, []);
+    bySection.get(m.section).push(m);
+  }
+  for (const [section, list] of bySection) {
+    const box = el("details", "issue warn");
+    box.open = true;
+    box.append(el("summary", "", `${I18N_SECTION_LABEL[section] || section} (${list.length})`));
+    const rows = list.map((m) => {
+      const note = [m.count > 1 ? `${m.count.toLocaleString()}곳` : "", m.sample].filter(Boolean).join(" · ");
+      const s = m.suggest || {};
+      const hasSuggest = Boolean(s.en || s.ja || s.zh);
+      return i18nRow(section, m.ko, note, [s.en, s.ja, s.zh], hasSuggest, () => renderI18n());
+    });
+    const saveAll = el("button", "primary", "채운 줄 모두 저장");
+    saveAll.type = "button";
+    saveAll.onclick = async () => {
+      const entries = rows.map((r) => r.entry()).filter(Boolean);
+      if (!entries.length) {
+        $("i18nStatus").textContent = "세 칸을 모두 채운 줄이 없습니다.";
+        return;
+      }
+      saveAll.disabled = true;
+      try {
+        await saveI18n(entries);
+        $("i18nStatus").textContent = `${entries.length}개를 저장했습니다.`;
+        renderI18n();
+      } catch (error) {
+        $("i18nStatus").textContent = `저장 실패: ${error.message}`;
+        saveAll.disabled = false;
+      }
+    };
+    const row = el("div", "row");
+    row.append(saveAll);
+    box.append(i18nTable(rows), row);
+    out.append(box);
+  }
+  renderI18nSearch();
+}
+
+function renderI18nSearch() {
+  const out = $("i18nSearchResult");
+  out.replaceChildren();
+  const q = $("i18nSearch").value.trim().toLowerCase();
+  if (!q || !i18nData) return;
+  const rows = [];
+  for (const [section, map] of Object.entries(i18nData.entries)) {
+    for (const [ko, values] of Object.entries(map)) {
+      if ([ko, ...values].some((v) => v.toLowerCase().includes(q))) {
+        rows.push(i18nRow(section, ko, I18N_SECTION_LABEL[section]?.split(" ")[0] || section, values, false, () => renderI18nSearch()));
+        if (rows.length >= 60) break;
+      }
+    }
+  }
+  if (!rows.length) out.append(el("p", "muted", "찾는 번역이 없습니다."));
+  else out.append(i18nTable(rows));
+}
+
+$("i18nRefresh").onclick = () => renderI18n();
+$("i18nSearch").oninput = () => renderI18nSearch();
+$("i18nPasteToggle").onclick = () => { $("i18nPaste").hidden = !$("i18nPaste").hidden; };
+$("i18nCopy").onclick = async () => {
+  if (!i18nData) await loadI18n();
+  const lines = (i18nData?.missing || []).map((m) => {
+    const s = m.suggest || {};
+    return `${m.section} | ${m.ko} | ${s.en || ""} | ${s.ja || ""} | ${s.zh || ""}`;
+  });
+  if (!lines.length) {
+    $("i18nStatus").textContent = "빠진 번역이 없습니다.";
+    return;
+  }
+  const text =
+    "# 명조 굿즈 데이터 번역. 빈 칸(영어 | 일본어 | 중국어 간체)을 채워 주세요. 캐릭터·행사 이름은 공식 표기로.\n" +
+    "# 구역 | 한국어 | English | 日本語 | 简体中文\n" + lines.join("\n");
+  try {
+    await navigator.clipboard.writeText(text);
+    $("i18nStatus").textContent = `${lines.length}줄을 복사했습니다. 번역을 받은 뒤 '붙여 넣어 채우기'에 넣으세요.`;
+  } catch {
+    $("i18nPaste").hidden = false;
+    $("i18nPasteText").value = text;
+    $("i18nStatus").textContent = "복사하지 못해 아래 칸에 넣었습니다. 직접 복사하세요.";
+  }
+};
+$("i18nPasteSave").onclick = async () => {
+  const entries = [];
+  const bad = [];
+  for (const raw of $("i18nPasteText").value.split("\n")) {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) continue;
+    const cols = line.split("|").map((c) => c.trim());
+    if (cols.length !== 5 || !I18N_SECTION_LABEL[cols[0]] || cols.slice(1).some((c) => !c)) {
+      bad.push(line);
+      continue;
+    }
+    entries.push({ section: cols[0], ko: cols[1], en: cols[2], ja: cols[3], zh: cols[4] });
+  }
+  if (!entries.length) {
+    $("i18nStatus").textContent = bad.length ? `형식이 맞는 줄이 없습니다 (예: ${bad[0]})` : "붙여 넣은 내용이 없습니다.";
+    return;
+  }
+  $("i18nPasteSave").disabled = true;
+  try {
+    await saveI18n(entries);
+    $("i18nStatus").textContent = `${entries.length}개를 저장했습니다.` + (bad.length ? ` 형식이 안 맞아 건너뛴 줄 ${bad.length}개.` : "");
+    if (!bad.length) $("i18nPasteText").value = "";
+    renderI18n();
+  } catch (error) {
+    $("i18nStatus").textContent = `저장 실패: ${error.message}`;
+  } finally {
+    $("i18nPasteSave").disabled = false;
+  }
+};
+
+/** 문제·올리기 탭에 붙이는 안내: 번역 안 된 값 개수와 번역 탭 바로가기(막지는 않는다) */
+function i18nWarnBox(data) {
+  const missing = data?.missing || [];
+  if (!missing.length) return null;
+  const counts = new Map();
+  for (const m of missing) counts.set(m.section, (counts.get(m.section) || 0) + 1);
+  const box = el("div", "issue warn");
+  box.append(el("b", "", `번역 안 된 값 ${missing.length}개 `));
+  box.append(el("span", "muted", `(${[...counts].map(([s, n]) => `${(I18N_SECTION_LABEL[s] || s).split(" ")[0]} ${n}`).join(" · ")}) — 번역이 없으면 영어·일본어·중국어 화면에 한국어로 보입니다. `));
+  const link = el("a", "", "번역 탭에서 채우기");
+  link.href = "#view=i18n";
+  box.append(link);
+  return box;
+}
+
+// 캐릭터 추가 칸의 이름으로 encore.moe 공식 이름(영·일·중)을 불러와 채운다
+let encoreNames = null;
+$("charaOfficial").onclick = async () => {
+  const name = $("charaName").value.trim();
+  if (!name) {
+    $("charaStatus").textContent = "이름을 먼저 입력하세요.";
+    return;
+  }
+  $("charaStatus").textContent = "공식 이름 찾는 중…";
+  try {
+    if (!encoreNames) {
+      const res = await fetch("api/i18n/encore", { cache: "no-store" });
+      encoreNames = (await res.json()).names || {};
+    }
+    const found = encoreNames[name];
+    if (!found || !found.every(Boolean)) {
+      $("charaStatus").textContent = `encore.moe에 '${name}' 캐릭터가 없습니다(아직 안 나왔거나 이름이 다름). 직접 적어 주세요.`;
+      return;
+    }
+    [$("charaEn").value, $("charaJa").value, $("charaZh").value] = found;
+    $("charaStatus").textContent = `공식 이름을 채웠습니다: ${found.join(" / ")}`;
+  } catch (error) {
+    $("charaStatus").textContent = `불러오지 못했습니다: ${error.message}`;
+  }
+};
+
+/** 캐릭터 수정을 열 때 번역 칸을 지금 번역표 값으로 채운다 */
+async function fillCharaTranslation(name) {
+  for (const id of ["charaEn", "charaJa", "charaZh"]) $(id).value = "";
+  if (!name) return;
+  const data = i18nData || (await loadI18n());
+  const values = data?.entries?.chara?.[name];
+  if (values) [$("charaEn").value, $("charaJa").value, $("charaZh").value] = values;
+}
+
+/** 캐릭터 추가·수정이 끝난 뒤: 세 칸이 다 있으면 번역표에 저장한다 */
+async function saveCharaTranslation(name) {
+  const [en, ja, zh] = ["charaEn", "charaJa", "charaZh"].map((id) => $(id).value.trim());
+  for (const id of ["charaEn", "charaJa", "charaZh"]) $(id).value = "";
+  if (!name) return "";
+  if (!(en && ja && zh)) return en || ja || zh ? " · 번역은 세 칸이 다 있어야 저장해서 저장하지 않았습니다(번역 탭에서 채우세요)" : "";
+  try {
+    await saveI18n([{ section: "chara", ko: name, en, ja, zh }]);
+    return " · 번역 저장";
+  } catch (error) {
+    return ` · 번역 저장 실패: ${error.message}`;
+  }
+}
+
+/** 새 시리즈를 저장한 뒤: 세 칸이 다 있으면 번역표에 저장한다 */
+async function saveSeriesTranslation(name) {
+  const values = ["addNameEn", "addNameJa", "addNameZh"].map((id) => $(id).value.trim());
+  for (const id of ["addNameEn", "addNameJa", "addNameZh"]) $(id).value = "";
+  if (!name || !values.every(Boolean)) return;
+  const [en, ja, zh] = values;
+  try {
+    await saveI18n([{ section: "series", ko: name, en, ja, zh }]);
+  } catch (error) {
+    console.warn("시리즈 번역 저장 실패", error);
+  }
+}
+
+// 처음 열 때 번역 탭 옆에 빠진 개수를 띄운다
+loadI18n();
 </script>
 </body>
 </html>
