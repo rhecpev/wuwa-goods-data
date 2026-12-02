@@ -209,7 +209,28 @@ class Handler(SimpleHTTPRequestHandler):
             print("오류 기록 실패:", e)
         print("굿즈 추가 실패:", error)
 
+    # 이 PC에서 연 관리자 페이지만 받아 준다. 주소를 이 PC로 바꿔치기하는 공격(DNS 리바인딩)이나
+    # 다른 웹사이트가 보낸 요청은 Host·Origin 이 localhost 가 아니므로 거절한다.
+    LOCAL_HOSTS = ("127.0.0.1", "localhost", "[::1]")
+
+    def is_local_request(self):
+        def host_of(value):
+            value = (value or "").strip()
+            if "://" in value:
+                value = value.split("://", 1)[1]
+            value = value.split("/", 1)[0]
+            if value.startswith("["):
+                return value.split("]", 1)[0] + "]"
+            return value.rsplit(":", 1)[0] if ":" in value else value
+        if host_of(self.headers.get("Host")) not in self.LOCAL_HOSTS:
+            return False
+        origin = self.headers.get("Origin")
+        return not origin or host_of(origin) in self.LOCAL_HOSTS
+
     def do_GET(self):
+        if not self.is_local_request():
+            self.reply(403, {"error": "허용되지 않은 요청"})
+            return
         if self.path == "/api/ping":
             self.reply(200, {"save": True, "files": list(SAVE_FILES)})
             return
@@ -225,6 +246,9 @@ class Handler(SimpleHTTPRequestHandler):
         super().do_GET()
 
     def do_POST(self):
+        if not self.is_local_request():
+            self.reply(403, {"error": "허용되지 않은 요청"})
+            return
         if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/git/push", "/api/i18n"):
             self.reply(404, {"error": "없는 주소"})
             return

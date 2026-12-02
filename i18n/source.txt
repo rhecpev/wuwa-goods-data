@@ -525,7 +525,7 @@ LP그립 | LP grip | LPグリップ | LP支架
 시그리카아님주의 | Note: not Sigrika | 注意: シグリカではない | 注意：不是西格莉卡
 증정픔 | Gift | ノベルティ | 赠品
 사은푼 | Bonus gift | 購入特典 | 赠品
-여별 | Fox Constellation | 狐の星座 | 狐之星座
+여별 | Hsin | 心 | 心
 _웰컴세트 | Welcome set | ウェルカムセット | 欢迎套装
 2장 | 2 pcs | 2枚 | 2张
 여랑자랑연결가능 | Connects with Rover (F) | 漂泊者（女）と連結可能 | 可与漂泊者（女）连接
@@ -794,8 +794,8 @@ SNS | SNS | SNS | SNS
 봄날의날개 | Wings of Spring | 春の翼 | 春日之翼
 피안의멜로디 | Melody of the Other Shore | 彼岸のメロディ | 彼岸的旋律
 조수와뭇별 | Tides and Stars | 潮と星々 | 潮汐与群星
-여별 | Fox Constellation | 狐の星座 | 狐之星座
-현령 | Xianling | 県令 | 县令
+여별 | Hsin | 心 | 心
+현령 | Xuanling | 玄翎 | 玄翎
 에미메스 | Aemeath | エイメス | 爱弥斯
 파우인 | Shorekeeper | ショアキーパー | 守岸人
 LD | LD | LD | LD
