@@ -16,3 +16,12 @@ WuwaGoods 앱이 받아 가는 굿즈 데이터입니다. `도감 실행.bat`(�
 - `goods.json`이 비어 있으면 저장·푸시하지 않습니다. 빈 목록이 올라가면 앱이 모든 굿즈를 지우려 하기 때문입니다.
 
 `goodsId` 칸은 쓰지 않는 칸이라 항상 0입니다. 옛 버전 앱이 읽을 수 있어서 번호는 따로 `goodsUid`에 둡니다.
+
+## 썸네일 (thumb/)
+
+`thumb/`에는 `picture/` 사진마다 긴 변 720px 이하 WebP 썸네일이 같은 경로로 들어 있습니다(`picture/A/goods/B.png` → `thumb/A/goods/B.webp`).
+앱은 목록·카드처럼 작게 보이는 사진을 썸네일로 받고, 크게 볼 때만 원본을 받습니다.
+
+- 올리기 탭이 푸시 전에 `thumbs.py`로 썸네일을 사진에 맞춥니다. 새 사진은 만들고, 바뀐 사진은 다시 만들고, 지운 사진의 썸네일은 지웁니다. **Pillow가 필요합니다**(`pip install pillow`).
+- 직접 맞추려면 `python thumbs.py`, 전부 다시 만들려면 `python thumbs.py --all`.
+- `thumb/index.json`은 원본 내용 해시 목록이라 직접 고치지 마세요.

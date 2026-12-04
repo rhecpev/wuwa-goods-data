@@ -31,6 +31,11 @@ import build as i18n_build  # noqa: E402
 
 i18n_lock = threading.Lock()
 
+# 목록용 썸네일(thumb/). 올리기 탭이 푸시 전에 사진에 맞춘다.
+import thumbs  # noqa: E402
+
+thumbs_lock = threading.Lock()
+
 # 캐릭터 공식 이름: encore.moe API(명조 대미지 계산기와 같은 곳)에서 언어별 목록을 받아 Id 로 맞춘다. 하루 동안 기억한다.
 ENCORE_LIST = "https://api-v2.encore.moe/api/{lang}/character"
 ENCORE_LANGS = (("ko", "ko"), ("en", "en"), ("ja", "ja"), ("zh", "zh-Hans"))
@@ -787,6 +792,11 @@ class Handler(SimpleHTTPRequestHandler):
                 i18n_build.write_tables()
                 untranslated = len(i18n_build.find_missing())
             log.append("번역표(i18n/en·ja·zh.json)를 다시 만들었습니다" + (f" · 번역 안 된 값 {untranslated}개" if untranslated else ""))
+            # 목록용 썸네일(thumb/)을 사진에 맞춘다. 사진을 고쳤는데 썸네일이 낡으면 앱 목록에 옛 사진이 보인다
+            with thumbs_lock:
+                failed = []
+                made, removed = thumbs.sync(self.directory, log=failed.append)
+            log.append(f"썸네일: 새로 만듦 {made}개 · 지움 {removed}개" + ("\n" + "\n".join(failed) if failed else ""))
             if run("add", "-A") != 0:
                 raise RuntimeError("git add 실패")
             # 올릴 변경이 있을 때만 커밋한다 (지난번에 커밋만 되고 푸시가 실패했으면 푸시만)
