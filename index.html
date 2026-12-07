@@ -1178,6 +1178,34 @@
   .tr-table input.suggested { color: var(--muted, #888); font-style: italic; }
   .tr-table td.act { width: 64px; text-align: right; }
   textarea.full { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: 12px; }
+  /* 날짜 고르기: 앱과 같은 달력(월 달력 ↔ 연·월·일 휠) */
+  .dp {
+    position: absolute; z-index: 1000; width: 304px; padding: 14px 14px 8px;
+    background: var(--surface); color: var(--text);
+    border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
+    font-size: 14px; user-select: none;
+  }
+  .dp-head { display: flex; align-items: center; justify-content: space-between; padding: 0 4px 10px; border-bottom: 1px solid var(--line); }
+  .dp-title { background: none; border: 0; color: var(--text); font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; padding: 4px 2px; }
+  .dp-title::after { content: " ▾"; font-size: 11px; }
+  .dp.wheel .dp-title::after { content: " ▴"; }
+  .dp-nav button { background: none; border: 0; color: var(--text); font-size: 18px; width: 32px; height: 32px; border-radius: 50%; cursor: pointer; }
+  .dp-nav button:hover, .dp-title:hover { background: var(--accent-soft); }
+  .dp-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; padding: 8px 0 4px; text-align: center; }
+  .dp-wd { font-size: 12px; color: var(--muted); padding: 4px 0 6px; }
+  .dp-day { height: 36px; width: 36px; margin: 0 auto; border: 0; border-radius: 50%; background: none; color: var(--text); font: inherit; cursor: pointer; }
+  .dp-day:hover { background: var(--accent-soft); }
+  .dp-day.today { color: var(--accent); font-weight: 700; }
+  .dp-day.sel { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+  .dp-wheel { position: relative; display: grid; grid-template-columns: 1.3fr 1fr 1fr; padding: 8px 0; }
+  .dp-wheel::before { content: ""; position: absolute; left: 0; right: 0; top: calc(8px + 72px); height: 36px; border-top: 1px solid var(--accent); border-bottom: 1px solid var(--accent); pointer-events: none; }
+  .dp-col { height: 180px; overflow-y: auto; scroll-snap-type: y mandatory; scrollbar-width: none; padding: 72px 0; box-sizing: border-box; }
+  .dp-col::-webkit-scrollbar { display: none; }
+  .dp-item { height: 36px; line-height: 36px; text-align: center; scroll-snap-align: center; color: var(--muted); cursor: pointer; }
+  .dp-item.on { color: var(--text); font-weight: 700; }
+  .dp-foot { display: flex; justify-content: flex-end; gap: 4px; padding-top: 6px; }
+  .dp-foot button { background: none; border: 0; color: var(--accent); font: inherit; font-weight: 600; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+  .dp-foot button:hover { background: var(--accent-soft); }
 </style>
 </head>
 <body>
@@ -1328,7 +1356,7 @@
             <input id="addCountry" type="text" autocomplete="off" placeholder="예: 중국">
           </label>
           <label>날짜
-            <input id="addDate" type="date">
+            <input id="addDate" type="text" data-date inputmode="numeric" autocomplete="off" maxlength="10" placeholder="YYYY-MM-DD (누르면 달력)">
           </label>
           <label>영어 이름 <small class="muted">(번역 · 버전 시리즈는 비워도 됨)</small>
             <input id="addNameEn" type="text" autocomplete="off" placeholder="예: KUROFEST 2025">
@@ -3879,7 +3907,7 @@ function addSeriesState() {
   else if (BAD_PATH_CHARS.test(name) || name.endsWith(".")) problem = "시리즈 이름에 쓸 수 없는 글자가 있습니다.";
   else if (!country) problem = "국가를 입력하세요.";
   else if (/[_]/.test(country) || BAD_PATH_CHARS.test(country)) problem = "국가에 _ 같은 글자는 쓸 수 없습니다.";
-  else if (!date) problem = "날짜를 고르세요.";
+  else if (!isValidYmd(date)) problem = "날짜를 고르세요. (YYYY-MM-DD)";
   else if (addFolders.some((other) => other.toLowerCase() === newFolder.toLowerCase())) problem = `이미 있는 시리즈입니다: ${newFolder}`;
   else if (allSeries.some((s) => s.seriesNm === name)) problem = `같은 이름의 시리즈가 이미 있습니다: ${name}`;
   else if (!addMain) problem = "대표 이미지를 고르세요.";
@@ -6069,6 +6097,171 @@ async function saveSeriesTranslation(name) {
 
 // 처음 열 때 번역 탭 옆에 빠진 개수를 띄운다
 loadI18n();
+</script>
+<script>
+// 날짜 칸([data-date]): 누르면 앱과 같은 달력. 숫자만 쳐도 2026-12-07 처럼 하이픈을 넣는다.
+function isValidYmd(v) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v || ""));
+  if (!m) return false;
+  const y = +m[1], mo = +m[2], d = +m[3];
+  return mo >= 1 && mo <= 12 && d >= 1 && d <= new Date(y, mo, 0).getDate();
+}
+(() => {
+  const ITEM = 36;
+  const pad = (n) => String(n).padStart(2, "0");
+  const fmt = (o) => `${o.y}-${pad(o.m)}-${pad(o.d)}`;
+  const daysIn = (y, m) => new Date(y, m, 0).getDate();
+  const today = () => { const t = new Date(); return { y: t.getFullYear(), m: t.getMonth() + 1, d: t.getDate() }; };
+  const parse = (v) => isValidYmd(v) ? { y: +v.slice(0, 4), m: +v.slice(5, 7), d: +v.slice(8, 10) } : null;
+  let pop = null, target = null, sel = null, view = null, wheel = false;
+
+  function mk(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function open(input) {
+    if (pop && target === input) return;
+    close();
+    target = input;
+    sel = parse(input.value) || today();
+    view = { y: sel.y, m: sel.m };
+    wheel = false;
+    pop = mk("div", "dp");
+    document.body.append(pop);
+    render();
+  }
+  function close() { if (pop) pop.remove(); pop = null; target = null; }
+  function apply() {
+    if (!target) return;
+    target.value = fmt(sel);
+    const t = target;
+    close();
+    t.dispatchEvent(new Event("input", { bubbles: true }));
+    t.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+  function place() {
+    const r = target.getBoundingClientRect();
+    const w = pop.offsetWidth, h = pop.offsetHeight;
+    let left = r.left + window.scrollX;
+    left = Math.min(left, window.scrollX + document.documentElement.clientWidth - w - 8);
+    let top = r.bottom + window.scrollY + 6;
+    // 아래 공간이 모자라면 칸 위로
+    if (r.bottom + h + 6 > window.innerHeight && r.top - h - 6 > 0) top = r.top + window.scrollY - h - 6;
+    pop.style.left = Math.max(8, left) + "px";
+    pop.style.top = top + "px";
+  }
+  function render() {
+    pop.replaceChildren();
+    pop.classList.toggle("wheel", wheel);
+    const head = mk("div", "dp-head");
+    const title = mk("button", "dp-title", `${view.y}년 ${view.m}월`);
+    title.type = "button";
+    title.onclick = () => { wheel = !wheel; render(); };
+    head.append(title);
+    if (!wheel) {
+      const nav = mk("div", "dp-nav");
+      const prev = mk("button", "", "‹"), next = mk("button", "", "›");
+      prev.type = next.type = "button";
+      prev.title = "이전 달"; next.title = "다음 달";
+      prev.onclick = () => { view = view.m === 1 ? { y: view.y - 1, m: 12 } : { y: view.y, m: view.m - 1 }; render(); };
+      next.onclick = () => { view = view.m === 12 ? { y: view.y + 1, m: 1 } : { y: view.y, m: view.m + 1 }; render(); };
+      nav.append(prev, next);
+      head.append(nav);
+    }
+    pop.append(head);
+    if (wheel) renderWheel(); else renderGrid();
+    const foot = mk("div", "dp-foot");
+    const bt = (text, fn) => { const b = mk("button", "", text); b.type = "button"; b.onclick = fn; foot.append(b); };
+    bt("오늘", () => { sel = today(); view = { y: sel.y, m: sel.m }; render(); });
+    bt("취소", close);
+    bt("확인", apply);
+    pop.append(foot);
+    place();
+  }
+  function renderGrid() {
+    const grid = mk("div", "dp-grid");
+    for (const w of ["일", "월", "화", "수", "목", "금", "토"]) grid.append(mk("div", "dp-wd", w));
+    const first = new Date(view.y, view.m - 1, 1).getDay();
+    for (let i = 0; i < first; i++) grid.append(mk("div"));
+    const t = today();
+    for (let d = 1; d <= daysIn(view.y, view.m); d++) {
+      const b = mk("button", "dp-day", String(d));
+      b.type = "button";
+      if (view.y === t.y && view.m === t.m && d === t.d) b.classList.add("today");
+      if (view.y === sel.y && view.m === sel.m && d === sel.d) b.classList.add("sel");
+      b.onclick = () => { sel = { y: view.y, m: view.m, d }; render(); };
+      b.ondblclick = () => { sel = { y: view.y, m: view.m, d }; apply(); };
+      grid.append(b);
+    }
+    pop.append(grid);
+  }
+  function renderWheel() {
+    const wrap = mk("div", "dp-wheel");
+    const t = today();
+    const years = [];
+    for (let y = Math.min(sel.y, t.y) - 10; y <= Math.max(sel.y, t.y) + 5; y++) years.push(y);
+    const cols = [
+      { values: years, label: (v) => `${v}년`, get: () => sel.y, set: (v) => { sel.y = v; } },
+      { values: Array.from({ length: 12 }, (_, i) => i + 1), label: (v) => `${v}월`, get: () => sel.m, set: (v) => { sel.m = v; } },
+      { values: Array.from({ length: daysIn(sel.y, sel.m) }, (_, i) => i + 1), label: (v) => `${v}일`, get: () => sel.d, set: (v) => { sel.d = v; } },
+    ];
+    const els = cols.map((c) => {
+      const col = mk("div", "dp-col");
+      c.values.forEach((v, i) => {
+        const it = mk("div", "dp-item" + (v === c.get() ? " on" : ""), c.label(v));
+        it.onclick = () => col.scrollTo({ top: i * ITEM, behavior: "smooth" });
+        col.append(it);
+      });
+      // 마우스 휠 한 칸에 한 줄씩(기본은 한 번에 여러 줄을 건너뛴다)
+      col.addEventListener("wheel", (e) => {
+        e.preventDefault();
+        const i = Math.max(0, Math.min(c.values.length - 1, Math.round(col.scrollTop / ITEM) + Math.sign(e.deltaY)));
+        col.scrollTo({ top: i * ITEM, behavior: "smooth" });
+      }, { passive: false });
+      let timer = 0;
+      col.addEventListener("scroll", () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          const i = Math.max(0, Math.min(c.values.length - 1, Math.round(col.scrollTop / ITEM)));
+          if (c.values[i] === c.get()) return;
+          c.set(c.values[i]);
+          sel.d = Math.min(sel.d, daysIn(sel.y, sel.m));
+          view = { y: sel.y, m: sel.m };
+          render();
+        }, 140);
+      });
+      wrap.append(col);
+      return col;
+    });
+    pop.append(wrap);
+    // 그린 뒤 고른 값이 가운데 줄에 오게
+    requestAnimationFrame(() => cols.forEach((c, k) => { els[k].scrollTop = c.values.indexOf(c.get()) * ITEM; }));
+  }
+
+  document.addEventListener("focusin", (e) => { if (e.target.matches && e.target.matches("input[data-date]")) open(e.target); });
+  document.addEventListener("click", (e) => { if (e.target.matches && e.target.matches("input[data-date]")) open(e.target); });
+  document.addEventListener("pointerdown", (e) => {
+    if (pop && !pop.contains(e.target) && e.target !== target) close();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!pop) return;
+    if (e.key === "Escape") { close(); e.preventDefault(); }
+    else if (e.key === "Enter" && document.activeElement === target) { apply(); e.preventDefault(); }
+  });
+  window.addEventListener("resize", () => { if (pop) place(); });
+  document.addEventListener("scroll", () => { if (pop) place(); }, true);
+  // 숫자만 쳐도 YYYY-MM-DD 로. 다 맞게 치면 달력도 그 날짜로 옮긴다.
+  document.addEventListener("input", (e) => {
+    const el = e.target;
+    if (!el.matches || !el.matches("input[data-date]")) return;
+    if (e.inputType && e.inputType.startsWith("delete")) return;
+    const digits = el.value.replace(/\D/g, "").slice(0, 8);
+    const v = digits.length > 6 ? `${digits.slice(0, 4)}-${digits.slice(4, 6)}-${digits.slice(6)}`
+      : digits.length > 4 ? `${digits.slice(0, 4)}-${digits.slice(4)}` : digits;
+    // 잡는 단계에서 먼저 바꿔 두므로 칸의 원래 처리(oninput)는 바뀐 값을 받는다
+    if (v !== el.value) el.value = v;
+    const p = parse(v);
+    if (p && pop && target === el) { sel = p; view = { y: p.y, m: p.m }; render(); }
+  }, true);
+})();
 </script>
 </body>
 </html>
