@@ -2232,6 +2232,17 @@ function stripExtension(name) {
 }
 
 // tree: Map<시리즈 폴더명, { files: string[], goods: string[] | null }>
+// 캐릭터가 많아 파일 이름이 너무 길어지는 굿즈는 서버가 캐릭터 칸을 "첫캐릭터외N명"으로 줄여 저장하고,
+// 전체 캐릭터 목록을 시리즈 폴더의 charas.json 에 {파일 이름: "캐릭터,…"} 로 적는다 (git 은 255바이트 넘는 이름을 못 다룬다).
+const CHARAS_FILE = "charas.json";
+
+/** 파일 이름에서 확장자를 뺀 내용을 칸별로. 캐릭터를 줄인 파일은 charas.json 의 전체 목록으로 되돌린다. */
+function goodsNameParts(filename, charas) {
+  const parts = stripExtension(filename).split("_");
+  if (charas && Object.prototype.hasOwnProperty.call(charas, filename)) parts[0] = charas[filename];
+  return parts;
+}
+
 function generateData(tree, validCharacters, existingCategories) {
   const result = {
     series: [],
@@ -2269,13 +2280,13 @@ function generateData(tree, validCharacters, existingCategories) {
     const sameContent = new Map();
     if (entry.goods) {
       for (const filename of [...entry.goods].sort()) {
-        const goodsParts = stripExtension(filename).split("_");
+        const goodsParts = goodsNameParts(filename, entry.charas);
         if (goodsParts.length < 3) {
           result.skippedFiles.push(`${folder}/goods/${filename}`);
           continue;
         }
         // 파일명에서 확장자를 뺀 부분이 곧 캐릭터·카테고리·가격·메모다
-        const content = stripExtension(filename).toLowerCase();
+        const content = goodsParts.join("_").toLowerCase();
         if (!sameContent.has(content)) sameContent.set(content, []);
         sameContent.get(content).push(filename);
         const [chara, category, price] = goodsParts;
@@ -2358,6 +2369,10 @@ async function readFromServer() {
         if (!goods) throw new Error(`폴더 목록을 읽지 못했습니다: ${folder}/goods`);
         entry.goods = goods.files;
       }
+      if (listing.files.includes(CHARAS_FILE)) {
+        entry.charas = await siteJson(`${base}${CHARAS_FILE}`);
+        if (!entry.charas) throw new Error(`${folder}/${CHARAS_FILE} 을 읽지 못했습니다`);
+      }
       tree.set(folder, entry);
       $("buildStatus").textContent = `picture 폴더 읽는 중… ${tree.size} / ${top.dirs.length}`;
     }
@@ -2390,6 +2405,12 @@ async function readFromGitHub() {
     }
   }
   if (!tree.size) throw new Error("저장소에 picture 폴더가 없습니다.");
+  for (const [folder, entry] of tree) {
+    if (!entry.files.includes(CHARAS_FILE)) continue;
+    const res = await fetch(`${RAW_PREFIX}picture/${encodeURIComponent(folder)}/${CHARAS_FILE}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`${folder}/${CHARAS_FILE} 을 읽지 못했습니다 (${res.status})`);
+    entry.charas = await res.json();
+  }
   return { tree, shas, rootFiles, label: `GitHub ${REPO} (${BRANCH} 브랜치에 올라간 상태)` };
 }
 
@@ -2497,7 +2518,7 @@ function collectProblems(source, result) {
       }
     }
     for (const name of entry.files) {
-      if (!themes.includes(name)) looseFiles.push({ path: `${folder}/${name}`, caption: name, keepExtension: true });
+      if (!themes.includes(name) && name !== CHARAS_FILE) looseFiles.push({ path: `${folder}/${name}`, caption: name, keepExtension: true });
     }
     for (const dir of entry.otherDirs || []) otherDirs.push({ caption: `${folder}/${dir}/` });
   }
@@ -4268,6 +4289,7 @@ $("addExistingQ").oninput = () => {
 // 추가할 굿즈처럼 체크해서 한꺼번에 칸을 채우거나 지울 수 있다.
 
 let addExistingFiles = []; // 고른 시리즈 goods 폴더의 사진 파일 이름
+let addExistingCharas = {}; // 고른 시리즈의 charas.json (캐릭터를 줄인 파일 이름 → 전체 캐릭터 목록)
 const addExistingVersion = new Map(); // 사진을 바꾼 파일 → 시각(브라우저에 남은 옛 사진을 쓰지 않게)
 const existingRows = new Map(); // 파일 이름 → 줄 조작(줄, 상태, 저장, 칸 채우기)
 const existingChecked = new Set(); // 체크한 파일 이름
@@ -4281,7 +4303,9 @@ async function loadAddExisting() {
     if ($("addSeries").value !== folder) return; // 읽는 사이 다른 시리즈를 골랐다
     files = listing ? listing.files : [];
   }
-  addExisting = new Set(files.map((name) => stripExtension(name).toLowerCase()));
+  addExistingCharas = (folder && (await siteJson(`picture/${encodeURIComponent(folder)}/${CHARAS_FILE}`))) || {};
+  if ($("addSeries").value !== folder) return;
+  addExisting = new Set(files.map((name) => goodsNameParts(name, addExistingCharas).join("_").toLowerCase()));
   addExistingFiles = files.filter((name) => IMAGE_FILE.test(name)).sort();
   renderAddExisting();
 }
@@ -4454,7 +4478,7 @@ function rememberExistingChange(oldUrl, next) {
 function existingGoodsRow(folder, filename) {
   const path = `${folder}/goods/${filename}`;
   const url = `${RAW_PREFIX}picture/${path}`;
-  const parts = stripExtension(filename).split("_");
+  const parts = goodsNameParts(filename, addExistingCharas);
   const initial = parts.length >= 3
     ? { chara: parts[0], category: parts[1], price: parts[2], memo: parts.slice(3).join("_") }
     : { chara: "", category: "", price: "", memo: "" };
@@ -4578,11 +4602,11 @@ function existingGoodsRow(folder, filename) {
     else {
       // 확장자만 다른 것도 같은 굿즈로 본다
       const stem = stripExtension(newName).toLowerCase();
-      if (addExistingFiles.some((other) => other !== filename && stripExtension(other).toLowerCase() === stem)) {
+      if (addExistingFiles.some((other) => other !== filename && goodsNameParts(other, addExistingCharas).join("_").toLowerCase() === stem)) {
         fault = "이 시리즈에 내용이 같은 굿즈가 이미 있습니다. 메모로 구분하세요.";
       }
     }
-    return { values, file, ext, newName, fault, changed: newName !== filename || Boolean(file) };
+    return { values, file, ext, newName, fault, changed: newName !== goodsNameParts(filename, addExistingCharas).join("_") + fileExtension(filename) || Boolean(file) };
   };
   const check = () => {
     const st = stateOf();
@@ -4613,8 +4637,10 @@ function existingGoodsRow(folder, filename) {
       rememberExistingChange(url, { ...st.values, url: `${RAW_PREFIX}picture/${folder}/goods/${data.name}`, imageChanged: Boolean(st.file) });
       if (st.file) addExistingVersion.set(data.name, Date.now());
       addExistingFiles = addExistingFiles.map((f) => (f === filename ? data.name : f)).sort();
-      addExisting.delete(stripExtension(filename).toLowerCase());
-      addExisting.add(stripExtension(data.name).toLowerCase());
+      addExisting.delete(goodsNameParts(filename, addExistingCharas).join("_").toLowerCase());
+      delete addExistingCharas[filename];
+      if (data.chara) addExistingCharas[data.name] = data.chara;
+      addExisting.add(goodsNameParts(data.name, addExistingCharas).join("_").toLowerCase());
       existingChecked.delete(filename);
       existingRows.delete(filename);
       if (previewUrl) URL.revokeObjectURL(previewUrl);
@@ -4638,7 +4664,8 @@ function existingGoodsRow(folder, filename) {
       await sendGoodsEdit({ action: "delete", path });
       rememberExistingChange(url, null);
       addExistingFiles = addExistingFiles.filter((f) => f !== filename);
-      addExisting.delete(stripExtension(filename).toLowerCase());
+      addExisting.delete(goodsNameParts(filename, addExistingCharas).join("_").toLowerCase());
+      delete addExistingCharas[filename];
       existingChecked.delete(filename);
       existingRows.delete(filename);
       line.remove();
@@ -5055,8 +5082,11 @@ function goodsEditState() {
     memo: $("vEditMemo").value.trim(),
   };
   const file = $("vEditFile").files[0] || null;
-  const oldName = goods.goodsUrl.split("/").pop();
-  const ext = file ? fileExtension(file.name) : fileExtension(oldName);
+  // 파일 이름은 캐릭터를 줄였을 수 있으므로(charas.json) 굿즈 정보로 비교한다
+  const contentOf = (g) => [splitCharas(g.goodsChara).join(","), g.goodsCategory, g.goodsPrice, g.goodsMemo].filter(Boolean).join("_");
+  const oldExt = fileExtension(goods.goodsUrl.split("/").pop());
+  const oldName = contentOf(goods) + oldExt;
+  const ext = file ? fileExtension(file.name) : oldExt;
   const name = [values.chara, values.category, values.price, values.memo].filter(Boolean).join("_") + ext;
 
   const known = new Set(allCharacters.map((c) => c.charaNm.trim()));
@@ -5073,7 +5103,7 @@ function goodsEditState() {
     const folder = goodsFolderUrl(goods);
     const stem = stripExtension(name).toLowerCase();
     const same = shownGoods().find((g) =>
-      g !== goods && goodsFolderUrl(g) === folder && stripExtension(g.goodsUrl.split("/").pop()).toLowerCase() === stem);
+      g !== goods && goodsFolderUrl(g) === folder && contentOf(g).toLowerCase() === stem);
     if (same) problem = "같은 시리즈에 내용이 완전히 같은 굿즈가 이미 있습니다.";
   }
   return { goods, values, file, ext, name, oldName, problem, changed: name !== oldName || Boolean(file) };
