@@ -192,54 +192,6 @@ def goods_content(item, valid_characters):
     return content, None
 
 
-# 파일 이름은 255바이트를 넘으면 git 이 다루지 못한다(커밋에서 조용히 빠지거나 오류).
-# 캐릭터가 많아 이름이 길어지면 캐릭터 칸을 "첫캐릭터외N명"으로 줄이고,
-# 전체 캐릭터 목록은 시리즈 폴더의 charas.json 에 {파일 이름: "캐릭터,캐릭터,…"} 로 적는다.
-# JSON 생성은 charas.json 에 적힌 목록을 goodsChara 로 쓴다.
-CHARAS_FILE = "charas.json"
-MAX_NAME_BYTES = 200
-
-
-def load_charas(folder_path):
-    path = os.path.join(folder_path, CHARAS_FILE)
-    if not os.path.isfile(path):
-        return {}
-    with open(path, "r", encoding="utf-8") as f:
-        return json.load(f)
-
-
-def save_charas(folder_path, charas):
-    path = os.path.join(folder_path, CHARAS_FILE)
-    if charas:
-        write_text(path, json_text(dict(sorted(charas.items()))))
-    elif os.path.isfile(path):
-        os.remove(path)
-
-
-def full_stem(name, charas):
-    """파일 이름에서 확장자를 뺀 내용. 캐릭터를 줄인 파일은 charas.json 의 전체 목록으로 되돌린다."""
-    stem = os.path.splitext(name)[0]
-    if name in charas:
-        stem = "_".join([charas[name]] + stem.split("_")[1:])
-    return stem
-
-
-def goods_filename(content, ext, taken):
-    """(파일 이름, 줄였으면 전체 캐릭터 목록, 오류). taken: 이미 쓰인 확장자 뺀 이름(소문자)"""
-    if len((content + ext).encode("utf-8")) <= MAX_NAME_BYTES:
-        return content + ext, None, None
-    chara, rest = content.split("_", 1)
-    names = chara.split(",")
-    base = f"{names[0]}외{len(names) - 1}명"
-    for n in range(1, 1000):
-        stem = (base if n == 1 else f"{base}-{n}") + "_" + rest
-        if stem.lower() not in taken:
-            break
-    if len((stem + ext).encode("utf-8")) > MAX_NAME_BYTES:
-        return None, None, f"카테고리·가격·메모가 너무 길어 파일 이름을 만들 수 없습니다: {rest}"
-    return stem + ext, chara, None
-
-
 class Handler(SimpleHTTPRequestHandler):
 
     def end_headers(self):
@@ -556,22 +508,14 @@ class Handler(SimpleHTTPRequestHandler):
             self.reply(400, {"error": f"굿즈 경로가 이상합니다: {body.get('path')}"})
             return
         folder, _, filename = parts
-        folder_path = os.path.join(self.directory, "picture", folder)
-        goods_dir = os.path.join(folder_path, "goods")
+        goods_dir = os.path.join(self.directory, "picture", folder, "goods")
         old_path = os.path.join(goods_dir, filename)
         if not os.path.isfile(old_path):
             self.reply(404, {"error": f"없는 굿즈 파일: {folder}/goods/{filename} (JSON을 저장한 뒤 다시 열어 보세요)"})
             return
-        try:
-            charas = load_charas(folder_path)
-        except Exception as e:
-            self.reply(500, {"error": f"{folder}/{CHARAS_FILE} 을 읽지 못했습니다: {e}"})
-            return
 
         if action == "delete":
             os.remove(old_path)
-            if charas.pop(filename, None) is not None:
-                save_charas(folder_path, charas)
             print(f"굿즈 삭제: {folder}/goods/{filename}")
             self.reply(200, {"deleted": filename})
             return
@@ -596,20 +540,16 @@ class Handler(SimpleHTTPRequestHandler):
         if error:
             self.reply(400, {"error": error})
             return
-        others = [name for name in os.listdir(goods_dir) if name != filename]
-        # 확장자만 다른 것도 같은 굿즈로 본다. 자기 자신은 빼고 비교한다
-        for name in others:
-            if full_stem(name, charas).lower() == content.lower():
-                self.reply(400, {"error": f"내용이 완전히 같은 굿즈가 이미 있습니다: {name}"})
-                return
-
-        new_name, long_chara, error = goods_filename(content, ext, {os.path.splitext(n)[0].lower() for n in others})
-        if error:
-            self.reply(400, {"error": error})
-            return
-        if new_name == filename and charas.get(filename) == long_chara and image is None:
+        new_name = content + ext
+        if new_name == filename and image is None:
             self.reply(400, {"error": "바뀐 것이 없습니다"})
             return
+
+        # 확장자만 다른 것도 같은 굿즈로 본다. 자기 자신은 빼고 비교한다
+        for name in os.listdir(goods_dir):
+            if name != filename and os.path.splitext(name)[0].lower() == content.lower():
+                self.reply(400, {"error": f"내용이 완전히 같은 굿즈가 이미 있습니다: {name}"})
+                return
 
         new_path = os.path.join(goods_dir, new_name)
         try:
@@ -627,15 +567,6 @@ class Handler(SimpleHTTPRequestHandler):
             self.reply(500, {"error": f"파일 저장 실패: {e}"})
             return
 
-        charas.pop(filename, None)
-        if long_chara:
-            charas[new_name] = long_chara
-        try:
-            save_charas(folder_path, charas)
-        except Exception as e:
-            self.reply(500, {"error": f"파일은 {new_name}(으)로 저장했지만 {CHARAS_FILE} 을 고치지 못했습니다: {e}"})
-            return
-
         # 이름이 바뀌어도 같은 굿즈이므로 번호를 새 경로로 옮긴다
         if new_name != filename:
             try:
@@ -651,7 +582,7 @@ class Handler(SimpleHTTPRequestHandler):
                 return
 
         print(f"굿즈 수정: {folder}/goods/{filename} → {new_name}")
-        self.reply(200, {"renamed": filename, "name": new_name, "chara": long_chara})
+        self.reply(200, {"renamed": filename, "name": new_name})
 
     def add_goods(self, raw):
         try:
@@ -715,37 +646,21 @@ class Handler(SimpleHTTPRequestHandler):
                 return
             files.append((os.path.join(folder_path, "mainTheme" + ext), int(main["size"])))
 
-        try:
-            charas = load_charas(folder_path)
-        except Exception as e:
-            self.reply(500, {"error": f"{folder}/{CHARAS_FILE} 을 읽지 못했습니다: {e}"})
-            return
-        new_charas = {}
-
         # 확장자만 다른 것도 같은 굿즈로 본다
         seen = set()
         existing = set()
-        taken = set()
         if os.path.isdir(goods_dir):
-            names = os.listdir(goods_dir)
-            existing = {full_stem(name, charas).lower() for name in names}
-            taken = {os.path.splitext(name)[0].lower() for name in names}
+            existing = {os.path.splitext(name)[0].lower() for name in os.listdir(goods_dir)}
         for item in goods:
             content, error = goods_content(item, valid_characters)
             if error:
                 self.reply(400, {"error": error})
                 return
+            filename = content + str(item.get("ext", "")).lower()
             if content.lower() in seen or content.lower() in existing:
                 self.reply(400, {"error": f"내용이 완전히 같은 굿즈가 이미 있습니다: {content}"})
                 return
             seen.add(content.lower())
-            filename, long_chara, error = goods_filename(content, str(item.get("ext", "")).lower(), taken)
-            if error:
-                self.reply(400, {"error": error})
-                return
-            taken.add(os.path.splitext(filename)[0].lower())
-            if long_chara:
-                new_charas[filename] = long_chara
             files.append((os.path.join(goods_dir, filename), int(item["size"])))
 
         if sum(size for _, size in files) != len(data) or any(size <= 0 for _, size in files):
@@ -766,8 +681,6 @@ class Handler(SimpleHTTPRequestHandler):
                     f.write(data[offset:offset + size])
                 written.append(file_path)
                 offset += size
-            if new_charas:
-                save_charas(folder_path, {**charas, **new_charas})
         except Exception as e:
             for file_path in written:
                 os.remove(file_path)
