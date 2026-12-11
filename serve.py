@@ -258,6 +258,11 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path == "/api/i18n":
             self.i18n_status()
             return
+        if self.path.startswith("/api/i18n/goods"):
+            from urllib.parse import urlparse, parse_qs
+            q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
+            self.i18n_goods_search(q)
+            return
         if self.path == "/api/i18n/encore":
             self.reply(200, {"names": encore_names()})
             return
@@ -267,7 +272,7 @@ class Handler(SimpleHTTPRequestHandler):
         if not self.is_local_request():
             self.reply(403, {"error": "허용되지 않은 요청"})
             return
-        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/git/push", "/api/i18n"):
+        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/git/push", "/api/i18n", "/api/i18n/goods"):
             self.reply(404, {"error": "없는 주소"})
             return
 
@@ -299,6 +304,8 @@ class Handler(SimpleHTTPRequestHandler):
             self.edit_goods(body)
         elif self.path == "/api/i18n":
             self.i18n_save(body)
+        elif self.path == "/api/i18n/goods":
+            self.i18n_goods_save(body)
         else:
             self.git_push(body)
 
@@ -772,12 +779,92 @@ class Handler(SimpleHTTPRequestHandler):
             with i18n_lock:
                 i18n_build.upsert([dict(e) for e in entries])
                 version = i18n_build.write_tables()
+                i18n_build.write_app_files()
                 missing = i18n_build.find_missing()
         except Exception as e:
             self.reply(400, {"error": str(e)})
             return
         print(f"번역 저장: {len(entries)}개 (version {version})")
         self.reply(200, {"saved": len(entries), "version": version, "missing": missing})
+
+    def i18n_goods_rows(self, uids=None, query=""):
+        """굿즈별 번역 행: 표로 만든 번역(언어별 [종류, 메모, 가격])과 굿즈별 예외."""
+        with i18n_lock:
+            files = i18n_build.build_app_files()
+            overrides = i18n_build.load_overrides()
+        with open(os.path.join(self.directory, "goods.json"), encoding="utf-8") as f:
+            goods = json.load(f)
+        words = [w for w in query.lower().split() if w]
+        rows = []
+        for g in goods:
+            uid = str(g.get("goodsUid") or "")
+            if not uid:
+                continue
+            if uids is not None and uid not in uids:
+                continue
+            langs = {}
+            for lang in i18n_build.APP_LANGS:
+                langs[lang] = {
+                    "value": files[f"goods_{lang}.json"]["goods"].get(uid, ["", "", ""]),
+                    "override": overrides.get(uid, {}).get(lang, {}),
+                }
+            if words:
+                hay = " ".join([uid, g.get("goodsSeries", ""), g.get("goodsChara", ""), g.get("goodsCategory", ""),
+                                g.get("goodsMemo", ""), g.get("goodsPrice", "")] +
+                               [v for l in langs.values() for v in l["value"]]).lower()
+                if not all(w in hay for w in words):
+                    continue
+            rows.append({"uid": uid, "series": g.get("goodsSeries", ""), "chara": g.get("goodsChara", ""),
+                         "img": g.get("goodsUrl", ""), "ko": [g.get("goodsCategory", ""), g.get("goodsMemo", ""), g.get("goodsPrice", "")],
+                         "langs": langs})
+            if len(rows) >= 60:
+                break
+        return rows
+
+    def i18n_goods_search(self, query):
+        """번역 탭 '굿즈별 번역': 굿즈 번호·시리즈·캐릭터·종류·메모·가격(어느 언어로든)으로 찾는다."""
+        try:
+            rows = self.i18n_goods_rows(query=query) if query.strip() else []
+            overridden = len(i18n_build.load_overrides())
+        except Exception as e:
+            self.reply(500, {"error": f"굿즈 번역을 읽지 못했습니다: {e}"})
+            return
+        self.reply(200, {"rows": rows, "overridden": overridden})
+
+    def i18n_goods_save(self, body):
+        """굿즈 하나의 예외 번역 저장: {uid, overrides: {언어: {category, memo, price}}} → goods_override.json, 앱 번역 파일 다시 만들기.
+        표 번역과 같은 값·빈 칸은 예외로 남기지 않는다(표 번역을 고치면 따라가게)."""
+        uid = str(body.get("uid", "")).strip() if isinstance(body, dict) else ""
+        given = body.get("overrides") if isinstance(body, dict) else None
+        if not uid.isdigit() or not isinstance(given, dict):
+            self.reply(400, {"error": "굿즈 번호와 번역이 필요합니다"})
+            return
+        try:
+            with i18n_lock:
+                data = i18n_build.load_overrides()
+                data[uid] = given
+                # 예외를 빼고 만든 표 번역과 같으면 예외로 두지 않는다
+                without = dict(data)
+                without.pop(uid, None)
+                i18n_build.save_overrides(without)
+                base = i18n_build.build_app_files()
+                clean = {}
+                for lang, fields in given.items():
+                    row = base.get(f"goods_{lang}.json", {}).get("goods", {}).get(uid, ["", "", ""])
+                    fs = {k: str(v).strip() for k, v in (fields or {}).items()
+                          if k in i18n_build.GOODS_FIELDS and str(v).strip() and str(v).strip() != row[i18n_build.GOODS_FIELDS.index(k)]}
+                    if fs:
+                        clean[lang] = fs
+                if clean:
+                    without[uid] = clean
+                i18n_build.save_overrides(without)
+                changed = i18n_build.write_app_files()
+            rows = self.i18n_goods_rows(uids={uid})
+        except Exception as e:
+            self.reply(400, {"error": str(e)})
+            return
+        print(f"굿즈 번역 저장: {uid} ({', '.join(changed) or '바뀐 파일 없음'})")
+        self.reply(200, {"row": rows[0] if rows else None, "changed": changed})
 
     def git_push(self, body):
         message = str(body.get("message", "")).strip()
@@ -809,7 +896,10 @@ class Handler(SimpleHTTPRequestHandler):
             # 번역 원본(source.txt)을 직접 고쳤어도 올리는 번역표가 원본과 같도록 다시 만든다
             with i18n_lock:
                 i18n_build.write_tables()
+                app_files = i18n_build.write_app_files()
                 untranslated = len(i18n_build.find_missing())
+            if app_files:
+                log.append("앱 번역 파일을 다시 만들었습니다: " + ", ".join(app_files))
             log.append("번역표(i18n/en·ja·zh.json)를 다시 만들었습니다" + (f" · 번역 안 된 값 {untranslated}개" if untranslated else ""))
             # 목록용 썸네일(thumb/)을 사진에 맞춘다. 사진을 고쳤는데 썸네일이 낡으면 앱 목록에 옛 사진이 보인다
             with thumbs_lock:

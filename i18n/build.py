@@ -9,6 +9,16 @@ json 형식: { "version": 날짜숫자, "chara": {}, "country": {}, "series": {}
             "memo": {}, "price": {}, "word": {} }
 앱(DataTr.kt)·웹은 메모·가격·종류가 통째로 없으면 word + memo + category + chara 를 긴 낱말부터 맞춰 바꾼다.
 아래 segment() 는 그 규칙을 그대로 옮긴 것이라 검사 결과가 앱에서 보이는 것과 같다.
+
+3.6 앱부터는 아래 파일을 받는다(앱이 실시간으로 쪼개 번역하지 않게 여기서 미리 다 번역해 둔다).
+  names_<언어>.json : 이름 번역. { "version", "chara", "country", "series", "category", "memo", "price" }
+                     데이터에 있는 시리즈·종류·메모·가격은 모두 통째로 번역해 넣는다(규칙·쪼개기 결과 포함).
+  goods_<언어>.json : 굿즈별 번역. { "version", "goods": { "<goodsUid>": ["종류", "메모", "가격"] } }
+                     앱은 이 값을 DB 번역 칸에 넣어 그대로 보여 주고 검색한다.
+  언어는 ko·en·ja·zh. 한국어는 원래 값 그대로(한국어 표시만 따로 고치고 싶으면 굿즈별 예외에 적는다).
+  goods_override.json : 굿즈별 예외 번역(관리자 페이지에서 고친다). { "<goodsUid>": { "<언어>": { "category", "memo", "price" } } }
+                        여기 적은 칸은 표로 만든 번역 대신 쓴다. 예: 한글은 'sd세트' 그대로, 일본어만 'セセット'.
+예전 앱(3.5 까지)이 받는 en/ja/zh.json 도 계속 만든다.
 """
 import datetime
 import json
@@ -219,9 +229,181 @@ def find_missing(tables=None):
     return sorted(out.values(), key=lambda x: (order[x["section"]], -x["count"], x["ko"]))
 
 
+APP_LANGS = ["ko", "en", "ja", "zh"]
+GOODS_FIELDS = ["category", "memo", "price"]
+OVERRIDE = os.path.join(HERE, "goods_override.json")
+PRICE_SPLIT = re.compile(r"^([\d.,~\s]+)(.*)$")
+VERSION_SERIES_NUM = re.compile(r"^([\d.~&]+)버전$")
+
+
+def load_overrides():
+    """goods_override.json → {uid(str): {lang: {field: 값}}}"""
+    if not os.path.exists(OVERRIDE):
+        return {}
+    with open(OVERRIDE, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_overrides(data):
+    """빈 칸·빈 언어·빈 굿즈는 지우고 저장한다."""
+    clean = {}
+    for uid, langs in data.items():
+        ls = {}
+        for lang, fields in (langs or {}).items():
+            if lang not in APP_LANGS:
+                raise ValueError(f"모르는 언어: {lang}")
+            fs = {}
+            for k, v in (fields or {}).items():
+                if k not in GOODS_FIELDS:
+                    raise ValueError(f"모르는 칸: {k}")
+                v = str(v).strip()
+                if "\n" in v:
+                    raise ValueError(f"'{v}' 에는 줄바꿈을 쓸 수 없습니다")
+                if v:
+                    fs[k] = v
+            if fs:
+                ls[lang] = fs
+        if ls:
+            clean[str(uid)] = ls
+    with open(OVERRIDE, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(dict(sorted(clean.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0)), f, ensure_ascii=False, indent=1)
+
+
+class Translator:
+    """표 하나(언어 하나)로 데이터 값을 번역한다. 3.5 까지 앱(DataTr.kt)이 하던 규칙을 그대로 옮겼다."""
+
+    def __init__(self, t, lang):
+        self.t = t
+        self.lang = lang
+        self.d = segment_dict(t) if t else {}
+        self.spaced = lang == "en"
+        self.cache = {}
+
+    def seg(self, v):
+        if v not in self.cache:
+            self.cache[v] = segment(v, self.d, self.spaced)
+        return self.cache[v]
+
+    def series(self, v):
+        if not v or self.t is None:
+            return v
+        if v in self.t["series"]:
+            return self.t["series"][v]
+        m = VERSION_SERIES_NUM.match(v)
+        if m:
+            n = m.group(1)
+            return {"ja": f"Ver.{n}", "zh": f"{n}版本"}.get(self.lang, f"Ver. {n}")
+        return v
+
+    def category(self, v):
+        if not v or self.t is None:
+            return v
+        return self.t["category"].get(v) or self.seg(v)
+
+    def memo(self, v):
+        if not v or self.t is None:
+            return v
+        return self.t["memo"].get(v) or self.seg(v)
+
+    def price(self, v):
+        if not v or self.t is None:
+            return v
+        if v in self.t["price"]:
+            return self.t["price"][v]
+        w = MAN_WON.sub(lambda m: f"{int(m.group(1)) * 10000:,}원", v.strip())
+        m = PRICE_SPLIT.match(w)
+        if m:
+            number, unit = m.group(1).strip(), m.group(2).strip()
+            if not unit:
+                return w
+            u = self.t["price"].get(unit)
+            if u is not None:
+                return u.replace("%s", number) if "%s" in u else f"{number} {u}"
+        return self.seg(w)
+
+
+def build_app_files(tables=None):
+    """names_<언어>.json · goods_<언어>.json 내용을 만든다(쓰지는 않는다). {파일 이름: 내용(version 빼고)}"""
+    tables = tables or load()
+    goods = _read("goods.json")
+    series_names = sorted({(s.get("seriesNm") or "").strip() for s in _read("series.json")} |
+                          {(g.get("goodsSeries") or "").strip() for g in goods} - {""})
+    overrides = load_overrides()
+    out = {}
+    for lang in APP_LANGS:
+        t = tables.get(lang)
+        tr = Translator(t, lang)
+        if t is None:  # 한국어: 이름은 원래 값 그대로(앱이 이름표를 그대로 보여 준다)
+            names = {k: {} for k in ("chara", "country", "series", "category", "memo", "price")}
+        else:
+            names = {
+                "chara": dict(t["chara"]),
+                "country": dict(t["country"]),
+                "series": {n: tr.series(n) for n in series_names},
+                "category": dict(t["category"]),
+                "memo": dict(t["memo"]),
+                # 가격 단위(위안·엔 …)는 앱이 사용자가 적은 가격에도 쓰므로 그대로 둔다
+                "price": dict(t["price"]),
+            }
+            for g in goods:
+                for key, fn in (("category", tr.category), ("memo", tr.memo), ("price", tr.price)):
+                    v = (g.get("goods" + key.capitalize()) or "").strip()
+                    if v and v not in names[key]:
+                        names[key][v] = fn(v)
+            names["series"] = {k: v for k, v in names["series"].items() if v != k}
+        goods_tr = {}
+        for g in goods:
+            uid = g.get("goodsUid")
+            if not uid:
+                continue
+            row = [tr.category((g.get("goodsCategory") or "").strip()),
+                   tr.memo((g.get("goodsMemo") or "").strip()),
+                   tr.price((g.get("goodsPrice") or "").strip())]
+            for i, field in enumerate(GOODS_FIELDS):
+                o = overrides.get(str(uid), {}).get(lang, {}).get(field)
+                if o:
+                    row[i] = o
+            goods_tr[str(uid)] = row
+        out[f"names_{lang}.json"] = {k: dict(sorted(v.items())) for k, v in names.items()}
+        out[f"goods_{lang}.json"] = {"goods": goods_tr}
+    return out
+
+
+def write_app_files(tables=None):
+    """앱이 받는 파일을 쓴다. 내용이 그대로면 파일도 버전도 그대로 둔다. 바뀐 파일 이름 목록을 돌려준다."""
+    files = build_app_files(tables)
+    version = int(datetime.datetime.now().strftime("%Y%m%d%H%M"))
+    changed = []
+    for name, content in files.items():
+        path = os.path.join(HERE, name)
+        try:
+            with open(path, encoding="utf-8") as f:
+                old = json.load(f)
+        except Exception:
+            old = None
+        if old is not None and {k: v for k, v in old.items() if k != "version"} == content:
+            continue
+        data = {"version": version}
+        data.update(content)
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            # 굿즈 번역은 수천 줄이라 한 굿즈를 한 줄로 쓴다(용량·비교하기 쉽게)
+            if name.startswith("goods_"):
+                f.write('{"version": %d, "goods": {\n' % version)
+                items = list(content["goods"].items())
+                for i, (uid, row) in enumerate(items):
+                    f.write(f' "{uid}": {json.dumps(row, ensure_ascii=False)}' + (",\n" if i < len(items) - 1 else "\n"))
+                f.write("}}\n")
+            else:
+                json.dump(data, f, ensure_ascii=False, indent=1)
+        changed.append(name)
+    return changed
+
+
 def main():
     version = write_tables()
     print(f"en/ja/zh.json 만듦 (version {version})")
+    changed = write_app_files()
+    print("앱 번역 파일 " + (", ".join(changed) + " 만듦" if changed else "그대로"))
     if "--report" in sys.argv:
         missing = find_missing()
         print(f"번역 안 된 값 {len(missing)}가지")
