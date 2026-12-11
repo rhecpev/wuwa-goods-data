@@ -36,6 +36,19 @@ import thumbs  # noqa: E402
 
 thumbs_lock = threading.Lock()
 
+
+def find_git():
+    """Git for Windows 를 쓴다. PATH 에 먼저 잡히는 msys2 git(devkitPro 등)은
+    255바이트가 넘는 파일 이름을 못 읽어 커밋이 실패한다."""
+    for base in (os.environ.get("ProgramFiles", r"C:\Program Files"), os.environ.get("ProgramW6432", ""), os.environ.get("LOCALAPPDATA", "") + r"\Programs"):
+        path = os.path.join(base, "Git", "cmd", "git.exe") if base else ""
+        if path and os.path.isfile(path):
+            return path
+    return "git"
+
+
+GIT = find_git()
+
 # 캐릭터 공식 이름: encore.moe API(명조 대미지 계산기와 같은 곳)에서 언어별 목록을 받아 Id 로 맞춘다. 하루 동안 기억한다.
 ENCORE_LIST = "https://api-v2.encore.moe/api/{lang}/character"
 ENCORE_LANGS = (("ko", "ko"), ("en", "en"), ("ja", "ja"), ("zh", "zh-Hans"))
@@ -674,23 +687,29 @@ class Handler(SimpleHTTPRequestHandler):
         print(f"굿즈 추가: {folder} ({len(goods)}개)")
         self.reply(200, {"folder": folder, "created": is_new, "goods": len(goods)})
 
-    def git(self, *args):
+    def git(self, *args, split=False):
         # 창 없이 실행하고, 로그인 입력을 기다리며 멈추지 않게 한다
         result = subprocess.run(
-            ["git", "-c", "core.quotepath=false", *args],
+            [GIT, "-c", "core.quotepath=false", "-c", "core.longpaths=true", *args],
             cwd=self.directory,
             capture_output=True,
             timeout=900,
             env=dict(os.environ, GIT_TERMINAL_PROMPT="0"),
             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         )
-        return result.returncode, (result.stdout + result.stderr).decode("utf-8", "replace")
+        out = result.stdout.decode("utf-8", "replace")
+        err = result.stderr.decode("utf-8", "replace")
+        if split:
+            return result.returncode, out, err
+        return result.returncode, out + err
 
     def git_status(self):
         try:
-            code, out = self.git("status", "--porcelain=v1", "-z", "--untracked-files=all")
-            if code != 0:
-                raise RuntimeError(out.strip())
+            # 오류 메시지가 파일 목록에 섞이면 가짜 항목(예: "ture/…")이 생기므로 따로 받는다
+            code, out, err = self.git("status", "--porcelain=v1", "-z", "--untracked-files=all", split=True)
+            problems = [line for line in err.splitlines() if line.strip() and not line.startswith("warning:")]
+            if code != 0 or problems:
+                raise RuntimeError("\n".join(problems) or out.strip())
             _, branch = self.git("rev-parse", "--abbrev-ref", "HEAD")
             ahead_code, ahead = self.git("rev-list", "--count", "@{u}..HEAD")
         except Exception as e:
