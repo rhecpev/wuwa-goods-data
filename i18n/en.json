@@ -1,5 +1,5 @@
 {
- "version": 202612042329,
+ "version": 202612102019,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -260,7 +260,9 @@
   "파수인피규어": "Shorekeeper Figure",
   "페비LD피규어": "Phoebe LD Figure",
   "플릿스노우플러프를찾아라": "Find the Fleet Snowfluff",
-  "하비사쿠라 모니에LD피규어": "Hobby Sakura Mornye LD Figure"
+  "하비사쿠라 모니에LD피규어": "Hobby Sakura Mornye LD Figure",
+  "CLASSY·KISS": "CLASSY·KISS",
+  "2026 mini 피규어": "2026 mini Figure"
  },
  "category": {
   "캔뱃지": "Can badge",
