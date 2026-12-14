@@ -1473,6 +1473,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "성우 사인 색지",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/성우 사인 색지_일본_2024-05-18/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "갈브레나,경연,구원,금희,기염,남랑자,데니아,레베카,로코코,루시,루실라,루크,루파,린네,릴리,모니에,브렌트,샤콘,설지,쇄명,수수,시그리카,아우구스타,양양,양양현령,에이메스,여우의 별자리,유노,젠니,청초,치사,치샤,카르티시아,카를로타,카멜리아,칸타렐라,파수인,페비,플로로,히유키",
+    "seriesDate": "2024-05-18"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "수월우이어폰콜라보",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/수월우이어폰콜라보_중국_2026-01-23/mainTheme.webp",
     "seriesCountry": "중국",
