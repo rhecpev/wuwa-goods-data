@@ -1,5 +1,5 @@
 {
- "version": 202612112235,
+ "version": 202612142158,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -62,7 +62,9 @@
   "경연": "Jingran",
   "여우의 별자리": "Hsin",
   "쇄명": "Suoming",
-  "아브대마왕": "Abbowser"
+  "아브대마왕": "Abbowser",
+  "루시엘": "Lucielle",
+  "안나": "Anna"
  },
  "country": {
   "기타": "Other",
@@ -263,7 +265,8 @@
   "플릿스노우플러프를찾아라": "Find the Fleet Snowfluff",
   "하비사쿠라 모니에LD피규어": "Hobby Sakura Mornye LD Figure",
   "CLASSY·KISS": "CLASSY·KISS",
-  "2026 mini 피규어": "2026 mini Figure"
+  "2026 mini 피규어": "2026 mini Figure",
+  "띵조 아지트 in 강남 끝과 시작이 만나는 곳": "Wuthering Waves Hideout in Gangnam"
  },
  "category": {
   "캔뱃지": "Can badge",
@@ -472,7 +475,9 @@
   "팜플렛": "Pamphlet",
   "명함": "Business card",
   "인증서": "Certificate",
-  "구성품": "Set item"
+  "구성품": "Set item",
+  "스킬자수": "Latch Hook",
+  "슬라이드블럭": "Slide & Pop Block"
  },
  "memo": {
   "단품": "Single",

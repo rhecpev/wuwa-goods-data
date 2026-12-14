@@ -539,6 +539,19 @@
     gap: 12px;
   }
   .viewer h2 { margin: 0; font-size: 18px; overflow-wrap: anywhere; }
+  .v-lang { display: flex; gap: 4px; flex-wrap: wrap; }
+  .v-lang button { padding: 3px 9px; font-size: 12.5px; border: 1px solid var(--line, #444); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+  .v-lang button[aria-pressed="true"] { background: var(--accent, #4a7dff); border-color: var(--accent, #4a7dff); color: #fff; }
+  .v-lang-note { color: var(--muted); font-size: 12px; }
+  .lang-float {
+    position: fixed; right: 14px; top: 50%; transform: translateY(-50%); z-index: 50;
+    flex-direction: column; flex-wrap: nowrap; padding: 6px; border-radius: 14px;
+    background: var(--panel, rgba(20, 20, 24, .92)); border: 1px solid var(--line, #444);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .35);
+  }
+  .lang-float[hidden] { display: none; }
+  .lang-float.error { border-color: #d64545; }
+  .tr-miss { text-decoration: underline dashed #d68a45; text-underline-offset: 3px; }
   .viewer dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: 14px; }
   .viewer dt { color: var(--muted); white-space: nowrap; }
   .viewer dd { margin: 0; overflow-wrap: anywhere; }
@@ -1314,7 +1327,7 @@
         <label>일본어 이름 <input id="charaJa" type="text" autocomplete="off" placeholder="公式表記 (例: ツバキ)"></label>
         <label>중국어 이름 <input id="charaZh" type="text" autocomplete="off" placeholder="官方译名 (例: 椿)"></label>
       </div>
-      <p class="muted tr-note">세 칸을 모두 채우면 번역표(i18n/source.txt)에도 저장합니다. 비워 두면 번역 탭에서 나중에 채울 수 있어요. <button id="charaOfficial" type="button" class="link-btn">encore.moe에서 공식 이름 불러오기</button></p>
+      <p class="muted tr-note">세 칸을 모두 채우면 번역표(i18n/source.txt)에도 저장합니다. 비워 두면 번역 탭에서 나중에 채울 수 있어요. <button id="charaOfficial" type="button" class="link-btn">encore.moe에서 공식 이름 불러오기</button> <b id="charaOfficialStatus"></b></p>
       <div id="charaPreview" class="preview" hidden>
         <img id="charaPreviewImg" alt="">
         <div id="charaPreviewInfo" class="muted"></div>
@@ -1693,6 +1706,8 @@
   </section>
 </main>
 
+<div id="langFloat" class="v-lang lang-float" role="group" aria-label="보기 언어" hidden></div>
+
 <dialog id="zoom"><img id="zoomImg" alt=""></dialog>
 
 <dialog id="addPick">
@@ -1722,7 +1737,9 @@
       <button class="nav next" id="vNext" type="button" aria-label="다음">›</button>
     </div>
     <aside>
+      <div class="v-lang" id="vLang" role="group" aria-label="보기 언어"></div>
       <h2 id="vTitle"></h2>
+      <div class="v-lang-note" id="vLangNote" hidden></div>
       <dl id="vInfo"></dl>
       <div id="vEdit" class="edit-form" hidden>
         <label>캐릭터 (여러 명은 콤마)<input id="vEditChara" type="text" autocomplete="off"></label>
@@ -1928,6 +1945,7 @@ function matches(item) {
   return true;
 }
 
+let lastView = "";
 function apply() {
   for (const tab of document.querySelectorAll(".tabs button")) {
     tab.setAttribute("aria-selected", String(tab.dataset.view === state.view));
@@ -1942,6 +1960,11 @@ function apply() {
   $("i18nTab").hidden = state.view !== "i18n";
   $("browse").hidden = isBuild;
   $("filters").hidden = isBuild;
+  $("langFloat").hidden = isBuild;
+  // 번역 탭에서 고치고 돌아오면 번역 파일을 다시 읽는다
+  const fromI18n = lastView === "i18n";
+  lastView = state.view;
+  if (!isBuild && fromI18n && viewerLang) setViewLang(viewerLang);
   if (isBuild) {
     writeHash();
     if (state.view === "chara") renderCharacters();
@@ -1996,11 +2019,10 @@ function renderBanner() {
   img.alt = "";
   setImage(img, series.seriesUrl);
   const info = el("div", "info");
-  info.append(
-    el("h2", "", series.seriesNm),
-    el("p", "", `${series.seriesCountry} · ${series.seriesDate} · 굿즈 ${series.goodsCount}개`),
-    el("p", "", series.charas.join(", "))
-  );
+  const meta = el("p");
+  meta.append(trEl("span", "", trName("country", series.seriesCountry)), ` · ${series.seriesDate} · 굿즈 ${series.goodsCount}개`);
+  info.append(trEl("h2", "", trName("series", series.seriesNm)), meta, trEl("p", "", joinTr(series.charas.map((c) => trName("chara", c)))));
+  if (langData) info.append(el("p", "muted", `원본: ${series.seriesNm}`));
   const back = el("button", "", "← 시리즈 목록");
   back.type = "button";
   back.onclick = () => {
@@ -2022,10 +2044,10 @@ function seriesCard(series) {
   setImage(img, series.seriesUrl);
 
   const body = el("div", "body");
-  body.append(el("div", "title", series.seriesNm), el("div", "meta", series.seriesDate));
+  body.append(trEl("div", "title", trName("series", series.seriesNm)), el("div", "meta", series.seriesDate));
   const tags = el("div", "tags");
   tags.append(
-    el("span", "tag accent", series.seriesCountry),
+    trEl("span", "tag accent", trName("country", series.seriesCountry)),
     el("span", "tag", `굿즈 ${series.goodsCount}`),
     el("span", "tag", `캐릭터 ${series.charas.length}`)
   );
@@ -2044,10 +2066,11 @@ function goodsCard(goods) {
   showGoodsImage(img, goods);
 
   const body = el("div", "body");
-  body.append(el("div", "title", goods.goodsChara), el("div", "meta", goods.goodsSeries));
+  const t = trGoods(goods);
+  body.append(trEl("div", "title", joinTr(t.charas)), trEl("div", "meta", trName("series", goods.goodsSeries)));
   const tags = el("div", "tags");
-  tags.append(el("span", "tag accent", goods.goodsCategory), el("span", "tag", goods.goodsPrice));
-  if (goods.goodsMemo) tags.append(el("span", "tag", goods.goodsMemo));
+  tags.append(trEl("span", "tag accent", t.category), trEl("span", "tag", t.price));
+  if (t.memo.text) tags.append(trEl("span", "tag", t.memo));
   if (goods.edited) tags.append(el("span", "tag accent", "수정됨"));
   if (goods.unsaved) tags.append(el("span", "tag accent", "JSON 저장 전"));
   body.append(tags);
@@ -2084,22 +2107,7 @@ function openViewer(index) {
   setGoodsEditing(false);
   showGoodsImage($("vImg"), goods);
   $("vImg").alt = `${goods.goodsChara} ${goods.goodsCategory}`;
-  $("vTitle").textContent = `${goods.goodsChara} ${goods.goodsCategory}`;
-
-  const info = $("vInfo");
-  info.replaceChildren();
-  const rows = [
-    ["시리즈", goods.goodsSeries],
-    ["국가", goods.country],
-    ["출시일", goods.goodsReleaseDate],
-    ["캐릭터", goods.charas.join(", ")],
-    ["카테고리", goods.goodsCategory],
-    ["가격", goods.goodsPrice],
-    ["메모", goods.goodsMemo],
-  ];
-  for (const [label, value] of rows) {
-    if (value) info.append(el("dt", "", label), el("dd", "", value));
-  }
+  renderViewerInfo(goods);
   $("vPos").textContent = `${(index + 1).toLocaleString()} / ${filtered.length.toLocaleString()}`;
   // 고친 굿즈·JSON 저장 전 굿즈는 아직 GitHub에 없으니 로컬 파일을 연다
   $("vOpen").href = goods.edited || goods.unsaved ? imagePaths(goods.goodsUrl).local : imagePaths(goods.goodsUrl).remote;
@@ -2111,6 +2119,127 @@ function openViewer(index) {
   $("vPrev").hidden = index === 0;
   $("vNext").hidden = index === filtered.length - 1;
   if (!$("viewer").open) $("viewer").showModal();
+}
+
+// ── 보기 언어: 앱이 받는 번역 파일(i18n/names_언어.json, goods_언어.json)로 목록·시리즈·상세 창을 보여 준다 ──
+const VIEWER_LANGS = [["", "원본"], ["ko", "한국어"], ["en", "EN"], ["ja", "日本語"], ["zh", "中文"]];
+let viewerLang = localStorage.getItem("viewerLang") || "";
+if (!VIEWER_LANGS.some(([code]) => code === viewerLang)) viewerLang = "";
+let langData = null; // 지금 언어의 { names, goods } (원본이거나 읽기 실패면 null)
+let langError = "";
+
+async function loadLangData(lang) {
+  const get = (file) => fetch(`i18n/${file}`, { cache: "no-store" }).then((res) => {
+    if (!res.ok) throw new Error(`${file} ${res.status}`);
+    return res.json();
+  });
+  const [names, goods] = await Promise.all([get(`names_${lang}.json`), get(`goods_${lang}.json`)]);
+  return { names, goods: goods.goods || {} };
+}
+
+// 언어를 고르거나 번역을 고친 뒤 다시 읽는다
+async function setViewLang(code) {
+  viewerLang = code;
+  localStorage.setItem("viewerLang", code);
+  renderLangButtons();
+  let data = null;
+  let error = "";
+  if (code) {
+    try {
+      data = await loadLangData(code);
+    } catch (e) {
+      error = "번역 파일을 읽지 못해 원본을 보여 줍니다: " + e.message;
+    }
+  }
+  if (viewerLang !== code) return; // 그 사이 다른 언어를 골랐다
+  langData = data;
+  langError = error;
+  renderLangButtons();
+  rerenderBrowse();
+  if ($("viewer").open && filtered[viewerIndex]) renderViewerInfo(filtered[viewerIndex]);
+}
+
+function renderLangButtons() {
+  for (const box of [$("vLang"), $("langFloat")]) {
+    box.replaceChildren(...VIEWER_LANGS.map(([code, label]) => {
+      const button = el("button", "", label);
+      button.type = "button";
+      button.setAttribute("aria-pressed", String(code === viewerLang));
+      button.onclick = () => setViewLang(code);
+      return button;
+    }));
+  }
+  $("langFloat").title = langError;
+  $("langFloat").classList.toggle("error", !!langError);
+}
+
+// 이름표 번역. 없으면 원본 그대로 두고 miss 표시
+function trName(map, value) {
+  if (!langData || !value) return { text: value, miss: false };
+  const found = langData.names[map]?.[value];
+  return { text: found || value, miss: !found };
+}
+// 굿즈 하나의 [종류, 메모, 가격]과 캐릭터 목록
+function trGoods(goods) {
+  const row = langData && goods.goodsUid ? langData.goods[String(goods.goodsUid)] : null;
+  const noRow = !!langData && !row;
+  const field = (i, map, value) => (row ? { text: row[i], miss: false } : { text: trName(map, value).text, miss: noRow && !!value });
+  return {
+    noRow,
+    charas: goods.charas.map((c) => trName("chara", c)),
+    category: field(0, "category", goods.goodsCategory),
+    memo: field(1, "memo", goods.goodsMemo),
+    price: field(2, "price", goods.goodsPrice),
+  };
+}
+// 번역 결과로 요소 만들기: 번역이 없는 값은 점선 밑줄
+function trEl(tag, cls, tr) {
+  const node = el(tag, (cls || "") + (tr.miss ? " tr-miss" : ""), tr.text);
+  if (tr.miss) node.title = "번역 없음(원본 표시)";
+  return node;
+}
+function joinTr(list) {
+  return { text: list.map((t) => t.text).join(", "), miss: list.some((t) => t.miss) };
+}
+
+// 보던 위치를 유지한 채 배너·카드만 다시 그린다
+function rerenderBrowse() {
+  if (!["series", "goods"].includes(state.view)) return;
+  renderBanner();
+  if (!filtered.length) return;
+  const count = rendered;
+  $("grid").replaceChildren();
+  rendered = 0;
+  while (rendered < count) renderMore();
+}
+
+function renderViewerInfo(goods) {
+  const t = trGoods(goods);
+  let note = langError;
+  if (!note && t.noRow) note = "이 굿즈는 아직 번역 파일에 없습니다(JSON 저장·번역 생성 전). 원본을 보여 줍니다.";
+  const charas = joinTr(t.charas);
+  $("vTitle").textContent = `${charas.text || goods.goodsChara} ${t.category.text || ""}`.trim();
+
+  const info = $("vInfo");
+  info.replaceChildren();
+  const rows = [
+    ["시리즈", trName("series", goods.goodsSeries)],
+    ["국가", trName("country", goods.country)],
+    ["출시일", { text: goods.goodsReleaseDate, miss: false }],
+    ["캐릭터", charas],
+    ["카테고리", t.category],
+    ["가격", t.price],
+    ["메모", t.memo],
+  ];
+  const missing = [];
+  for (const [label, value] of rows) {
+    if (!value.text) continue;
+    info.append(el("dt", "", label), trEl("dd", "", value));
+    if (value.miss && !t.noRow) missing.push(label);
+  }
+  if (!note && missing.length) note = "번역 없음(원본 표시): " + missing.join(", ");
+  $("vLangNote").textContent = note;
+  $("vLangNote").hidden = !note;
 }
 
 function stepViewer(delta) {
@@ -2980,7 +3109,7 @@ async function updateCharaForm() {
   else if (name !== oldName && BAD_NAME_CHARS.test(name)) problem = "이름에 _ , . / 같은 글자는 쓸 수 없습니다.";
   else if (name !== oldName && allCharacters.some((c) => c.charaNm.trim() === name)) problem = `이미 등록된 캐릭터입니다: ${name}`;
   else if (!editing && !charaImage) problem = "이미지를 고르세요.";
-  else if (editing && name === oldName && !charaImage) problem = "바꿀 내용이 없습니다.";
+  else if (editing && name === oldName && !charaImage && !charaTrChanged()) problem = "바꿀 내용이 없습니다.";
 
   $("charaAdd").disabled = Boolean(problem);
   $("charaDelete").disabled = !saveable;
@@ -3061,6 +3190,7 @@ async function sendCharacter(body, doneMessage) {
 }
 
 $("charaName").oninput = updateCharaForm;
+$("charaName").addEventListener("input", () => { $("charaOfficialStatus").textContent = ""; });
 $("charaFile").onchange = async (event) => {
   const file = event.target.files[0];
   charaImage = null;
@@ -3075,8 +3205,18 @@ $("charaFile").onchange = async (event) => {
   }
   updateCharaForm();
 };
-$("charaAdd").onclick = () => {
+$("charaAdd").onclick = async () => {
   const name = $("charaName").value.trim();
+  // 이름·이미지는 그대로고 번역만 고친 경우: 번역표만 저장
+  if (charaEditing && name === charaEditing.charaNm.trim() && !charaImage) {
+    $("charaAdd").disabled = true;
+    $("charaStatus").textContent = "저장 중…";
+    const note = await saveCharaTranslation(name);
+    editCharacter(null);
+    $("charaStatus").dataset.keep = "1";
+    $("charaStatus").textContent = `수정 완료: ${name}` + note;
+    return;
+  }
   if (!charaEditing) {
     sendCharacter({ action: "add", name, image: charaImage.base64 }, (data) => `추가 완료: ${name} (${data.image})`);
     return;
@@ -5803,6 +5943,7 @@ load().catch((error) => {
   readHash();
   apply();
 });
+setViewLang(viewerLang); // 저장해 둔 보기 언어
 
 // ── 번역 탭: 굿즈 데이터 번역표(i18n/source.txt) ─────────────────────────────
 // 서버(serve.py)의 api/i18n 이 번역표 전체와 '데이터에서 아직 번역이 안 된 값'(추천 포함)을 준다.
@@ -6170,12 +6311,13 @@ function i18nWarnBox(data) {
 // 캐릭터 추가 칸의 이름으로 encore.moe 공식 이름(영·일·중)을 불러와 채운다
 let encoreNames = null;
 $("charaOfficial").onclick = async () => {
+  const officialStatus = $("charaOfficialStatus");
   const name = $("charaName").value.trim();
   if (!name) {
-    $("charaStatus").textContent = "이름을 먼저 입력하세요.";
+    officialStatus.textContent = "이름을 먼저 입력하세요.";
     return;
   }
-  $("charaStatus").textContent = "공식 이름 찾는 중…";
+  officialStatus.textContent = "공식 이름 찾는 중…";
   try {
     if (!encoreNames) {
       const res = await fetch("api/i18n/encore", { cache: "no-store" });
@@ -6183,24 +6325,35 @@ $("charaOfficial").onclick = async () => {
     }
     const found = encoreNames[name];
     if (!found || !found.every(Boolean)) {
-      $("charaStatus").textContent = `encore.moe에 '${name}' 캐릭터가 없습니다(아직 안 나왔거나 이름이 다름). 직접 적어 주세요.`;
+      officialStatus.textContent = `encore.moe에 '${name}' 캐릭터가 없습니다(아직 안 나왔거나 이름이 다름). 직접 적어 주세요.`;
       return;
     }
     [$("charaEn").value, $("charaJa").value, $("charaZh").value] = found;
-    $("charaStatus").textContent = `공식 이름을 채웠습니다: ${found.join(" / ")}`;
+    updateCharaForm();
+    officialStatus.textContent = `공식 이름을 채웠습니다: ${found.join(" / ")}`;
   } catch (error) {
-    $("charaStatus").textContent = `불러오지 못했습니다: ${error.message}`;
+    officialStatus.textContent = `불러오지 못했습니다: ${error.message}`;
   }
 };
 
 /** 캐릭터 수정을 열 때 번역 칸을 지금 번역표 값으로 채운다 */
+let charaTrOriginal = "";
+const charaTrNow = () => ["charaEn", "charaJa", "charaZh"].map((id) => $(id).value.trim()).join("\u0001");
+/** 수정 중인 캐릭터의 번역 칸을 바꿨는지 */
+function charaTrChanged() {
+  return charaTrNow() !== charaTrOriginal;
+}
 async function fillCharaTranslation(name) {
   for (const id of ["charaEn", "charaJa", "charaZh"]) $(id).value = "";
+  charaTrOriginal = charaTrNow();
   if (!name) return;
   const data = i18nData || (await loadI18n());
   const values = data?.entries?.chara?.[name];
   if (values) [$("charaEn").value, $("charaJa").value, $("charaZh").value] = values;
+  charaTrOriginal = charaTrNow();
+  updateCharaForm();
 }
+for (const id of ["charaEn", "charaJa", "charaZh"]) $(id).addEventListener("input", () => updateCharaForm());
 
 /** 캐릭터 추가·수정이 끝난 뒤: 세 칸이 다 있으면 번역표에 저장한다 */
 async function saveCharaTranslation(name) {

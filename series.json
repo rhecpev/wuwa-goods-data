@@ -1153,6 +1153,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "띵조 아지트 in 강남 끝과 시작이 만나는 곳",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 아지트 in 강남 끝과 시작이 만나는 곳_한국_2026-12-24/mainTheme.webp",
+    "seriesCountry": "한국",
+    "seriesCharas": "루시엘,안나,카멜리아",
+    "seriesDate": "2026-12-24"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "띵조 월드 in AGF",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 월드 in AGF_한국_2024-12-07/mainTheme.webp",
     "seriesCountry": "한국",
