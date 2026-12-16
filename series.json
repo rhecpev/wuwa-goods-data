@@ -1257,6 +1257,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "로손3차(일본)",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로손3차(일본)_일본_2026-12-22/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "갈브레나,경연,구원,금희,기염,남랑자,데니아,로코코,루실라,루크,루파,린네,릴리,모니에,브렌트,상리요,샤콘,쇄명,수수,시그리카,아우구스타,양양현령,에이메스,여랑자,여우의 별자리,유노,음림,장리,절지,젠니,청초,치사,카르티시아,카를로타,카멜리아,칸타렐라,파수인,페비,플로로,히유키",
+    "seriesDate": "2026-12-22"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "린네 LD 피규어",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/린네 LD 피규어_기타_2026-11-06/mainTheme.webp",
     "seriesCountry": "기타",
@@ -1462,6 +1470,14 @@
     "seriesCountry": "중국",
     "seriesCharas": "금희,기염,남랑자,벨리나,상리요,앙코,여랑자,유호,음림,장리,절지,카멜리아,파수인",
     "seriesDate": "2025-06-25"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "상리요 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/상리요 pv 캠페인_일본_2024-09-04/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "상리요",
+    "seriesDate": "2024-09-04"
   },
   {
     "seriesId": 0,
@@ -1822,5 +1838,301 @@
     "seriesCountry": "기타",
     "seriesCharas": "모니에",
     "seriesDate": "2026-09-25"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "파수인 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/파수인.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "파수인",
+    "seriesDate": "2024-09-27"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "카멜리아 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/카멜리아.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "카멜리아",
+    "seriesDate": "2024-11-12"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "카를로타 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/카를로타.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "카를로타",
+    "seriesDate": "2024-12-30"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "로코코 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/로코코.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "로코코",
+    "seriesDate": "2025-01-20"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "페비 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/페비.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "페비",
+    "seriesDate": "2025-02-12"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "브렌트 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/브렌트.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "브렌트",
+    "seriesDate": "2025-03-04"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "칸타렐라 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/칸타렐라.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "칸타렐라",
+    "seriesDate": "2025-03-25"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "젠니 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/젠니.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "젠니",
+    "seriesDate": "2025-04-27"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "샤콘 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/샤콘.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "샤콘",
+    "seriesDate": "2025-05-20"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "카르티시아 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/카르티시아.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "카르티시아",
+    "seriesDate": "2025-06-10"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "루파 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/루파.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "루파",
+    "seriesDate": "2025-06-30"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "플로로 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/플로로.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "플로로",
+    "seriesDate": "2025-07-22"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "아우구스타 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/아우구스타.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "아우구스타",
+    "seriesDate": "2025-08-26"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "유노 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/유노.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "유노",
+    "seriesDate": "2025-09-15"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "갈브레나 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/갈브레나.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "갈브레나",
+    "seriesDate": "2025-10-07"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "구원 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/구원.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "구원",
+    "seriesDate": "2025-10-28"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "치사 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/치사.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "치사",
+    "seriesDate": "2025-11-18"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "린네 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/린네.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "린네",
+    "seriesDate": "2025-12-23"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "모니에 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/모니에.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "모니에",
+    "seriesDate": "2026-01-13"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "에이메스 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/에이메스.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "에이메스",
+    "seriesDate": "2026-02-03"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "에미 pv 캠페인",
+    "seriesUrl": "",
+    "seriesCountry": "일본",
+    "seriesCharas": "",
+    "seriesDate": "2026-02-05"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "루크 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/루크.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "루크",
+    "seriesDate": "2026-02-24"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "시그리카 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/시그리카.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "시그리카",
+    "seriesDate": "2026-03-17"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "히유키 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/히유키.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "히유키",
+    "seriesDate": "2026-04-28"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "데니아 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/데니아.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "데니아",
+    "seriesDate": "2026-05-19"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "레베카 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/레베카.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "레베카",
+    "seriesDate": "2026-06-09"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "루시 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/루시.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "루시",
+    "seriesDate": "2026-06-09"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "루실라 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/루실라.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "루실라",
+    "seriesDate": "2026-06-11"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "양양 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/양양.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "양양",
+    "seriesDate": "2026-07-08"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "린치 pv 캠페인",
+    "seriesUrl": "",
+    "seriesCountry": "일본",
+    "seriesCharas": "",
+    "seriesDate": "2026-07-20"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "수수 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/수수.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "수수",
+    "seriesDate": "2026-07-28"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "청초 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/청초.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "청초",
+    "seriesDate": "2026-08-18"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "경연 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/경연.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "경연",
+    "seriesDate": "2026-09-08"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "gigo pv 캠페인",
+    "seriesUrl": "",
+    "seriesCountry": "일본",
+    "seriesCharas": "",
+    "seriesDate": "2026-09-19"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "심 pv 캠페인",
+    "seriesUrl": "",
+    "seriesCountry": "일본",
+    "seriesCharas": "",
+    "seriesDate": "2026-09-28"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "쇄명 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/쇄명.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "쇄명",
+    "seriesDate": "2026-10-20"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "릴리 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/character/릴리.png",
+    "seriesCountry": "일본",
+    "seriesCharas": "릴리",
+    "seriesDate": "2026-11-10"
   }
 ]

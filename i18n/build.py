@@ -29,6 +29,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SOURCE = os.path.join(HERE, "source.txt")
+PV_CAMPAIGNS = os.path.join(ROOT, "pv_campaigns.json")
 LANGS = ["en", "ja", "zh"]
 SECTIONS = ["chara", "country", "series", "category", "memo", "price", "word"]
 VERSION_SERIES = re.compile(r"^[\d.~&]+버전$")
@@ -60,6 +61,19 @@ def load():
                 tables[lang][section][cols[0]] = text
     if errors:
         raise ValueError("\n".join(errors))
+    if os.path.exists(PV_CAMPAIGNS):
+        with open(PV_CAMPAIGNS, encoding="utf-8") as f:
+            campaigns = json.load(f)
+        suffixes = {"en": "PV Campaign", "ja": "PVキャンペーン", "zh": "PV宣传活动"}
+        for campaign in campaigns:
+            name = campaign["name"]
+            for lang in LANGS:
+                translated_name = tables[lang]["chara"].get(name)
+                if translated_name:
+                    separator = " " if lang == "en" else ""
+                    tables[lang]["series"].setdefault(
+                        f"{name} pv 캠페인", f"{translated_name}{separator}{suffixes[lang]}"
+                    )
     return tables
 
 

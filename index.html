@@ -2361,7 +2361,7 @@ function stripExtension(name) {
 }
 
 // tree: Map<시리즈 폴더명, { files: string[], goods: string[] | null }>
-function generateData(tree, validCharacters, existingCategories) {
+function generateData(tree, validCharacters, existingCategories, pvCampaigns = []) {
   const result = {
     series: [],
     goods: [],
@@ -2443,6 +2443,25 @@ function generateData(tree, validCharacters, existingCategories) {
       seriesUrl: mainThemeUrl,
       seriesCountry,
       seriesCharas: [...seriesCharas.keys()].sort().join(","),
+      seriesDate,
+    });
+  }
+
+  const existingSeries = new Set(result.series.map((series) => series.seriesNm));
+  for (const campaign of pvCampaigns) {
+    const seriesNm = `${campaign.name} pv 캠페인`;
+    if (existingSeries.has(seriesNm)) continue;
+    existingSeries.add(seriesNm);
+    const chara = campaign.chara || campaign.name;
+    const known = validCharacters.has(chara);
+    const postedAt = Number((BigInt(campaign.postId) >> 22n) + 1288834974657n);
+    const seriesDate = new Date(postedAt + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    result.series.push({
+      seriesId: 0,
+      seriesNm,
+      seriesUrl: known ? `${RAW_PREFIX}character/${chara}.png` : "",
+      seriesCountry: "일본",
+      seriesCharas: known ? chara : "",
       seriesDate,
     });
   }
@@ -2547,7 +2566,9 @@ async function scanProject() {
   const categories = await siteJson("categories.json");
 
   const valid = new Set(characters.filter((c) => c.charaNm).map((c) => c.charaNm.trim()));
-  const result = generateData(source.tree, valid, categories || []);
+  const pvCampaigns = await siteJson("pv_campaigns.json");
+  if (!pvCampaigns) throw new Error("pv_campaigns.json을 찾을 수 없습니다.");
+  const result = generateData(source.tree, valid, categories || [], pvCampaigns);
   const summary =
     `${source.label} · characters.json ${valid.size}명 · categories.json ${categories ? `${categories.length}개` : "없음 (새로 생성)"}`;
   return {
