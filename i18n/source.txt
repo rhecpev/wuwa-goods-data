@@ -316,6 +316,7 @@ gigo pv 캠페인 | GiGO PV Campaign | GiGOPVキャンペーン | GiGOPV宣传�
 쇄명 pv 캠페인 | Suoming PV Campaign | 鎖暝PVキャンペーン | 锁暝PV宣传活动
 릴리 pv 캠페인 | Lily PV Campaign | リリーPVキャンペーン | 莉莉PV宣传活动
 로손3차(일본) | Lawson 3rd (Japan) | ローソン第3弾（日本） | 罗森第三弹（日本）
+2026 에니마이쿠지 | AnyMy Kuji 2026 | エニマイくじ 2026 | AnyMy抽赏 2026
 
 [category]
 캔뱃지 | Can badge | 缶バッジ | 吧唧

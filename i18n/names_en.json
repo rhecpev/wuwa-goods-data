@@ -1,5 +1,5 @@
 {
- "version": 202612162312,
+ "version": 202612162314,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -124,6 +124,7 @@
   "2026 red Land": "RED LAND 2026",
   "2026 게임스컴 아시아": "gamescom asia 2026",
   "2026 아이후이쇼우": "Aihuishou 2026",
+  "2026 에니마이쿠지": "AnyMy Kuji 2026",
   "2026 중과금 선물 박스": "Spender Gift Box 2026",
   "2026 피자헛": "Pizza Hut 2026",
   "2026BOOKOFF": "BOOKOFF 2026",
@@ -686,7 +687,6 @@
   "도자기피규어": "Porcelain Figure",
   "도장기능있음": "With stamp function",
   "등신대사이즈": "Life size",
-  "딘픔": "딘픔",
   "띠부씰세트": "Sticker seal Set",
   "띠부씰전용": "Sticker seal Only",
   "랜덤": "Random",

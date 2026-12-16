@@ -1,5 +1,5 @@
 {
- "version": 202612162255,
+ "version": 202612162314,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -306,7 +306,8 @@
   "심 pv 캠페인": "Hsin PV Campaign",
   "쇄명 pv 캠페인": "Suoming PV Campaign",
   "릴리 pv 캠페인": "Lily PV Campaign",
-  "로손3차(일본)": "Lawson 3rd (Japan)"
+  "로손3차(일본)": "Lawson 3rd (Japan)",
+  "2026 에니마이쿠지": "AnyMy Kuji 2026"
  },
  "category": {
   "캔뱃지": "Can badge",
