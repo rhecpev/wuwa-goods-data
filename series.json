@@ -393,6 +393,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "2026 에니마이쿠지",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 에니마이쿠지_일본_2026-12-22/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "데니아,린네,모니에,치사",
+    "seriesDate": "2026-12-22"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "2026 중과금 선물 박스",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 중과금 선물 박스_중국_2026-09-28/mainTheme.webp",
     "seriesCountry": "중국",
