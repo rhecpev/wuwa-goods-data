@@ -1457,6 +1457,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "바다의 날 스페셜 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/바다의 날 스페셜 캠페인_일본_2026-07-20/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "린네,치사",
+    "seriesDate": "2026-07-20"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "베이통1차콜라보",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/베이통1차콜라보_중국_2024-07-05/mainTheme.webp",
     "seriesCountry": "중국",

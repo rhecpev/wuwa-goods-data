@@ -1,5 +1,5 @@
 {
- "version": 202612172133,
+ "version": 202612172153,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -307,7 +307,8 @@
   "쇄명 pv 캠페인": "Suoming PV Campaign",
   "릴리 pv 캠페인": "Lily PV Campaign",
   "로손3차(일본)": "Lawson 3rd (Japan)",
-  "2026 에니마이쿠지": "AnyMy Kuji 2026"
+  "2026 에니마이쿠지": "AnyMy Kuji 2026",
+  "바다의 날 스페셜 캠페인": "Ocean Day Special Campaign"
  },
  "category": {
   "캔뱃지": "Can badge",
