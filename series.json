@@ -729,6 +729,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "3.8버전",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.8버전_중국_2026-12-18/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "갈브레나,경연,남랑자,데니아,로코코,루실라,린네,릴리,벨리나,복링,상리요,샤콘,쇄명,수수,아브,양양현령,여랑자,여우의 별자리,장리,청초,치사,카르티시아,파수인,페비,히유키",
+    "seriesDate": "2026-12-18"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "88vip 3.1버전",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/88vip 3.1버전_중국_2026-03-17/mainTheme.webp",
     "seriesCountry": "중국",

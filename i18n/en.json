@@ -1,5 +1,5 @@
 {
- "version": 202612162314,
+ "version": 202612172133,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -519,7 +519,8 @@
   "구성품": "Set item",
   "스킬자수": "Latch Hook",
   "슬라이드블럭": "Slide & Pop Block",
-  "부적": "Omikuji"
+  "부적": "Omikuji",
+  "넥타이": "Tie"
  },
  "memo": {
   "단품": "Single",
@@ -854,6 +855,7 @@
   "바이퍼": "Viper",
   "블랙위도우": "BlackWidow",
   "품으로만": "only as set item",
-  "대마왕": "Great Demon King"
+  "대마왕": "Great Demon King",
+  "디퓨저": "Diffuser"
  }
 }

@@ -529,6 +529,7 @@ LP그립 | LP grip | LPグリップ | LP支架
 스킬자수 | Latch Hook | ラッチフック | 段段绣
 슬라이드블럭 | Slide & Pop Block | スライドポップアップトイ | 滑动弹出玩具
 부적 | Omikuji | おみくじ | 御神签
+넥타이 | Tie | ネクタイ | 领带
 
 [memo]
 단품 | Single | 単品 | 单品
@@ -864,3 +865,4 @@ ID카드 | ID card | IDカード | ID卡
 블랙위도우 | BlackWidow | BlackWidow | 黑寡妇蜘蛛
 품으로만 | only as set item | 構成品のみ | 仅作为单品
 대마왕 | Great Demon King | 大魔王 | 大魔王
+디퓨저 | Diffuser | ディフューザー | 香薰
