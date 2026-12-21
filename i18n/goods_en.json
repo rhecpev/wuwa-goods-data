@@ -1,4 +1,4 @@
-{"version": 202612212246, "goods": {
+{"version": 202612212322, "goods": {
  "1": ["Plush", "Single", "59 CNY"],
  "2": ["Plush keychain", "Single", "39 CNY"],
  "3": ["Laser ticket", "Bonus gift", "Bonus gift"],
@@ -3235,8 +3235,10 @@
  "2943": ["Lyric book", "Aemeath Set", "Set item"],
  "2944": ["Laser ticket", "Bonus gift", "Bonus gift"],
  "2945": ["Shikishi", "Single", "28 CNY"],
+ "8648": ["Manual", "Keyboard Set", "Set item"],
  "2946": ["Set", "Aemeath Set", "129 CNY"],
  "2958": ["Set", "Cat Plush Set", "269 CNY"],
+ "8649": ["Set", "Keyboard Set", "648 CNY"],
  "2947": ["Set", "Aemeath Plush Set", "88 CNY"],
  "2948": ["Sticker", "Aemeath Set", "Type 1"],
  "2949": ["Acrylic board", "Single", "65 CNY"],
@@ -3261,6 +3263,10 @@
  "2966": ["Keychain", "Single", "42 CNY"],
  "2967": ["Keyboard", "Red switch", "648 CNY"],
  "2968": ["Keyboard", "Kailh Ice Cream Pro switch", "748 CNY"],
+ "8650": ["Keycap", "Keyboard Set", "Set item 1"],
+ "8651": ["Keycap", "Keyboard Set", "Set item 2"],
+ "8652": ["Keycap", "Keyboard Set", "Set item 3"],
+ "8653": ["Keycap", "Keyboard Set", "Set item 4"],
  "2969": ["Photo book", "Aemeath Set", "Set item"],
  "2970": ["Photo card", "Bonus gift", "Bonus gift"],
  "2971": ["Photo card", "Aemeath Set", "Type 1"],

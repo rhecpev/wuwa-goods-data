@@ -38833,6 +38833,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8648,
+    "goodsReleaseDate": "2026-03-17",
+    "goodsSeries": "3.1버전",
+    "goodsPrice": "구성품",
+    "goodsChara": "에이메스",
+    "goodsCategory": "설명서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_설명서_구성품_키보드세트.webp",
+    "goodsMemo": "키보드세트"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 2946,
     "goodsReleaseDate": "2026-03-17",
     "goodsSeries": "3.1버전",
@@ -38854,6 +38866,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_세트_269위안_고양이인형세트.webp",
     "goodsMemo": "고양이인형세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8649,
+    "goodsReleaseDate": "2026-03-17",
+    "goodsSeries": "3.1버전",
+    "goodsPrice": "648위안",
+    "goodsChara": "에이메스",
+    "goodsCategory": "세트",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_세트_648위안_키보드세트.webp",
+    "goodsMemo": "키보드세트"
   },
   {
     "goodsId": 0,
@@ -39142,6 +39166,54 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_키보드_748위안_카일아이스크림프로축.webp",
     "goodsMemo": "카일아이스크림프로축"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8650,
+    "goodsReleaseDate": "2026-03-17",
+    "goodsSeries": "3.1버전",
+    "goodsPrice": "구성품1",
+    "goodsChara": "에이메스",
+    "goodsCategory": "키캡",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_키캡_구성품1_키보드세트.webp",
+    "goodsMemo": "키보드세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8651,
+    "goodsReleaseDate": "2026-03-17",
+    "goodsSeries": "3.1버전",
+    "goodsPrice": "구성품2",
+    "goodsChara": "에이메스",
+    "goodsCategory": "키캡",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_키캡_구성품2_키보드세트.webp",
+    "goodsMemo": "키보드세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8652,
+    "goodsReleaseDate": "2026-03-17",
+    "goodsSeries": "3.1버전",
+    "goodsPrice": "구성품3",
+    "goodsChara": "에이메스",
+    "goodsCategory": "키캡",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_키캡_구성품3_키보드세트.webp",
+    "goodsMemo": "키보드세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8653,
+    "goodsReleaseDate": "2026-03-17",
+    "goodsSeries": "3.1버전",
+    "goodsPrice": "구성품4",
+    "goodsChara": "에이메스",
+    "goodsCategory": "키캡",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.1버전_버전_2026-03-17/goods/에이메스_키캡_구성품4_키보드세트.webp",
+    "goodsMemo": "키보드세트"
   },
   {
     "goodsId": 0,

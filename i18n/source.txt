@@ -275,8 +275,8 @@ funism콜라보 | FUNISM Collab | FUNISMコラボ | FUNISM联动
 하비사쿠라 모니에LD피규어 | Hobby Sakura Mornye LD Figure | ホビーサクラ モーニエ LDフィギュア | Hobby Sakura 莫宁 LD手办
 CLASSY·KISS | CLASSY·KISS | CLASSY·KISS | 鸣潮×卡士
 2026 mini 피규어 | 2026 mini Figure | 2026 mini フィギュア | WUWA坐坐系列
-띵조 아지트 in 강남 끝과 시작이 만나는 곳 | Wuthering Waves Hideout in Gangnam | 鸣潮秘密基地 in 江南 | 鳴潮アジト in 江南（カンナム)
-성우 사인 색지 | Shikishi Board Signed by a Voice Actor | 声优签名色纸 | 声優サイン色紙
+띵조 아지트 in 강남 끝과 시작이 만나는 곳 | Wuthering Waves Hideout in Gangnam | 鳴潮アジト in 江南（カンナム） | 鸣潮秘密基地 in 江南
+성우 사인 색지 | Shikishi Board Signed by a Voice Actor | 声優サイン色紙 | 声优签名色纸
 상리요 pv 캠페인 | Xiangli Yao PV Campaign | 相里要PVキャンペーン | 相里要PV宣传活动
 파수인 pv 캠페인 | Shorekeeper PV Campaign | ショアキーパーPVキャンペーン | 守岸人PV宣传活动
 카멜리아 pv 캠페인 | Camellya PV Campaign | ツバキPVキャンペーン | 椿PV宣传活动
@@ -530,6 +530,7 @@ LP그립 | LP grip | LPグリップ | LP支架
 슬라이드블럭 | Slide & Pop Block | スライドポップアップトイ | 滑动弹出玩具
 부적 | Omikuji | おみくじ | 御神签
 넥타이 | Tie | ネクタイ | 领带
+설명서 | Manual | 説明書 | 说明书
 
 [memo]
 단품 | Single | 単品 | 单品

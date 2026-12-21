@@ -1,5 +1,5 @@
 {
- "version": 202612212046,
+ "version": 202612212322,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -520,7 +520,8 @@
   "스킬자수": "Latch Hook",
   "슬라이드블럭": "Slide & Pop Block",
   "부적": "Omikuji",
-  "넥타이": "Tie"
+  "넥타이": "Tie",
+  "설명서": "Manual"
  },
  "memo": {
   "단품": "Single",

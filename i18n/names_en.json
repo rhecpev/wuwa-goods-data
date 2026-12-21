@@ -1,5 +1,5 @@
 {
- "version": 202612212103,
+ "version": 202612212322,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -408,6 +408,7 @@
   "사탕": "Candy",
   "새알심": "Cubie",
   "색지": "Shikishi",
+  "설명서": "Manual",
   "설정집": "Art book",
   "세뱃돈봉투": "Red envelope",
   "세트": "Set",
@@ -1061,6 +1062,7 @@
   "키링C세트": "Keychain C Set",
   "키링D세트": "Keychain D Set",
   "키링세트": "Keychain Set",
+  "키보드세트": "Keyboard Set",
   "키캡세트": "Keycap Set",
   "키캡키링": "Keycap Keychain",
   "키홀더A세트": "Key holder A Set",
