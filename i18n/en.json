@@ -1,5 +1,5 @@
 {
- "version": 202612211720,
+ "version": 202612212046,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -289,26 +289,25 @@
   "린네 pv 캠페인": "Lynae PV Campaign",
   "모니에 pv 캠페인": "Mornye PV Campaign",
   "에이메스 pv 캠페인": "Aemeath PV Campaign",
-  "에미 pv 캠페인": "Emi PV Campaign",
   "루크 pv 캠페인": "Luuk Herssen PV Campaign",
   "시그리카 pv 캠페인": "Sigrika PV Campaign",
   "히유키 pv 캠페인": "Hiyuki PV Campaign",
   "데니아 pv 캠페인": "Denia PV Campaign",
-  "레베카 pv 캠페인": "Rebecca PV Campaign",
-  "루시 pv 캠페인": "Lucy PV Campaign",
   "루실라 pv 캠페인": "Lucilla PV Campaign",
   "양양 pv 캠페인": "Yangyang PV Campaign",
-  "린치 pv 캠페인": "Rinchi PV Campaign",
   "수수 pv 캠페인": "Suisui PV Campaign",
   "청초 pv 캠페인": "Qingxiao PV Campaign",
   "경연 pv 캠페인": "Jingran PV Campaign",
-  "gigo pv 캠페인": "GiGO PV Campaign",
   "심 pv 캠페인": "Hsin PV Campaign",
   "쇄명 pv 캠페인": "Suoming PV Campaign",
   "릴리 pv 캠페인": "Lily PV Campaign",
   "로손3차(일본)": "Lawson 3rd (Japan)",
   "2026 에니마이쿠지": "AnyMy Kuji 2026",
-  "바다의 날 스페셜 캠페인": "Ocean Day Special Campaign"
+  "바다의 날 스페셜 캠페인": "Ocean Day Special Campaign",
+  "With 에이메스 기념 캠페인": "With Aemeath Campaign",
+  "안나 pv 캠페인": "Anna PV Campaign",
+  "안나 성우 메시지 캠페인": "Anna Voice Actor Message Campaign",
+  "네오 유니온 직전 방송 캠페인": "Neo Union Pre-Release Broadcast Campaign"
  },
  "category": {
   "캔뱃지": "Can badge",

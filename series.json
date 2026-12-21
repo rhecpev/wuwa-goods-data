@@ -113,11 +113,27 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "2023 BilibiliWorld",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2023 BilibiliWorld_중국_2023-07-21/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "기염,단근,설지,앙코,양양,여랑자,치샤",
+    "seriesDate": "2023-07-21"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "2023 TGS",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2023 TGS_일본_2023-09-20/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "기염,남랑자,단근,모르테피,산화,설지,앙코,양양,여랑자,치샤",
     "seriesDate": "2023-09-20"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2024 BilibiliWorld",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2024 BilibiliWorld_중국_2024-07-12/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "금희,산화,장리",
+    "seriesDate": "2024-07-12"
   },
   {
     "seriesId": 0,
@@ -201,11 +217,11 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "2025 GS25",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/mainTheme.webp",
-    "seriesCountry": "한국",
-    "seriesCharas": "갈브레나,구원,남랑자,로코코,루미,루파,린네,브렌트,상리요,샤콘,아우구스타,여랑자,유노,유호,절지,젠니,치사,카르티시아,카를로타,카멜리아,칸타렐라,파수인,페비,플로로",
-    "seriesDate": "2025-12-31"
+    "seriesNm": "2025 BilibiliWorld",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 BilibiliWorld_중국_2025-07-11/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "루파,카르티시아",
+    "seriesDate": "2025-07-11"
   },
   {
     "seriesId": 0,
@@ -214,6 +230,14 @@
     "seriesCountry": "중국",
     "seriesCharas": "아우구스타,유노",
     "seriesDate": "2025-10-02"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2025 GS25",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 GS25_한국_2025-12-31/mainTheme.webp",
+    "seriesCountry": "한국",
+    "seriesCharas": "갈브레나,구원,남랑자,로코코,루미,루파,린네,브렌트,상리요,샤콘,아우구스타,여랑자,유노,유호,절지,젠니,치사,카르티시아,카를로타,카멜리아,칸타렐라,파수인,페비,플로로",
+    "seriesDate": "2025-12-31"
   },
   {
     "seriesId": 0,
@@ -246,6 +270,22 @@
     "seriesCountry": "중국",
     "seriesCharas": "금희,기염,남랑자,상리요,여랑자,장리",
     "seriesDate": "2025-10-31"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2025 PATH! 04월호",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 PATH! 04월호_일본_2025-03-10/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "브렌트",
+    "seriesDate": "2025-03-10"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2025 PATH! 11월호",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 PATH! 11월호_일본_2025-10-09/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "구원",
+    "seriesDate": "2025-10-09"
   },
   {
     "seriesId": 0,
@@ -353,75 +393,19 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "2026 G-퓨전",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 G-퓨전_중국_2026-10-25/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "에이메스,여우의 별자리",
-    "seriesDate": "2026-10-25"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 mini 피규어",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 mini 피규어_중국_2026-12-11/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "남랑자,데니아,루크,린네,모니에,에이메스,여랑자",
-    "seriesDate": "2026-12-11"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 red Land",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 red Land_중국_2026-10-02/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "쇄명,여우의 별자리",
-    "seriesDate": "2026-10-02"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 게임스컴 아시아",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 게임스컴 아시아_기타_2026-10-30/mainTheme.webp",
-    "seriesCountry": "기타",
-    "seriesCharas": "쇄명,여우의 별자리",
-    "seriesDate": "2026-10-30"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 아이후이쇼우",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 아이후이쇼우_중국_2026-10-14/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "남랑자,아브,여랑자",
-    "seriesDate": "2026-10-14"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 에니마이쿠지",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 에니마이쿠지_일본_2026-12-22/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "데니아,린네,모니에,치사",
-    "seriesDate": "2026-12-22"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 중과금 선물 박스",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 중과금 선물 박스_중국_2026-09-28/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "카르티시아",
-    "seriesDate": "2026-09-28"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 피자헛",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 피자헛_일본_2026-12-01/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "린네,쇄명,여우의 별자리,치사",
-    "seriesDate": "2026-12-01"
-  },
-  {
-    "seriesId": 0,
     "seriesNm": "2026 BOOKOFF",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 BOOKOFF_일본_2026-07-03/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "상리요,샤콘,절지,젠니",
     "seriesDate": "2026-07-03"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 BilibiliWorld",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 BilibiliWorld_중국_2026-07-10/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "수수,양양현령",
+    "seriesDate": "2026-07-10"
   },
   {
     "seriesId": 0,
@@ -449,6 +433,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "2026 G-퓨전",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 G-퓨전_중국_2026-10-25/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "에이메스,여우의 별자리",
+    "seriesDate": "2026-10-25"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "2026 GIGO",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 GIGO_일본_2026-09-19/mainTheme.webp",
     "seriesCountry": "일본",
@@ -473,6 +465,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "2026 PATH! 10월호",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 PATH! 10월호_일본_2026-09-10/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "경연",
+    "seriesDate": "2026-09-10"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "2026 SANFU콜라보",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 SANFU콜라보_중국_2026-07-24/mainTheme.webp",
     "seriesCountry": "중국",
@@ -486,6 +486,14 @@
     "seriesCountry": "대만",
     "seriesCharas": "구원,루크,린네,모니에,아우구스타,에이메스,유노,치사,카르티시아,플로로",
     "seriesDate": "2026-01-29"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 anan 03 11호",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 anan 03 11호_일본_2026-03-11/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "루크",
+    "seriesDate": "2026-03-11"
   },
   {
     "seriesId": 0,
@@ -513,11 +521,35 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "2026 mini 피규어",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 mini 피규어_중국_2026-12-11/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "남랑자,데니아,루크,린네,모니에,에이메스,여랑자",
+    "seriesDate": "2026-12-11"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "2026 miniso",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 miniso_중국_2026-05-06/mainTheme.webp",
     "seriesCountry": "중국",
     "seriesCharas": "남랑자,루크,시그리카,아브,에이메스,여랑자",
     "seriesDate": "2026-05-06"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 red Land",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 red Land_중국_2026-10-02/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "쇄명,여우의 별자리",
+    "seriesDate": "2026-10-02"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 게임스컴 아시아",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 게임스컴 아시아_기타_2026-10-30/mainTheme.webp",
+    "seriesCountry": "기타",
+    "seriesCharas": "쇄명,여우의 별자리",
+    "seriesDate": "2026-10-30"
   },
   {
     "seriesId": 0,
@@ -585,6 +617,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "2026 명조음악회",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 명조음악회_한국_2026-08-29/mainTheme.webp",
+    "seriesCountry": "한국",
+    "seriesCharas": "구원,금희,남랑자,모니에,브렌트,에이메스,여랑자,치사,카르티시아,파수인",
+    "seriesDate": "2026-08-29"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "2026 명조캠퍼스투어",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 명조캠퍼스투어_중국_2026-09-13/mainTheme.webp",
     "seriesCountry": "중국",
@@ -609,11 +649,43 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "2026 아이후이쇼우",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 아이후이쇼우_중국_2026-10-14/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "남랑자,아브,여랑자",
+    "seriesDate": "2026-10-14"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 애니미디어 6월호",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 애니미디어 6월호_일본_2026-05-11/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "남랑자,데니아,루크,린네,모니에,시그리카,에이메스,여랑자,치사,히유키",
+    "seriesDate": "2026-05-11"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 에니마이쿠지",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 에니마이쿠지_일본_2026-12-22/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "데니아,린네,모니에,치사",
+    "seriesDate": "2026-12-22"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "2026 이케부쿠로LIVE",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 이케부쿠로LIVE_일본_2026-02-07/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "남랑자,루크,린네,모니에,에이메스,여랑자",
     "seriesDate": "2026-02-07"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 중과금 선물 박스",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 중과금 선물 박스_중국_2026-09-28/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "카르티시아",
+    "seriesDate": "2026-09-28"
   },
   {
     "seriesId": 0,
@@ -630,6 +702,14 @@
     "seriesCountry": "한국",
     "seriesCharas": "린네,에이메스",
     "seriesDate": "2026-02-10"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "2026 피자헛",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 피자헛_일본_2026-12-01/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "린네,쇄명,여우의 별자리,치사",
+    "seriesDate": "2026-12-01"
   },
   {
     "seriesId": 0,
@@ -753,38 +833,6 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "2023 BilibiliWorld",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2023 BilibiliWorld_중국_2023-07-21/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "기염,단근,설지,앙코,양양,여랑자,치샤",
-    "seriesDate": "2023-07-21"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2024 BilibiliWorld",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2024 BilibiliWorld_중국_2024-07-12/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "금희,산화,장리",
-    "seriesDate": "2024-07-12"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2025 BilibiliWorld",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 BilibiliWorld_중국_2025-07-11/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "루파,카르티시아",
-    "seriesDate": "2025-07-11"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 BilibiliWorld",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 BilibiliWorld_중국_2026-07-10/mainTheme.webp",
-    "seriesCountry": "중국",
-    "seriesCharas": "수수,양양현령",
-    "seriesDate": "2026-07-10"
-  },
-  {
-    "seriesId": 0,
     "seriesNm": "C107코미케",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/C107코미케_일본_2025-12-30/mainTheme.webp",
     "seriesCountry": "일본",
@@ -865,30 +913,6 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "2025 PATH! 04월호",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 PATH! 04월호_일본_2025-03-10/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "브렌트",
-    "seriesDate": "2025-03-10"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2025 PATH! 11월호",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2025 PATH! 11월호_일본_2025-10-09/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "구원",
-    "seriesDate": "2025-10-09"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 PATH! 10월호",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 PATH! 10월호_일본_2026-09-10/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "경연",
-    "seriesDate": "2026-09-10"
-  },
-  {
-    "seriesId": 0,
     "seriesNm": "REDMAGIC치사",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/REDMAGIC치사_중국_2026-03-20/mainTheme.webp",
     "seriesCountry": "중국",
@@ -937,11 +961,11 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "2026 anan 03 11호",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 anan 03 11호_일본_2026-03-11/mainTheme.webp",
+    "seriesNm": "With 에이메스 기념 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/With 에이메스 기념 캠페인_일본_2026-02-05/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "루크",
-    "seriesDate": "2026-03-11"
+    "seriesCharas": "루크,린네,모니에,시그리카,에이메스",
+    "seriesDate": "2026-02-05"
   },
   {
     "seriesId": 0,
@@ -958,14 +982,6 @@
     "seriesCountry": "중국",
     "seriesCharas": "금희,기염,벨리나,앙코,음림,장리,절지,카카루",
     "seriesDate": "2026-07-10"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "gigo pv 캠페인",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/gigo pv 캠페인_일본_2026-09-19/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "",
-    "seriesDate": "2026-09-19"
   },
   {
     "seriesId": 0,
@@ -1020,7 +1036,7 @@
     "seriesNm": "갈브레나 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/갈브레나 pv 캠페인_일본_2025-10-07/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "갈브레나",
+    "seriesCharas": "갈브레나,구원,남랑자,로코코,루파,브렌트,샤콘,아우구스타,여랑자,유노,젠니,카르티시아,카를로타,칸타렐라,페비",
     "seriesDate": "2025-10-07"
   },
   {
@@ -1137,6 +1153,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "네오 유니온 직전 방송 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/네오 유니온 직전 방송 캠페인_일본_2026-12-21/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "남랑자,루시엘,안나,여랑자",
+    "seriesDate": "2026-12-21"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "단말기에코",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/단말기에코_중국_2026-04-24/mainTheme.webp",
     "seriesCountry": "중국",
@@ -1180,7 +1204,7 @@
     "seriesNm": "데니아 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/데니아 pv 캠페인_일본_2026-05-19/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "데니아",
+    "seriesCharas": "남랑자,데니아,여랑자",
     "seriesDate": "2026-05-19"
   },
   {
@@ -1297,14 +1321,6 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "레베카 pv 캠페인",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/레베카 pv 캠페인_일본_2026-06-09/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "레베카",
-    "seriesDate": "2026-06-09"
-  },
-  {
-    "seriesId": 0,
     "seriesNm": "로손1차(중국)",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로손1차(중국)_중국_2025-05-31/mainTheme.webp",
     "seriesCountry": "중국",
@@ -1332,16 +1348,8 @@
     "seriesNm": "로코코 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로코코 pv 캠페인_일본_2025-01-20/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "로코코",
+    "seriesCharas": "로코코,몬스터",
     "seriesDate": "2025-01-20"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "루시 pv 캠페인",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루시 pv 캠페인_일본_2026-06-09/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "루시",
-    "seriesDate": "2026-06-09"
   },
   {
     "seriesId": 0,
@@ -1364,7 +1372,7 @@
     "seriesNm": "루파 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루파 pv 캠페인_일본_2025-06-30/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "루파",
+    "seriesCharas": "남랑자,루파,여랑자,카르티시아",
     "seriesDate": "2025-06-30"
   },
   {
@@ -1385,18 +1393,10 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "린치 pv 캠페인",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/린치 pv 캠페인_일본_2026-07-20/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "",
-    "seriesDate": "2026-07-20"
-  },
-  {
-    "seriesId": 0,
     "seriesNm": "릴리 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/릴리 pv 캠페인_일본_2026-11-10/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "릴리",
+    "seriesCharas": "남랑자,릴리,여랑자",
     "seriesDate": "2026-11-10"
   },
   {
@@ -1438,14 +1438,6 @@
     "seriesCountry": "중국",
     "seriesCharas": "금희,남랑자,산화,앙코,양양,여랑자,치샤,카멜리아,파수인",
     "seriesDate": "2026-09-12"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "2026 명조음악회",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 명조음악회_한국_2026-08-29/mainTheme.webp",
-    "seriesCountry": "한국",
-    "seriesCharas": "구원,금희,남랑자,모니에,브렌트,에이메스,여랑자,치사,카르티시아,파수인",
-    "seriesDate": "2026-08-29"
   },
   {
     "seriesId": 0,
@@ -1692,7 +1684,7 @@
     "seriesNm": "시그리카 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/시그리카 pv 캠페인_일본_2026-03-17/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "시그리카",
+    "seriesCharas": "남랑자,시그리카,여랑자",
     "seriesDate": "2026-03-17"
   },
   {
@@ -1708,7 +1700,7 @@
     "seriesNm": "심 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/심 pv 캠페인_일본_2026-09-28/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "",
+    "seriesCharas": "여우의 별자리",
     "seriesDate": "2026-09-28"
   },
   {
@@ -1737,27 +1729,27 @@
   },
   {
     "seriesId": 0,
-    "seriesNm": "2026 애니미디어 6월호",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 애니미디어 6월호_일본_2026-05-11/mainTheme.webp",
+    "seriesNm": "안나 pv 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/안나 pv 캠페인_일본_2026-12-20/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "남랑자,데니아,루크,린네,모니에,시그리카,에이메스,여랑자,치사,히유키",
-    "seriesDate": "2026-05-11"
+    "seriesCharas": "남랑자,루시엘,안나,여랑자",
+    "seriesDate": "2026-12-20"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "안나 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/안나 성우 메시지 캠페인_일본_2026-12-20/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "안나",
+    "seriesDate": "2026-12-20"
   },
   {
     "seriesId": 0,
     "seriesNm": "양양 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/양양 pv 캠페인_일본_2026-07-08/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "양양",
+    "seriesCharas": "남랑자,수수,양양현령,여랑자",
     "seriesDate": "2026-07-08"
-  },
-  {
-    "seriesId": 0,
-    "seriesNm": "에미 pv 캠페인",
-    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/에미 pv 캠페인_일본_2026-02-05/mainTheme.webp",
-    "seriesCountry": "일본",
-    "seriesCharas": "",
-    "seriesDate": "2026-02-05"
   },
   {
     "seriesId": 0,
@@ -1900,7 +1892,7 @@
     "seriesNm": "젠니 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/젠니 pv 캠페인_일본_2025-04-27/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "젠니",
+    "seriesCharas": "샤콘,젠니",
     "seriesDate": "2025-04-27"
   },
   {
@@ -1972,7 +1964,7 @@
     "seriesNm": "청초 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/청초 pv 캠페인_일본_2026-08-18/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "청초",
+    "seriesCharas": "남랑자,여랑자,청초",
     "seriesDate": "2026-08-18"
   },
   {
@@ -1980,7 +1972,7 @@
     "seriesNm": "치사 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/치사 pv 캠페인_일본_2025-11-18/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "치사",
+    "seriesCharas": "아브,치사",
     "seriesDate": "2025-11-18"
   },
   {
@@ -2036,7 +2028,7 @@
     "seriesNm": "카를로타 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카를로타 pv 캠페인_일본_2024-12-30/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "카를로타",
+    "seriesCharas": "양양,카를로타",
     "seriesDate": "2024-12-30"
   },
   {
@@ -2044,7 +2036,7 @@
     "seriesNm": "카멜리아 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카멜리아 pv 캠페인_일본_2024-11-12/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "카멜리아",
+    "seriesCharas": "남랑자,루미,앙코,여랑자,음림,장리,절지,카멜리아",
     "seriesDate": "2024-11-12"
   },
   {
@@ -2092,7 +2084,7 @@
     "seriesNm": "파수인 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/파수인 pv 캠페인_일본_2024-09-27/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "파수인",
+    "seriesCharas": "기염,남랑자,양양,여랑자,음림,파수인",
     "seriesDate": "2024-09-27"
   },
   {
@@ -2116,7 +2108,7 @@
     "seriesNm": "페비 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/페비 pv 캠페인_일본_2025-02-12/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "페비",
+    "seriesCharas": "브렌트,여랑자,페비",
     "seriesDate": "2025-02-12"
   },
   {

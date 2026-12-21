@@ -1230,6 +1230,25 @@
   .dp-foot { display: flex; justify-content: flex-end; gap: 4px; padding-top: 6px; }
   .dp-foot button { background: none; border: 0; color: var(--accent); font: inherit; font-weight: 600; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
   .dp-foot button:hover { background: var(--accent-soft); }
+  .pv-group { padding: 14px; }
+  .pv-group.done { border-color: var(--accent); }
+  .pv-head { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+  .pv-zoom { padding: 0; border: 0; background: none; border-radius: 8px; cursor: zoom-in; }
+  .pv-head img { display: block; width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: var(--surface-2); }
+  .pv-head .info { flex: 1 1 180px; min-width: 0; }
+  .pv-head .info h3 { margin: 0; font-size: 16px; }
+  .pv-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--bg); }
+  .pv-card.done { border-color: var(--accent); background: var(--accent-soft); }
+  .pv-card .thumb { cursor: zoom-in; border: 0; padding: 0; }
+  .pv-card dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 8px; margin: 0; padding: 9px 11px; font-size: 13px; flex: 1; align-content: start; }
+  .pv-card dt { color: var(--muted); white-space: nowrap; }
+  .pv-card dd { margin: 0; overflow-wrap: anywhere; font-weight: 600; }
+  .pv-foot { display: flex; align-items: center; border-top: 1px solid var(--line); }
+  .pv-foot button { margin-right: 8px; padding: 4px 10px; border: 1px solid #d64545; border-radius: 8px; background: none; color: #d64545; font-size: 13px; }
+  .pv-foot button:hover { background: #d64545; color: #fff; }
+  .pv-check { flex: 1; display: flex; gap: 8px; align-items: center; padding: 9px 11px; cursor: pointer; font-weight: 600; }
+  .pv-check input, #pvTab label.check input { width: 18px; height: 18px; accent-color: var(--accent); }
+  #viewer .pv-check { padding: 9px 0; }
 </style>
 </head>
 <body>
@@ -1242,6 +1261,7 @@
         <button role="tab" data-view="series" aria-selected="true">시리즈<small id="seriesTotal"></small></button>
         <button role="tab" data-view="goods" aria-selected="false">굿즈<small id="goodsTotal"></small></button>
         <button role="tab" data-view="chara" aria-selected="false">캐릭터<small id="charaTotal"></small></button>
+        <button role="tab" data-view="pv" aria-selected="false">PV 캠페인<small id="pvTotal"></small></button>
         <button role="tab" data-view="add" aria-selected="false">추가</button>
         <button role="tab" data-view="stitch" aria-selected="false">합치기</button>
         <button role="tab" data-view="build" aria-selected="false">JSON 생성</button>
@@ -1272,6 +1292,19 @@
     <div id="grid" class="grid series"></div>
     <div id="sentinel"></div>
   </div>
+
+  <section id="pvTab" hidden>
+    <div class="panel">
+      <h2>PV 캠페인 점검</h2>
+      <p>사진을 누르면 크게 보면서 수정할 수 있습니다. 확인 표시는 이 브라우저에만 저장되고, 굿즈 정보나 사진을 고치면 풀립니다.</p>
+      <div class="row">
+        <label class="check"><input id="pvOnlyTodo" type="checkbox">미확인만 보기</label>
+        <span id="pvStatus" class="muted" role="status"></span>
+      </div>
+    </div>
+    <div id="pvPending" class="pending" hidden></div>
+    <div id="pvList"></div>
+  </section>
 
   <section id="build" hidden>
     <div class="panel">
@@ -1750,6 +1783,7 @@
         <label>사진 바꾸기 (안 고르면 그대로)<input id="vEditFile" type="file" accept="image/*"></label>
         <div id="vEditName" class="edit-name"></div>
       </div>
+      <label id="vPvCheck" class="pv-check" hidden><input id="vPvChecked" type="checkbox">확인함</label>
       <div class="pos" id="vPos"></div>
       <div class="foot">
         <div id="vStatus" class="v-status" hidden></div>
@@ -1931,6 +1965,7 @@ async function load() {
   $("charaTotal").textContent = characters.length.toLocaleString();
   unsavedGoods = [];
   unsavedState = "idle";
+  updatePvStatus();
 
   $("seriesTotal").textContent = allSeries.length.toLocaleString();
   $("goodsTotal").textContent = allGoods.length.toLocaleString();
@@ -1972,7 +2007,8 @@ function apply() {
   for (const tab of document.querySelectorAll(".tabs button")) {
     tab.setAttribute("aria-selected", String(tab.dataset.view === state.view));
   }
-  const isBuild = ["build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view);
+  const isBuild = ["pv", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view);
+  $("pvTab").hidden = state.view !== "pv";
   $("build").hidden = state.view !== "build";
   $("issues").hidden = state.view !== "issues";
   $("characters").hidden = state.view !== "chara";
@@ -1989,7 +2025,8 @@ function apply() {
   if (!isBuild && fromI18n && viewerLang) setViewLang(viewerLang);
   if (isBuild) {
     writeHash();
-    if (state.view === "chara") renderCharacters();
+    if (state.view === "pv") renderPv();
+    else if (state.view === "chara") renderCharacters();
     else if (state.view === "add") renderAdd();
     else if (state.view === "stitch") renderStitch();
     else if (state.view === "push") renderPush();
@@ -2139,6 +2176,8 @@ function openViewer(index) {
   // 고친 굿즈·JSON 저장 전 굿즈는 아직 GitHub에 없으니 로컬 파일을 연다
   $("vOpen").href = goods.edited || goods.unsaved ? imagePaths(goods.goodsUrl).local : imagePaths(goods.goodsUrl).remote;
   $("vStatus").hidden = true;
+  $("vPvCheck").hidden = state.view !== "pv";
+  $("vPvChecked").checked = pvChecked.has(pvKey(goods));
   checkServer().then((ok) => {
     if (!viewerEditing) $("vManage").hidden = !ok;
   });
@@ -2300,7 +2339,7 @@ function readHash() {
     if (params.has(key)) state[key] = params.get(key);
   }
   if (state.sort !== "asc") state.sort = "desc";
-  if (!["series", "goods", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view)) state.view = "series";
+  if (!["series", "goods", "pv", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view)) state.view = "series";
   if (state.series && !seriesByName.has(state.series)) state.series = "";
 }
 
@@ -2379,6 +2418,171 @@ function showLoadError() {
   $("grid").className = "";
   $("grid").replaceChildren(box);
 }
+
+// ── PV 캠페인 탭: PV 캠페인 굿즈만 시리즈별로 모아 정보를 확인하고 표시한다 ──
+
+const PV_SERIES = /pv\s*캠페인/i;
+let pvChecked = new Set();
+try {
+  pvChecked = new Set(JSON.parse(localStorage.getItem("pvChecked") || "[]"));
+} catch {}
+
+// JSON 저장 전 굿즈는 번호가 없어서 내용으로 구분한다. 내용이 바뀌면 확인 표시도 풀린다.
+function pvKey(goods) {
+  return JSON.stringify([goods.goodsSeries, goods.goodsChara, goods.goodsCategory, goods.goodsPrice, goods.goodsMemo || ""]);
+}
+
+function setPvChecked(list, on) {
+  for (const goods of list) {
+    if (on) pvChecked.add(pvKey(goods));
+    else pvChecked.delete(pvKey(goods));
+  }
+  localStorage.setItem("pvChecked", JSON.stringify([...pvChecked]));
+  updatePvStatus();
+}
+
+function updatePvStatus() {
+  const goods = shownGoods().filter((g) => PV_SERIES.test(g.goodsSeries));
+  const done = goods.filter((g) => pvChecked.has(pvKey(g))).length;
+  $("pvTotal").textContent = `${done}/${goods.length}`;
+  $("pvStatus").textContent = `굿즈 ${goods.length}개 중 ${done}개 확인, ${goods.length - done}개 남음`;
+}
+
+function pvGoodsCard(goods, onChange) {
+  const card = el("div", "pv-card");
+  const open = el("button", "thumb");
+  open.type = "button";
+  open.setAttribute("aria-label", `${goods.goodsChara} ${goods.goodsCategory} 크게 보기`);
+  const img = el("img", "thumb");
+  img.loading = "lazy";
+  img.alt = "";
+  showGoodsImage(img, goods);
+  open.append(img);
+  open.onclick = () => openViewer(filtered.indexOf(goods));
+
+  const info = el("dl");
+  for (const [label, value] of [
+    ["캐릭터", goods.charas.join(", ")],
+    ["종류", goods.goodsCategory],
+    ["가격", goods.goodsPrice],
+    ["메모", goods.goodsMemo || "(없음)"],
+  ]) info.append(el("dt", "", label), el("dd", "", value));
+  if (goods.edited || goods.unsaved) info.append(el("dt", "", "상태"), el("dd", "", goods.edited ? "수정됨 (JSON 저장 전)" : "JSON 저장 전"));
+
+  const label = el("label", "pv-check");
+  const box = el("input");
+  box.type = "checkbox";
+  box.onchange = () => {
+    setPvChecked([goods], box.checked);
+    onChange();
+  };
+  label.append(box, "확인함");
+  const remove = el("button", "", "삭제");
+  remove.type = "button";
+  remove.hidden = true;
+  remove.setAttribute("aria-label", `${goods.goodsChara} ${goods.goodsCategory} 삭제`);
+  remove.onclick = () => deleteGoods(goods);
+  checkServer().then((ok) => { remove.hidden = !ok; });
+  const foot = el("div", "pv-foot");
+  foot.append(label, remove);
+  card.append(open, info, foot);
+  const sync = () => {
+    box.checked = pvChecked.has(pvKey(goods));
+    card.classList.toggle("done", box.checked);
+  };
+  return { card, sync };
+}
+
+function renderPv() {
+  updatePvStatus();
+  const list = $("pvList");
+  if (loadError) {
+    list.replaceChildren(el("div", "error", `데이터를 불러오지 못했습니다: ${loadError.message || loadError}`));
+    return;
+  }
+  loadUnsaved();
+  renderPending();
+
+  // 굿즈가 하나도 없는 PV 캠페인도 빠뜨리지 않고 보여 준다
+  const groups = new Map(allSeries.filter((s) => PV_SERIES.test(s.seriesNm))
+    .map((s) => [s.seriesNm, { name: s.seriesNm, date: s.seriesDate, series: s, goods: [] }]));
+  for (const goods of shownGoods()) {
+    if (!PV_SERIES.test(goods.goodsSeries)) continue;
+    if (!groups.has(goods.goodsSeries)) {
+      groups.set(goods.goodsSeries, { name: goods.goodsSeries, date: goods.goodsReleaseDate, series: null, goods: [] });
+    }
+    groups.get(goods.goodsSeries).goods.push(goods);
+  }
+
+  const onlyTodo = $("pvOnlyTodo").checked;
+  const top = window.scrollY;
+  filtered = [];
+  rendered = 0; // 상세 창이 숨은 굿즈 목록의 카드를 건드리지 않게 한다
+  $("grid").replaceChildren();
+  const boxes = [];
+  for (const group of [...groups.values()].sort((a, b) => b.date.localeCompare(a.date))) {
+    const goods = onlyTodo ? group.goods.filter((g) => !pvChecked.has(pvKey(g))) : group.goods;
+    if (onlyTodo && group.goods.length && !goods.length) continue;
+    filtered.push(...goods);
+
+    const box = el("div", "panel pv-group");
+    const head = el("div", "pv-head");
+    if (group.series?.seriesUrl) {
+      const img = el("img");
+      img.loading = "lazy";
+      img.alt = "대표 이미지";
+      setImage(img, group.series.seriesUrl);
+      const zoom = el("button", "pv-zoom");
+      zoom.type = "button";
+      zoom.setAttribute("aria-label", `${group.name} 대표 이미지 크게 보기`);
+      zoom.onclick = () => zoomImage(img.currentSrc || img.src);
+      zoom.append(img);
+      head.append(zoom);
+    }
+    const info = el("div", "info");
+    const count = el("div", "muted");
+    info.append(el("h3", "", group.name), el("div", "muted", [group.series?.seriesCountry, group.date].filter(Boolean).join(" · ")), count);
+    const row = el("div", "row");
+    head.append(info, row);
+    box.append(head);
+
+    let cards = [];
+    const all = el("input");
+    all.type = "checkbox";
+    const sync = () => {
+      const done = group.goods.filter((g) => pvChecked.has(pvKey(g))).length;
+      count.textContent = group.goods.length ? `${done}/${group.goods.length} 확인` : "등록된 굿즈가 없습니다";
+      all.checked = group.goods.length > 0 && done === group.goods.length;
+      all.indeterminate = done > 0 && done < group.goods.length;
+      box.classList.toggle("done", all.checked);
+      for (const card of cards) card.sync();
+    };
+    if (group.goods.length) {
+      const label = el("label", "check");
+      all.onchange = () => {
+        setPvChecked(group.goods, all.checked);
+        sync();
+      };
+      label.append(all, "모두 확인");
+      row.append(label);
+      cards = goods.map((g) => pvGoodsCard(g, sync));
+      const grid = el("div", "grid");
+      grid.append(...cards.map((c) => c.card));
+      box.append(grid);
+    }
+    sync();
+    boxes.push(box);
+  }
+  list.replaceChildren(...(boxes.length ? boxes : [el("div", "empty", onlyTodo ? "모두 확인했습니다." : "PV 캠페인이 없습니다.")]));
+  window.scrollTo(0, top);
+}
+
+$("pvOnlyTodo").onchange = renderPv;
+$("vPvChecked").onchange = (event) => setPvChecked([filtered[viewerIndex]], event.target.checked);
+// 상세 창에서 표시하거나 고친 것을 닫을 때 목록에 반영한다
+$("viewer").addEventListener("close", () => {
+  if (state.view === "pv") renderPv();
+});
 
 // ── JSON 생성: generate_json_folder2.py와 같은 규칙 ──────────────────────────
 
@@ -5122,19 +5326,42 @@ function setUnsavedFromResult(result) {
   unsavedState = "done";
 }
 
+// 사진 파일을 지웠지만 JSON에는 남은 굿즈를 새로고침 뒤에도 지운 것으로 본다. 바뀐 것이 있으면 true
+// 로컬 picture 폴더를 읽은 결과에만 쓴다(GitHub 목록은 이 PC와 다를 수 있다).
+function markDeletedFromResult(result) {
+  if (!result.goods.length) return false;
+  const files = new Set(result.goods.map((g) => g.goodsUrl));
+  let changed = false;
+  for (const { goodsUrl } of allGoods) {
+    if (!files.has(goodsUrl) && !goodsEdits.has(goodsUrl)) {
+      goodsEdits.set(goodsUrl, null);
+      changed = true;
+    } else if (files.has(goodsUrl) && goodsEdits.get(goodsUrl) === null) {
+      goodsEdits.delete(goodsUrl); // 파일을 되살렸다
+      changed = true;
+    }
+  }
+  return changed;
+}
+
 // serve.py로 띄웠을 때만 picture 폴더를 읽을 수 있다. 굿즈 탭을 처음 열 때 한 번 읽는다.
 async function loadUnsaved() {
   if (unsavedState !== "idle" || loadError) return;
   unsavedState = "loading";
+  let deletedChanged = false;
   try {
     const source = (await checkServer()) ? await readFromServer() : null;
-    if (source) setUnsavedFromResult(generateData(source.tree, new Set(allCharacters.map((c) => c.charaNm.trim())), []));
+    if (source) {
+      const result = generateData(source.tree, new Set(allCharacters.map((c) => c.charaNm.trim())), []);
+      deletedChanged = markDeletedFromResult(result);
+      setUnsavedFromResult(result);
+    }
   } catch {
     unsavedGoods = [];
   }
   unsavedState = "done";
   // 보고 있는 목록에 새 굿즈를 끼워 넣는다(창을 열고 있으면 건드리지 않는다)
-  if (unsavedGoods.length && ["goods", "series"].includes(state.view) && !$("viewer").open) apply();
+  if ((unsavedGoods.length || deletedChanged) && ["goods", "series", "pv"].includes(state.view) && !$("viewer").open) apply();
 }
 
 function showGoodsImage(img, goods) {
@@ -5152,9 +5379,9 @@ function goodsFolderUrl(goods) {
 }
 
 function renderPending() {
-  const box = $("pending");
+  const box = $(state.view === "pv" ? "pvPending" : "pending");
   const edits = [...goodsEdits.values()];
-  box.hidden = (!edits.length && !unsavedGoods.length) || state.view !== "goods";
+  box.hidden = (!edits.length && !unsavedGoods.length) || !["goods", "pv"].includes(state.view);
   if (box.hidden) return;
   const deleted = edits.filter((edit) => !edit).length;
   const counts = [
@@ -5399,6 +5626,7 @@ async function applyGoodsEdit() {
     // JSON 저장 전 굿즈는 목록에서 바로 바꿔 끼우고, JSON 굿즈는 저장할 때까지 바뀐 내용으로 기억해 둔다
     if (goods.unsaved) unsavedGoods = unsavedGoods.map((g) => (g === goods ? next : g));
     else goodsEdits.set(key, Object.assign(next, { jsonUrl: key, edited: true }));
+    if (pvChecked.has(pvKey(goods))) setPvChecked([goods], false); // 고친 굿즈는 다시 확인한다
     scanStarted = false; // 다음에 생성·문제 탭을 열 때 다시 검사
     addReady = false;
     goodsBusy(false);
@@ -5409,8 +5637,8 @@ async function applyGoodsEdit() {
   }
 }
 
-async function deleteGoods() {
-  const goods = filtered[viewerIndex];
+async function deleteGoods(goods = filtered[viewerIndex]) {
+  const inViewer = $("viewer").open; // PV 캠페인 카드에서 바로 지울 때는 상세 창을 열지 않는다
   const image = el("img");
   image.alt = "";
   showGoodsImage(image, goods);
@@ -5426,7 +5654,7 @@ async function deleteGoods() {
       ["시리즈", goods.goodsSeries],
       ["파일명", goods.goodsUrl.split("/").pop()],
     ],
-    note: "picture 폴더에서 사진 파일이 지워집니다. 되돌리려면 올리기 전에 git으로 복구해야 합니다." +
+    note: "picture 폴더에서 사진 파일이 지워집니다. GitHub에 올린 적 없는 사진은 되돌릴 수 없습니다. 데이터에서 빼려면 JSON 생성 탭에서 저장해야 합니다." +
       (components ? ` 이 세트의 구성품(메모 "${goods.goodsMemo}") ${components}개는 지워지지 않습니다.` : ""),
     ok: "삭제",
     danger: true,
@@ -5442,11 +5670,13 @@ async function deleteGoods() {
     addReady = false;
     goodsBusy(false);
     const index = replaceShown(goods, null);
-    if (filtered.length) openViewer(Math.min(index, filtered.length - 1));
+    if (!inViewer) renderPv();
+    else if (filtered.length) openViewer(Math.min(index, filtered.length - 1));
     else $("viewer").close();
   } catch (error) {
     goodsBusy(false);
     goodsFailed(error);
+    if (!inViewer) $("pvStatus").textContent = `삭제 실패: ${error.message}`;
   }
 }
 
@@ -5575,7 +5805,7 @@ $("vEditFile").onchange = () => {
 $("vEditStart").onclick = startGoodsEdit;
 $("vEditCancel").onclick = cancelGoodsEdit;
 $("vEditApply").onclick = applyGoodsEdit;
-$("vDelete").onclick = deleteGoods;
+$("vDelete").onclick = () => deleteGoods();
 $("viewer").addEventListener("close", () => setGoodsEditing(false));
 $("askOk").onclick = () => answerAsk(true);
 $("askCancel").onclick = () => answerAsk(false);
