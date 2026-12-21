@@ -596,7 +596,8 @@
   .edit-name b { color: var(--accent); font-weight: 600; }
   .edit-name .problem { color: #d64545; }
   .v-status { font-size: 13px; color: #d64545; overflow-wrap: anywhere; }
-  #ask { width: min(560px, 96vw); }
+  #ask, #seriesEdit { width: min(560px, 96vw); }
+  #sePreview { width: 100%; max-height: 240px; object-fit: contain; background: var(--surface-2); border-radius: 8px; }
   .ask-list { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0; font-size: 14px; }
   .ask-list dt { color: var(--muted); white-space: nowrap; }
   .ask-list dd { margin: 0; overflow-wrap: anywhere; }
@@ -1774,6 +1775,25 @@
   <datalist id="editMemoList"></datalist>
 </dialog>
 
+<dialog id="seriesEdit">
+  <div class="pick-dialog">
+    <h3>시리즈 수정</h3>
+    <img id="sePreview" alt="대표 이미지">
+    <div class="edit-form">
+      <label>이름<input id="seName" type="text" autocomplete="off"></label>
+      <label>국가<input id="seCountry" type="text" list="addCountryList" autocomplete="off"></label>
+      <label>날짜<input id="seDate" type="date"></label>
+      <label>대표 이미지 바꾸기 (안 고르면 그대로)<input id="seFile" type="file" accept="image/*"></label>
+      <div id="seFolder" class="edit-name"></div>
+    </div>
+    <p id="seStatus" class="muted" role="status"></p>
+    <div class="row">
+      <button id="seApply" type="button" class="primary">수정</button>
+      <button id="seCancel" type="button">취소</button>
+    </div>
+  </div>
+</dialog>
+
 <dialog id="ask">
   <div class="pick-dialog">
     <h3 id="askTitle"></h3>
@@ -1830,6 +1850,8 @@ function imagePaths(url) {
   return { local: encoded, remote: RAW_PREFIX + encoded };
 }
 
+const imageVersions = new Map(); // 같은 이름으로 바꾼 사진의 URL → 시각(브라우저에 남은 옛 사진을 쓰지 않게)
+
 function setImage(img, url) {
   const { local, remote } = imagePaths(url);
   img.classList.remove("broken");
@@ -1843,7 +1865,7 @@ function setImage(img, url) {
     }
   };
   delete img.dataset.fallback;
-  img.src = local;
+  img.src = imageVersions.has(url) ? `${local}?v=${imageVersions.get(url)}` : local;
 }
 
 function splitCharas(value) {
@@ -2031,7 +2053,12 @@ function renderBanner() {
     apply();
     window.scrollTo(0, 0);
   };
-  box.append(img, info, back);
+  const edit = el("button", "", "시리즈 수정");
+  edit.type = "button";
+  edit.hidden = true;
+  edit.onclick = () => openSeriesEdit(series);
+  checkServer().then((ok) => { edit.hidden = !ok; });
+  box.append(img, info, edit, back);
   banner.append(box);
 }
 
@@ -2361,7 +2388,12 @@ function stripExtension(name) {
 }
 
 // tree: Map<시리즈 폴더명, { files: string[], goods: string[] | null }>
-function generateData(tree, validCharacters, existingCategories, pvCampaigns = []) {
+// 대표 이미지가 picture 폴더에 없으면 폴더 없이 series.json에만 적어 둔 시리즈다
+function isFolderless(series) {
+  return !series.seriesUrl.startsWith(`${RAW_PREFIX}picture/`);
+}
+
+function generateData(tree, validCharacters, existingCategories, savedSeries = []) {
   const result = {
     series: [],
     goods: [],
@@ -2376,6 +2408,7 @@ function generateData(tree, validCharacters, existingCategories, pvCampaigns = [
   };
   const known = new Set(existingCategories);
   const seen = new Set();
+  const savedByName = new Map(savedSeries.map((s) => [s.seriesNm, s]));
 
   for (const folder of [...tree.keys()].sort()) {
     const parts = folder.split("_");
@@ -2392,6 +2425,9 @@ function generateData(tree, validCharacters, existingCategories, pvCampaigns = [
     for (const file of [...entry.files].sort()) {
       if (file.toLowerCase().startsWith("maintheme")) mainThemeUrl = `${RAW_PREFIX}picture/${folder}/${file}`;
     }
+    // 폴더에 대표 이미지가 없으면 series.json에 적힌 캐릭터 사진을 계속 쓴다
+    const saved = savedByName.get(seriesNm);
+    if (!mainThemeUrl && saved && isFolderless(saved)) mainThemeUrl = saved.seriesUrl;
     if (!mainThemeUrl) result.noMainTheme.push(folder);
 
     const seriesCharas = new Map();
@@ -2442,29 +2478,15 @@ function generateData(tree, validCharacters, existingCategories, pvCampaigns = [
       seriesNm,
       seriesUrl: mainThemeUrl,
       seriesCountry,
-      seriesCharas: [...seriesCharas.keys()].sort().join(","),
+      // 굿즈가 아직 없으면 series.json에 적힌 캐릭터를 유지한다
+      seriesCharas: [...seriesCharas.keys()].sort().join(",") || (!entry.goods?.length && saved ? saved.seriesCharas : ""),
       seriesDate,
     });
   }
 
-  const existingSeries = new Set(result.series.map((series) => series.seriesNm));
-  for (const campaign of pvCampaigns) {
-    const seriesNm = `${campaign.name} pv 캠페인`;
-    if (existingSeries.has(seriesNm)) continue;
-    existingSeries.add(seriesNm);
-    const chara = campaign.chara || campaign.name;
-    const known = validCharacters.has(chara);
-    const postedAt = Number((BigInt(campaign.postId) >> 22n) + 1288834974657n);
-    const seriesDate = new Date(postedAt + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
-    result.series.push({
-      seriesId: 0,
-      seriesNm,
-      seriesUrl: known ? `${RAW_PREFIX}character/${chara}.png` : "",
-      seriesCountry: "일본",
-      seriesCharas: known ? chara : "",
-      seriesDate,
-    });
-  }
+  // 폴더 없이 series.json에만 있는 시리즈(PV 캠페인 등)는 그대로 둔다
+  const withFolder = new Set(result.series.map((series) => series.seriesNm));
+  result.series.push(...savedSeries.filter((s) => isFolderless(s) && !withFolder.has(s.seriesNm)));
 
   result.categories = [...new Set([...known, ...seen])].sort();
   return result;
@@ -2566,9 +2588,9 @@ async function scanProject() {
   const categories = await siteJson("categories.json");
 
   const valid = new Set(characters.filter((c) => c.charaNm).map((c) => c.charaNm.trim()));
-  const pvCampaigns = await siteJson("pv_campaigns.json");
-  if (!pvCampaigns) throw new Error("pv_campaigns.json을 찾을 수 없습니다.");
-  const result = generateData(source.tree, valid, categories || [], pvCampaigns);
+  const savedSeries = await siteJson("series.json");
+  if (!savedSeries) throw new Error("series.json을 읽을 수 없습니다. 폴더 없는 시리즈가 사라질 수 있어 멈췄습니다.");
+  const result = generateData(source.tree, valid, categories || [], savedSeries);
   const summary =
     `${source.label} · characters.json ${valid.size}명 · categories.json ${categories ? `${categories.length}개` : "없음 (새로 생성)"}`;
   return {
@@ -3555,6 +3577,12 @@ async function renderAdd() {
     addFolders = top && top.dirs.length
       ? top.dirs
       : allSeries.map((s) => `${s.seriesNm}_${s.seriesCountry}_${s.seriesDate}`);
+    // 폴더가 아직 없는 시리즈(PV 캠페인 등)도 고를 수 있게 한다. 폴더는 저장할 때 서버가 만든다
+    const seriesOf = (folder) => folder.split("_").slice(0, -2).join("_");
+    const withFolder = new Set(addFolders.map(seriesOf));
+    addFolders = [...addFolders, ...allSeries
+      .filter((s) => isFolderless(s) && !withFolder.has(s.seriesNm))
+      .map((s) => `${s.seriesNm}_${s.seriesCountry}_${s.seriesDate}`)];
     addCategories = new Set(categories || []);
 
     // 최신 시리즈가 위로 오게 날짜(폴더명 마지막 칸) 내림차순
@@ -5421,6 +5449,114 @@ async function deleteGoods() {
     goodsFailed(error);
   }
 }
+
+// ── 시리즈 수정: 폴더명·굿즈 번호·JSON을 서버가 한 번에 바꾼다 ──────────────
+
+let seriesEditing = null;
+let seriesPreviewUrl = null;
+let seriesSaving = false;
+
+function openSeriesEdit(series) {
+  seriesEditing = series;
+  $("seName").value = series.seriesNm;
+  $("seCountry").value = series.seriesCountry;
+  $("seDate").value = series.seriesDate;
+  $("seFile").value = "";
+  fillDatalist("addCountryList", [...countBy(allSeries, (s) => [s.seriesCountry]).keys()]);
+  showSeriesPreview();
+  updateSeriesEdit();
+  $("seriesEdit").showModal();
+}
+
+function showSeriesPreview() {
+  if (seriesPreviewUrl) URL.revokeObjectURL(seriesPreviewUrl);
+  const file = $("seFile").files[0];
+  seriesPreviewUrl = file ? URL.createObjectURL(file) : null;
+  setImage($("sePreview"), seriesPreviewUrl || seriesEditing.seriesUrl);
+}
+
+function seriesEditState() {
+  const series = seriesEditing;
+  const folder = `${series.seriesNm}_${series.seriesCountry}_${series.seriesDate}`;
+  const name = $("seName").value.trim();
+  const country = $("seCountry").value.trim();
+  const date = $("seDate").value;
+  const file = $("seFile").files[0] || null;
+  const newFolder = `${name}_${country}_${date}`;
+  const prefix = `${RAW_PREFIX}picture/${folder}/`;
+  let problem = "";
+  if ([...goodsEdits.keys()].some((url) => url.startsWith(prefix))) problem = "이 시리즈에 JSON 저장 전인 굿즈 수정이 있습니다. JSON 생성 탭에서 먼저 저장하세요.";
+  else if (!name || BAD_PATH_CHARS.test(name) || name.endsWith(".")) problem = "이름이 비었거나 쓸 수 없는 글자가 있습니다.";
+  else if (!country || country.includes("_") || BAD_PATH_CHARS.test(country) || country.endsWith(".")) problem = "국가가 비었거나 쓸 수 없는 글자가 있습니다.";
+  else if (!isValidYmd(date)) problem = "날짜를 고르세요.";
+  else if (name !== series.seriesNm && allSeries.some((s) => s.seriesNm === name)) problem = `같은 이름의 시리즈가 이미 있습니다: ${name}`;
+  else if (file && !IMAGE_FILE.test(file.name)) problem = "쓸 수 없는 이미지 형식입니다.";
+  return { folder, newFolder, name, country, date, file, problem, changed: newFolder !== folder || Boolean(file) };
+}
+
+function updateSeriesEdit() {
+  const edit = seriesEditState();
+  $("seFolder").textContent = edit.newFolder === edit.folder ? `폴더: ${edit.folder}` : `폴더: ${edit.folder} → ${edit.newFolder}`;
+  $("seStatus").textContent = edit.problem
+    || (edit.name !== seriesEditing.seriesNm ? "이름을 바꾸면 번역 탭에서 새 이름의 번역을 확인하세요." : "");
+  $("seApply").disabled = seriesSaving || Boolean(edit.problem) || !edit.changed;
+}
+
+async function applySeriesEdit() {
+  const { folder, name, country, date, file, problem, changed } = seriesEditState();
+  if (seriesSaving || problem || !changed) return;
+  seriesSaving = true;
+  $("seApply").disabled = $("seCancel").disabled = true;
+  $("seStatus").textContent = "저장 중…";
+  let failure = "";
+  try {
+    const body = { folder, name, country, date };
+    if (file) {
+      let image = file;
+      let ext = fileExtension(file.name);
+      if (ext !== ".webp" && ext !== ".gif") {
+        const converted = await file.arrayBuffer().then(toWebp).catch(() => null);
+        if (converted) {
+          image = new Blob([converted]);
+          ext = ".webp";
+        }
+      }
+      Object.assign(body, { image: await fileBase64(image), ext });
+    }
+    const res = await fetch("api/series/edit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Goods-Save": "1" },
+      body: JSON.stringify(body),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || res.status);
+    if (file) imageVersions.set(`${RAW_PREFIX}picture/${data.folder}/mainTheme${body.ext}`, Date.now());
+    scanStarted = false;
+    addReady = false;
+    // load()가 주소의 시리즈 이름을 다시 읽으므로 새 이름을 먼저 적어 둔다
+    state.series = data.name;
+    writeHash();
+    $("seriesEdit").close();
+    await load();
+  } catch (error) {
+    failure = `실패: ${error.message}`;
+  }
+  seriesSaving = false;
+  $("seCancel").disabled = false;
+  updateSeriesEdit();
+  if (failure) $("seStatus").textContent = failure;
+}
+
+for (const id of ["seName", "seCountry", "seDate"]) $(id).addEventListener("input", updateSeriesEdit);
+$("seFile").onchange = () => {
+  showSeriesPreview();
+  updateSeriesEdit();
+};
+$("seApply").onclick = applySeriesEdit;
+$("seCancel").onclick = () => $("seriesEdit").close();
+$("seriesEdit").addEventListener("cancel", (event) => {
+  if (seriesSaving) event.preventDefault();
+});
 
 attachSuggest($("vEditChara"), "editCharaList", true);
 attachSuggest($("vEditCategory"), "editCategoryList", false);

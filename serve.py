@@ -15,6 +15,7 @@ goods.json을 저장할 때 굿즈마다 바뀌지 않는 번호(goodsUid)를 �
 import base64
 import json
 import os
+import re
 import socket
 import struct
 import subprocess
@@ -272,7 +273,7 @@ class Handler(SimpleHTTPRequestHandler):
         if not self.is_local_request():
             self.reply(403, {"error": "허용되지 않은 요청"})
             return
-        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/git/push", "/api/i18n", "/api/i18n/goods"):
+        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/series/edit", "/api/git/push", "/api/i18n", "/api/i18n/goods"):
             self.reply(404, {"error": "없는 주소"})
             return
 
@@ -302,6 +303,8 @@ class Handler(SimpleHTTPRequestHandler):
             self.add_goods(raw)
         elif self.path == "/api/goods/edit":
             self.edit_goods(body)
+        elif self.path == "/api/series/edit":
+            self.edit_series(body)
         elif self.path == "/api/i18n":
             self.i18n_save(body)
         elif self.path == "/api/i18n/goods":
@@ -500,6 +503,14 @@ class Handler(SimpleHTTPRequestHandler):
         with open(os.path.join(self.directory, "characters.json"), "r", encoding="utf-8") as f:
             return {item["charaNm"].strip() for item in json.load(f) if item.get("charaNm")}
 
+    def folderless_series(self):
+        """picture 폴더 없이 series.json에만 있는 시리즈의 폴더명(이름_국가_날짜)"""
+        with open(os.path.join(self.directory, "series.json"), "r", encoding="utf-8") as f:
+            return {
+                f"{s['seriesNm']}_{s['seriesCountry']}_{s['seriesDate']}"
+                for s in json.load(f) if not s["seriesUrl"].startswith(PICTURE_PREFIX)
+            }
+
     def edit_goods(self, body):
         """굿즈 하나의 파일명(=정보)을 바꾸거나 사진을 바꾸거나 파일을 지운다"""
         action = body.get("action")
@@ -584,6 +595,122 @@ class Handler(SimpleHTTPRequestHandler):
         print(f"굿즈 수정: {folder}/goods/{filename} → {new_name}")
         self.reply(200, {"renamed": filename, "name": new_name})
 
+    def edit_series(self, body):
+        """시리즈의 이름·국가·날짜(=폴더명)와 대표 이미지를 바꾼다. 굿즈 번호와 JSON도 새 경로로 함께 옮긴다"""
+        folder = str(body.get("folder", ""))
+        name, country, date = (str(body.get(key, "")).strip() for key in ("name", "country", "date"))
+        picture_dir = os.path.join(self.directory, "picture")
+        old_path = os.path.join(picture_dir, folder)
+        has_folder = os.path.isdir(old_path)
+        if bad_path_part(folder) or folder.count("_") < 2 or not (has_folder or folder in self.folderless_series()):
+            self.reply(404, {"error": f"없는 시리즈 폴더: {folder}"})
+            return
+        if any(bad_path_part(value) for value in (name, country, date)) or "_" in country:
+            self.reply(400, {"error": "시리즈 이름·국가·날짜가 비었거나 쓸 수 없는 글자가 있습니다"})
+            return
+        try:
+            if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", date):
+                raise ValueError
+            time.strptime(date, "%Y-%m-%d")
+        except ValueError:
+            self.reply(400, {"error": f"날짜가 이상합니다: {date}"})
+            return
+
+        image, ext = None, str(body.get("ext", "")).lower()
+        if body.get("image"):
+            try:
+                image = base64.b64decode(body["image"], validate=True)
+            except Exception:
+                image = b""
+            if not image or ext not in IMAGE_EXTS:
+                self.reply(400, {"error": "대표 이미지를 읽지 못했거나 쓸 수 없는 형식입니다"})
+                return
+
+        old_name, old_country, old_date = folder.rsplit("_", 2)
+        new_folder = f"{name}_{country}_{date}"
+        new_path = os.path.join(picture_dir, new_folder)
+        if new_folder == folder and image is None:
+            self.reply(400, {"error": "바뀐 것이 없습니다"})
+            return
+        if os.path.exists(new_path) and not (has_folder and os.path.samefile(old_path, new_path)):
+            self.reply(400, {"error": f"이미 있는 시리즈 폴더: {new_folder}"})
+            return
+
+        originals = {}
+        moved = created = False
+        temp_image = None
+        try:
+            with ids_lock:
+                def read(filename):
+                    with open(os.path.join(self.directory, filename), "r", encoding="utf-8", newline="") as f:
+                        originals[filename] = f.read()
+                    return json.loads(originals[filename])
+
+                series, goods, registry = read("series.json"), read("goods.json"), read(IDS_FILE)
+                if name != old_name:
+                    if any(item["seriesNm"] == name for item in series):
+                        self.reply(400, {"error": f"같은 이름의 시리즈가 이미 있습니다: {name}"})
+                        return
+
+                old_url, new_url = (PICTURE_PREFIX + value + "/" for value in (folder, new_folder))
+                for item in series:
+                    if (item["seriesNm"], item["seriesCountry"], item["seriesDate"]) == (old_name, old_country, old_date):
+                        item.update(seriesNm=name, seriesCountry=country, seriesDate=date)
+                        if image is not None:
+                            item["seriesUrl"] = new_url + "mainTheme" + ext
+                        elif item["seriesUrl"].startswith(old_url):
+                            item["seriesUrl"] = new_url + item["seriesUrl"][len(old_url):]
+                count = 0
+                for item in goods:
+                    if item["goodsUrl"].startswith(old_url):
+                        item.update(goodsSeries=name, goodsReleaseDate=date, goodsUrl=new_url + item["goodsUrl"][len(old_url):])
+                        count += 1
+                registry["ids"] = {
+                    (new_folder + path[len(folder):] if path.startswith(folder + "/") else path): uid
+                    for path, uid in registry["ids"].items()
+                }
+
+                if not has_folder and image is not None:
+                    os.mkdir(old_path)
+                    has_folder = created = True
+                if image is not None:
+                    temp_image = os.path.join(old_path, "new-image.tmp")
+                    with open(temp_image, "wb") as f:
+                        f.write(image)
+                if has_folder and new_folder != folder:
+                    os.rename(old_path, new_path)
+                    moved = True
+                    if temp_image:
+                        temp_image = os.path.join(new_path, "new-image.tmp")
+                for filename, data in ((IDS_FILE, registry), ("goods.json", goods), ("series.json", series)):
+                    write_text(os.path.join(self.directory, filename), json_text(data))
+                if temp_image:
+                    target = "mainTheme" + ext
+                    os.replace(temp_image, os.path.join(new_path, target))
+                    temp_image = None
+                    for filename in os.listdir(new_path):
+                        if filename.lower().startswith("maintheme") and filename.lower() != target.lower():
+                            os.remove(os.path.join(new_path, filename))
+        except Exception as e:
+            # 일부만 바뀐 채로 남지 않게 되돌린다
+            failed = []
+            try:
+                if temp_image and os.path.exists(temp_image):
+                    os.remove(temp_image)
+                if moved:
+                    os.rename(new_path, old_path)
+                if created:
+                    os.rmdir(old_path)
+                for filename, text in originals.items():
+                    write_text(os.path.join(self.directory, filename), text)
+            except Exception as undo:
+                failed.append(str(undo))
+            self.reply(500, {"error": f"시리즈 수정 실패: {e}" + (f" (되돌리기도 실패: {failed[0]})" if failed else " (원래대로 되돌렸습니다)")})
+            return
+
+        print(f"시리즈 수정: {folder} → {new_folder} (굿즈 {count}개)")
+        self.reply(200, {"folder": new_folder, "name": name, "goods": count})
+
     def add_goods(self, raw):
         try:
             (meta_length,) = struct.unpack(">I", raw[:4])
@@ -625,9 +752,15 @@ class Handler(SimpleHTTPRequestHandler):
                 return
         else:
             folder = str(series["folder"])
-            if bad_path_part(folder) or not os.path.isdir(os.path.join(picture_dir, folder)):
+            if bad_path_part(folder):
                 self.reply(400, {"error": f"없는 시리즈 폴더: {folder}"})
                 return
+            if not os.path.isdir(os.path.join(picture_dir, folder)):
+                # PV 캠페인처럼 폴더 없이 series.json에만 있는 시리즈는 첫 굿즈를 넣을 때 폴더를 만든다
+                if folder not in self.folderless_series():
+                    self.reply(400, {"error": f"없는 시리즈 폴더: {folder}"})
+                    return
+                is_new = True
             main = None
 
         if not goods:

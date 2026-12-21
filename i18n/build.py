@@ -29,7 +29,6 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SOURCE = os.path.join(HERE, "source.txt")
-PV_CAMPAIGNS = os.path.join(ROOT, "pv_campaigns.json")
 LANGS = ["en", "ja", "zh"]
 SECTIONS = ["chara", "country", "series", "category", "memo", "price", "word"]
 VERSION_SERIES = re.compile(r"^[\d.~&]+버전$")
@@ -61,19 +60,16 @@ def load():
                 tables[lang][section][cols[0]] = text
     if errors:
         raise ValueError("\n".join(errors))
-    if os.path.exists(PV_CAMPAIGNS):
-        with open(PV_CAMPAIGNS, encoding="utf-8") as f:
-            campaigns = json.load(f)
-        suffixes = {"en": "PV Campaign", "ja": "PVキャンペーン", "zh": "PV宣传活动"}
-        for campaign in campaigns:
-            name = campaign["name"]
+    # "캐릭터 pv 캠페인" 시리즈는 캐릭터 이름 번역으로 만든다. 표에 직접 적은 번역이 우선한다
+    pv = " pv 캠페인"
+    suffixes = {"en": " PV Campaign", "ja": "PVキャンペーン", "zh": "PV宣传活动"}
+    for series in _read("series.json"):
+        name = (series.get("seriesNm") or "").strip()
+        if name.endswith(pv):
             for lang in LANGS:
-                translated_name = tables[lang]["chara"].get(name)
-                if translated_name:
-                    separator = " " if lang == "en" else ""
-                    tables[lang]["series"].setdefault(
-                        f"{name} pv 캠페인", f"{translated_name}{separator}{suffixes[lang]}"
-                    )
+                chara = tables[lang]["chara"].get(name[:-len(pv)])
+                if chara:
+                    tables[lang]["series"].setdefault(name, chara + suffixes[lang])
     return tables
 
 
