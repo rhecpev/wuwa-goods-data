@@ -81469,6 +81469,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8699,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "로손3차(일본)",
+    "goodsPrice": "구성품",
+    "goodsChara": "릴리,히유키,에이메스,카르티시아",
+    "goodsCategory": "박스",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로손3차(일본)_일본_2026-12-22/goods/릴리,히유키,에이메스,카르티시아_박스_구성품_과자세트.webp",
+    "goodsMemo": "과자세트"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8196,
     "goodsReleaseDate": "2026-12-22",
     "goodsSeries": "로손3차(일본)",

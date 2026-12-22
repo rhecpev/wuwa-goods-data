@@ -1,4 +1,4 @@
-{"version": 202612222203, "goods": {
+{"version": 202612222209, "goods": {
  "1": ["Plush", "Single", "59 CNY"],
  "2": ["Plush keychain", "Single", "39 CNY"],
  "3": ["Laser ticket", "Bonus gift", "Bonus gift"],
@@ -6788,6 +6788,7 @@
  "8193": ["Bromide", "L", "300 JPY"],
  "8194": ["Bromide", "2L", "500 JPY"],
  "8195": ["Set", "Snack Set", "1058 JPY"],
+ "8699": ["Box", "Snack Set", "Set item"],
  "8196": ["Blanket", "Single", "7700 JPY"],
  "8197": ["Set", "Lily Keychain Set", "2420 JPY"],
  "8198": ["Set", "Lily Acrylic stand Set", "2530 JPY"],
