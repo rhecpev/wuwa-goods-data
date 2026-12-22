@@ -1041,6 +1041,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "갈브레나 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/갈브레나 성우 메시지 캠페인_일본_2025-10-07/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "갈브레나",
+    "seriesDate": "2025-10-07"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "게이한열차콜라보",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/게이한열차콜라보_일본_2025-11-22/mainTheme.webp",
     "seriesCountry": "일본",
@@ -1059,6 +1067,14 @@
     "seriesId": 0,
     "seriesNm": "경연 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/경연 pv 캠페인_일본_2026-09-08/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "경연",
+    "seriesDate": "2026-09-08"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "경연 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/경연 성우 메시지 캠페인_일본_2026-09-08/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "경연",
     "seriesDate": "2026-09-08"
@@ -1099,6 +1115,14 @@
     "seriesId": 0,
     "seriesNm": "구원 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/구원 pv 캠페인_일본_2025-10-28/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "구원",
+    "seriesDate": "2025-10-28"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "구원 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/구원 성우 메시지 캠페인_일본_2025-10-28/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "구원",
     "seriesDate": "2025-10-28"
@@ -1225,6 +1249,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "데니아 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/데니아 성우 메시지 캠페인_일본_2026-05-19/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "데니아",
+    "seriesDate": "2026-05-19"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "데니아x레이저콜라보",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/데니아x레이저콜라보_기타_2026-05-25/mainTheme.webp",
     "seriesCountry": "기타",
@@ -1337,6 +1369,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "레베카 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/레베카 성우 메시지 캠페인_일본_2026-06-09/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "레베카",
+    "seriesDate": "2026-06-09"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "로손1차(중국)",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로손1차(중국)_중국_2025-05-31/mainTheme.webp",
     "seriesCountry": "중국",
@@ -1369,8 +1409,32 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "로코코 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로코코 성우 메시지 캠페인_일본_2025-01-20/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "로코코",
+    "seriesDate": "2025-01-20"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "루시 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루시 성우 메시지 캠페인_일본_2026-06-09/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "루시",
+    "seriesDate": "2026-06-09"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "루실라 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루실라 pv 캠페인_일본_2026-06-11/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "루실라",
+    "seriesDate": "2026-06-11"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "루실라 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루실라 성우 메시지 캠페인_일본_2026-06-11/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "루실라",
     "seriesDate": "2026-06-11"
@@ -1385,11 +1449,27 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "루크 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루크 성우 메시지 캠페인_일본_2026-02-24/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "루크",
+    "seriesDate": "2026-02-24"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "루파 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루파 pv 캠페인_일본_2025-06-30/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "남랑자,루파,여랑자,카르티시아",
     "seriesDate": "2025-06-30"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "루파 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루파 성우 메시지 캠페인_일본_2025-07-03/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "루파",
+    "seriesDate": "2025-07-03"
   },
   {
     "seriesId": 0,
@@ -1409,10 +1489,26 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "린네 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/린네 성우 메시지 캠페인_일본_2025-12-23/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "린네",
+    "seriesDate": "2025-12-23"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "릴리 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/릴리 pv 캠페인_일본_2026-11-10/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "남랑자,릴리,여랑자",
+    "seriesDate": "2026-11-10"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "릴리 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/릴리 성우 메시지 캠페인_일본_2026-11-10/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "릴리",
     "seriesDate": "2026-11-10"
   },
   {
@@ -1577,6 +1673,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "모니에 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/모니에 성우 메시지 캠페인_일본_2026-01-13/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "모니에",
+    "seriesDate": "2026-01-13"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "무신사",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/무신사_한국_2026-05-19/mainTheme.webp",
     "seriesCountry": "한국",
@@ -1633,11 +1737,27 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "브렌트 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/브렌트 성우 메시지 캠페인_일본_2025-03-06/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "브렌트",
+    "seriesDate": "2025-03-06"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "상리요 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/상리요 pv 캠페인_일본_2024-09-04/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "상리요",
     "seriesDate": "2024-09-04"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "상리요 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/상리요 성우 메시지 캠페인_일본_2024-09-03/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "상리요",
+    "seriesDate": "2024-09-03"
   },
   {
     "seriesId": 0,
@@ -1657,10 +1777,18 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "샤콘 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/샤콘 성우 메시지 캠페인_일본_2025-05-20/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "샤콘",
+    "seriesDate": "2025-05-20"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "성우 사인 색지",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/성우 사인 색지_일본_2024-05-18/mainTheme.webp",
     "seriesCountry": "일본",
-    "seriesCharas": "갈브레나,경연,구원,금희,기염,남랑자,데니아,레베카,로코코,루시,루실라,루크,루파,린네,릴리,모니에,브렌트,샤콘,설지,쇄명,수수,시그리카,아우구스타,양양,양양현령,에이메스,여우의 별자리,유노,젠니,청초,치사,치샤,카르티시아,카를로타,카멜리아,칸타렐라,파수인,페비,플로로,히유키",
+    "seriesCharas": "금희,기염,남랑자,설지,양양,치샤",
     "seriesDate": "2024-05-18"
   },
   {
@@ -1673,8 +1801,24 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "쇄명 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/쇄명 성우 메시지 캠페인_일본_2026-10-20/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "쇄명",
+    "seriesDate": "2026-10-20"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "수수 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/수수 pv 캠페인_일본_2026-07-28/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "수수",
+    "seriesDate": "2026-07-28"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "수수 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/수수 성우 메시지 캠페인_일본_2026-07-28/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "수수",
     "seriesDate": "2026-07-28"
@@ -1705,6 +1849,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "시그리카 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/시그리카 성우 메시지 캠페인_일본_2026-03-17/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "시그리카",
+    "seriesDate": "2026-03-17"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "식광수진",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/식광수진_중국_2026-06-18/mainTheme.webp",
     "seriesCountry": "중국",
@@ -1721,6 +1873,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "양양현령 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/양양현령 성우 메시지 캠페인_일본_2026-07-08/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "양양현령",
+    "seriesDate": "2026-07-08"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "아니메엑스포",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/아니메엑스포_기타_2026-07-02/mainTheme.webp",
     "seriesCountry": "기타",
@@ -1731,6 +1891,14 @@
     "seriesId": 0,
     "seriesNm": "아우구스타 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/아우구스타 pv 캠페인_일본_2025-08-26/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "아우구스타",
+    "seriesDate": "2025-08-26"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "아우구스타 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/아우구스타 성우 메시지 캠페인_일본_2025-08-26/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "아우구스타",
     "seriesDate": "2025-08-26"
@@ -1785,6 +1953,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "에이메스 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/에이메스 성우 메시지 캠페인_일본_2026-02-03/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "에이메스",
+    "seriesDate": "2026-02-03"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "에코 디저트 카페",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/에코 디저트 카페_기타_2026-07-24/mainTheme.webp",
     "seriesCountry": "기타",
@@ -1801,6 +1977,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "여우의 별자리 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/여우의 별자리 성우 메시지 캠페인_일본_2026-09-30/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "여우의 별자리",
+    "seriesDate": "2026-09-30"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "유광비어",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/유광비어_중국_2025-07-21/mainTheme.webp",
     "seriesCountry": "중국",
@@ -1811,6 +1995,14 @@
     "seriesId": 0,
     "seriesNm": "유노 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/유노 pv 캠페인_일본_2025-09-15/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "유노",
+    "seriesDate": "2025-09-15"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "유노 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/유노 성우 메시지 캠페인_일본_2025-09-15/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "유노",
     "seriesDate": "2025-09-15"
@@ -1913,6 +2105,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "젠니 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/젠니 성우 메시지 캠페인_일본_2025-04-27/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "젠니",
+    "seriesDate": "2025-04-27"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "젠니특설굿즈",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/젠니특설굿즈_중국_2025-12-31/mainTheme.webp",
     "seriesCountry": "중국",
@@ -1985,10 +2185,26 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "청초 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/청초 성우 메시지 캠페인_일본_2026-08-18/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "청초",
+    "seriesDate": "2026-08-18"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "치사 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/치사 pv 캠페인_일본_2025-11-18/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "아브,치사",
+    "seriesDate": "2025-11-18"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "치사 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/치사 성우 메시지 캠페인_일본_2025-11-18/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "치사",
     "seriesDate": "2025-11-18"
   },
   {
@@ -2033,6 +2249,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "카르티시아 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카르티시아 성우 메시지 캠페인_일본_2025-06-10/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "카르티시아",
+    "seriesDate": "2025-06-10"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "카르티시아,파수인 SD피규어",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카르티시아,파수인 SD피규어_기타_2026-09-28/mainTheme.webp",
     "seriesCountry": "기타",
@@ -2049,10 +2273,26 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "카를로타 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카를로타 성우 메시지 캠페인_일본_2024-12-30/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "카를로타",
+    "seriesDate": "2024-12-30"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "카멜리아 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카멜리아 pv 캠페인_일본_2024-11-12/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "남랑자,루미,앙코,여랑자,음림,장리,절지,카멜리아",
+    "seriesDate": "2024-11-12"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "카멜리아 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카멜리아 성우 메시지 캠페인_일본_2024-11-12/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "카멜리아",
     "seriesDate": "2024-11-12"
   },
   {
@@ -2089,6 +2329,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "칸타렐라 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/칸타렐라 성우 메시지 캠페인_일본_2025-03-27/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "칸타렐라",
+    "seriesDate": "2025-03-27"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "쿠로카페(에이메스)",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/쿠로카페(에이메스)_중국_2026-02-02/mainTheme.webp",
     "seriesCountry": "중국",
@@ -2101,6 +2349,14 @@
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/파수인 pv 캠페인_일본_2024-09-27/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "기염,남랑자,양양,여랑자,음림,파수인",
+    "seriesDate": "2024-09-27"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "파수인 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/파수인 성우 메시지 캠페인_일본_2024-09-27/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "파수인",
     "seriesDate": "2024-09-27"
   },
   {
@@ -2129,6 +2385,14 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "페비 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/페비 성우 메시지 캠페인_일본_2025-02-12/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "페비",
+    "seriesDate": "2025-02-12"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "페비LD피규어",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/페비LD피규어_기타_2026-02-13/mainTheme.webp",
     "seriesCountry": "기타",
@@ -2139,6 +2403,14 @@
     "seriesId": 0,
     "seriesNm": "플로로 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/플로로 pv 캠페인_일본_2025-07-22/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "플로로",
+    "seriesDate": "2025-07-22"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "플로로 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/플로로 성우 메시지 캠페인_일본_2025-07-22/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "플로로",
     "seriesDate": "2025-07-22"
@@ -2163,6 +2435,14 @@
     "seriesId": 0,
     "seriesNm": "히유키 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/히유키 pv 캠페인_일본_2026-04-28/mainTheme.webp",
+    "seriesCountry": "일본",
+    "seriesCharas": "히유키",
+    "seriesDate": "2026-04-28"
+  },
+  {
+    "seriesId": 0,
+    "seriesNm": "히유키 성우 메시지 캠페인",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/히유키 성우 메시지 캠페인_일본_2026-04-28/mainTheme.webp",
     "seriesCountry": "일본",
     "seriesCharas": "히유키",
     "seriesDate": "2026-04-28"

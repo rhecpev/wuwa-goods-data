@@ -319,6 +319,41 @@ With 에이메스 기념 캠페인 | With Aemeath Campaign | Withエイメス �
 네오 유니온 직전 방송 캠페인 | Neo Union Pre-Release Broadcast Campaign | ネオユニオン直前番組記念キャンペーン | Neo Union前瞻节目纪念活动
 대만 크리스마스 팝업 | Taiwan Christmas Pop-up | 台湾クリスマスポップアップ | 台湾圣诞快闪店
 레노버 리전 콜라보 | Lenovo Legion Collab | Lenovo Legionコラボ | 鸣潮×联想拯救者联动
+갈브레나 성우 메시지 캠페인 | Galbrena Voice Actor Message Campaign | ガルブレーナ 声優メッセージ公開記念キャンペーン | 嘉贝莉娜声优寄语公开纪念活动
+경연 성우 메시지 캠페인 | Jingran Voice Actor Message Campaign | 景燃 声優メッセージ公開記念キャンペーン | 景燃声优寄语公开纪念活动
+구원 성우 메시지 캠페인 | Qiuyuan Voice Actor Message Campaign | 仇遠 声優メッセージ公開記念キャンペーン | 仇远声优寄语公开纪念活动
+데니아 성우 메시지 캠페인 | Denia Voice Actor Message Campaign | ダーニャ 声優メッセージ公開記念キャンペーン | 达妮娅声优寄语公开纪念活动
+레베카 성우 메시지 캠페인 | Rebecca Voice Actor Message Campaign | レベッカ 声優メッセージ公開記念キャンペーン | 丽贝卡声优寄语公开纪念活动
+로코코 성우 메시지 캠페인 | Roccia Voice Actor Message Campaign | ロココ 声優メッセージ公開記念キャンペーン | 洛可可声优寄语公开纪念活动
+루시 성우 메시지 캠페인 | Lucy Voice Actor Message Campaign | ルーシー 声優メッセージ公開記念キャンペーン | 露西声优寄语公开纪念活动
+루실라 성우 메시지 캠페인 | Lucilla Voice Actor Message Campaign | ルシラー 声優メッセージ公開記念キャンペーン | 洛瑟菈声优寄语公开纪念活动
+루크 성우 메시지 캠페인 | Luuk Herssen Voice Actor Message Campaign | リューク・ヘルセン 声優メッセージ公開記念キャンペーン | 陆·赫斯声优寄语公开纪念活动
+루파 성우 메시지 캠페인 | Lupa Voice Actor Message Campaign | ルパ 声優メッセージ公開記念キャンペーン | 露帕声优寄语公开纪念活动
+린네 성우 메시지 캠페인 | Lynae Voice Actor Message Campaign | リンネー 声優メッセージ公開記念キャンペーン | 琳奈声优寄语公开纪念活动
+릴리 성우 메시지 캠페인 | Lily Voice Actor Message Campaign | リリー 声優メッセージ公開記念キャンペーン | 莉莉声优寄语公开纪念活动
+모니에 성우 메시지 캠페인 | Mornye Voice Actor Message Campaign | モーニエ 声優メッセージ公開記念キャンペーン | 莫宁声优寄语公开纪念活动
+브렌트 성우 메시지 캠페인 | Brant Voice Actor Message Campaign | ブラント 声優メッセージ公開記念キャンペーン | 布兰特声优寄语公开纪念活动
+상리요 성우 메시지 캠페인 | Xiangli Yao Voice Actor Message Campaign | 相里要 声優メッセージ公開記念キャンペーン | 相里要声优寄语公开纪念活动
+샤콘 성우 메시지 캠페인 | Ciaccona Voice Actor Message Campaign | シャコンヌ 声優メッセージ公開記念キャンペーン | 夏空声优寄语公开纪念活动
+쇄명 성우 메시지 캠페인 | Suoming Voice Actor Message Campaign | 鎖暝 声優メッセージ公開記念キャンペーン | 锁暝声优寄语公开纪念活动
+수수 성우 메시지 캠페인 | Suisui Voice Actor Message Campaign | 穂穂 声優メッセージ公開記念キャンペーン | 穗穗声优寄语公开纪念活动
+시그리카 성우 메시지 캠페인 | Sigrika Voice Actor Message Campaign | シグリカ 声優メッセージ公開記念キャンペーン | 西格莉卡声优寄语公开纪念活动
+아우구스타 성우 메시지 캠페인 | Augusta Voice Actor Message Campaign | オーガスタ 声優メッセージ公開記念キャンペーン | 奥古斯塔声优寄语公开纪念活动
+에이메스 성우 메시지 캠페인 | Aemeath Voice Actor Message Campaign | エイメス 声優メッセージ公開記念キャンペーン | 爱弥斯声优寄语公开纪念活动
+유노 성우 메시지 캠페인 | Iuno Voice Actor Message Campaign | ユーノ 声優メッセージ公開記念キャンペーン | 尤诺声优寄语公开纪念活动
+젠니 성우 메시지 캠페인 | Zani Voice Actor Message Campaign | ザンニー 声優メッセージ公開記念キャンペーン | 赞妮声优寄语公开纪念活动
+청초 성우 메시지 캠페인 | Qingxiao Voice Actor Message Campaign | 清宵 声優メッセージ公開記念キャンペーン | 清宵声优寄语公开纪念活动
+치사 성우 메시지 캠페인 | Chisa Voice Actor Message Campaign | 千咲 声優メッセージ公開記念キャンペーン | 千咲声优寄语公开纪念活动
+카르티시아 성우 메시지 캠페인 | Cartethyia Voice Actor Message Campaign | カルテジア 声優メッセージ公開記念キャンペーン | 卡提希娅声优寄语公开纪念活动
+카를로타 성우 메시지 캠페인 | Carlotta Voice Actor Message Campaign | カルロッタ 声優メッセージ公開記念キャンペーン | 珂莱塔声优寄语公开纪念活动
+카멜리아 성우 메시지 캠페인 | Camellya Voice Actor Message Campaign | ツバキ 声優メッセージ公開記念キャンペーン | 椿声优寄语公开纪念活动
+파수인 성우 메시지 캠페인 | Shorekeeper Voice Actor Message Campaign | ショアキーパー 声優メッセージ公開記念キャンペーン | 守岸人声优寄语公开纪念活动
+페비 성우 메시지 캠페인 | Phoebe Voice Actor Message Campaign | フィービー 声優メッセージ公開記念キャンペーン | 菲比声优寄语公开纪念活动
+플로로 성우 메시지 캠페인 | Phrolova Voice Actor Message Campaign | フローヴァ 声優メッセージ公開記念キャンペーン | 弗洛洛声优寄语公开纪念活动
+히유키 성우 메시지 캠페인 | Hiyuki Voice Actor Message Campaign | 緋雪 声優メッセージ公開記念キャンペーン | 绯雪声优寄语公开纪念活动
+칸타렐라 성우 메시지 캠페인 | Cantarella Voice Actor Message Campaign | カンタレラ 声優メッセージ公開記念キャンペーン | 坎特蕾拉声优寄语公开纪念活动
+양양현령 성우 메시지 캠페인 | Yangyang: Xuanling Voice Actor Message Campaign | 秧秧・玄翎 声優メッセージ公開記念キャンペーン | 秧秧·玄翎声优寄语公开纪念活动
+여우의 별자리 성우 메시지 캠페인 | Hsin Voice Actor Message Campaign | 心 声優メッセージ公開記念キャンペーン | 心声优寄语公开纪念活动
 
 [category]
 캔뱃지 | Can badge | 缶バッジ | 吧唧
