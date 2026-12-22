@@ -1,5 +1,5 @@
 {
- "version": 202612220916,
+ "version": 202612220941,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -355,6 +355,7 @@
   "넥타이": "Tie",
   "넨도로이드": "Nendoroid",
   "노트": "Notebook",
+  "노트북": "Laptop",
   "다키마쿠라": "Body pillow",
   "달력": "Calendar",
   "담요": "Blanket",
@@ -507,6 +508,7 @@
   "키홀더스탠드": "Key holder stand",
   "타올": "Towel",
   "타포린백": "Tarpaulin bag",
+  "태블릿": "Tablet",
   "텀블러": "Tumbler",
   "토트백": "Tote bag",
   "티백": "Tea bag",

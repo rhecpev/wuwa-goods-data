@@ -78565,6 +78565,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8682,
+    "goodsReleaseDate": "2026-12-31",
+    "goodsSeries": "레노버 리전 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "노트북",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/레노버 리전 콜라보_중국_2026-12-31/goods/여우의 별자리_노트북_구성품_노트북세트.webp",
+    "goodsMemo": "노트북세트"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8671,
     "goodsReleaseDate": "2026-12-31",
     "goodsSeries": "레노버 리전 콜라보",
@@ -78694,6 +78706,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/레노버 리전 콜라보_중국_2026-12-31/goods/여우의 별자리_키캡_구성품_노트북세트.webp",
     "goodsMemo": "노트북세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8683,
+    "goodsReleaseDate": "2026-12-31",
+    "goodsSeries": "레노버 리전 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "태블릿",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/레노버 리전 콜라보_중국_2026-12-31/goods/여우의 별자리_태블릿_구성품_태블릿세트.webp",
+    "goodsMemo": "태블릿세트"
   },
   {
     "goodsId": 0,

@@ -1,4 +1,4 @@
-{"version": 202612220916, "goods": {
+{"version": 202612220941, "goods": {
  "1": ["Plush", "Single", "59 CNY"],
  "2": ["Plush keychain", "Single", "39 CNY"],
  "3": ["Laser ticket", "Bonus gift", "Bonus gift"],
@@ -6546,6 +6546,7 @@
  "5775": ["Sticker", "Set", "Set item"],
  "8669": ["SIM pin", "Tablet set", "Set item"],
  "8670": ["Phone grip", "Tablet set", "Set item"],
+ "8682": ["Laptop", "Laptop set", "Set item"],
  "8671": ["Diorama", "Common", "Set item"],
  "8672": ["Box", "Laptop set", "Set item"],
  "8673": ["Box", "Tablet set", "Set item"],
@@ -6557,6 +6558,7 @@
  "8679": ["Keychain", "Laptop set", "Set item"],
  "8680": ["Keychain", "Tablet set", "Set item"],
  "8681": ["Keycap", "Laptop set", "Set item"],
+ "8683": ["Tablet", "Tablet set", "Set item"],
  "5776": ["Photo card", "16 kinds Photo card Set", "Type 1"],
  "5777": ["Photo card", "16 kinds Photo card Set", "Type 1"],
  "5778": ["Bag", "Single", "Purchase Bonus"],
