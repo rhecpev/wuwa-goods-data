@@ -2079,7 +2079,7 @@ function renderBanner() {
   setImage(img, series.seriesUrl);
   const info = el("div", "info");
   const meta = el("p");
-  meta.append(trEl("span", "", trName("country", series.seriesCountry)), ` · ${series.seriesDate} · 굿즈 ${series.goodsCount}개`);
+  meta.append(trEl("span", "", trName("country", series.seriesCountry)), ` · ${series.seriesDate} · 굿즈 ${series.goodsCount}개${series.seriesAdded ? ` · 추가 ${series.seriesAdded}` : ""}`);
   info.append(trEl("h2", "", trName("series", series.seriesNm)), meta, trEl("p", "", joinTr(series.charas.map((c) => trName("chara", c)))));
   if (langData) info.append(el("p", "muted", `원본: ${series.seriesNm}`));
   const back = el("button", "", "← 시리즈 목록");
@@ -2685,6 +2685,8 @@ function generateData(tree, validCharacters, existingCategories, savedSeries = [
       // 굿즈가 아직 없으면 series.json에 적힌 캐릭터를 유지한다
       seriesCharas: [...seriesCharas.keys()].sort().join(",") || (!entry.goods?.length && saved ? saved.seriesCharas : ""),
       seriesDate,
+      // 추가일은 그대로 둔다. 새 시리즈는 저장할 때 서버(serve.py)가 오늘 날짜를 넣는다
+      ...(saved?.seriesAdded ? { seriesAdded: saved.seriesAdded } : {}),
     });
   }
 

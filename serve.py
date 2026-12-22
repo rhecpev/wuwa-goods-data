@@ -12,6 +12,7 @@ goods.json을 저장할 때 굿즈마다 바뀌지 않는 번호(goodsUid)를 �
     pythonw serve.py --no-open # 창 없이 실행 (Windows 시작 시 자동 실행용)
 """
 
+import datetime
 import base64
 import json
 import os
@@ -162,6 +163,14 @@ def with_uids(goods, registry):
                 ordered["goodsUid"] = uid
         result.append(ordered)
     return result
+
+
+def with_added_dates(series, saved):
+    """시리즈마다 추가일(seriesAdded, 앱의 '추가순' 정렬에 쓴다)을 채운다.
+    이미 적힌 날짜 → 저장돼 있던 같은 이름의 날짜 → 오늘 순으로 쓴다."""
+    dates = {item.get("seriesNm"): item["seriesAdded"] for item in saved if item.get("seriesAdded")}
+    today = datetime.date.today().isoformat()
+    return [{**item, "seriesAdded": item.get("seriesAdded") or dates.get(item.get("seriesNm")) or today} for item in series]
 
 
 def bad_path_part(value):
@@ -344,6 +353,10 @@ class Handler(SimpleHTTPRequestHandler):
                     seen.add(key)
 
         try:
+            if "series.json" in files:
+                with open(os.path.join(self.directory, "series.json"), "r", encoding="utf-8") as f:
+                    saved = json.load(f)
+                files = {**files, "series.json": json_text(with_added_dates(json.loads(files["series.json"]), saved))}
             if goods is not None:
                 with ids_lock:
                     registry = load_ids(self.directory)
@@ -1026,6 +1039,14 @@ class Handler(SimpleHTTPRequestHandler):
                     save_ids(self.directory, registry)
                     write_text(goods_path, text)
                     log.append("goods.json에 빠진 굿즈 번호를 채웠습니다")
+                # series.json에 직접 적어 넣은 시리즈는 추가일이 빠져 있으니 오늘로 채운다
+                series_path = os.path.join(self.directory, "series.json")
+                with open(series_path, "r", encoding="utf-8") as f:
+                    series = json.load(f)
+                missing = sum(1 for item in series if not item.get("seriesAdded"))
+                if missing:
+                    write_text(series_path, json_text(with_added_dates(series, series)))
+                    log.append(f"series.json에 빠진 추가일 {missing}개를 오늘로 채웠습니다")
             # 번역 원본(source.txt)을 직접 고쳤어도 올리는 번역표가 원본과 같도록 다시 만든다
             with i18n_lock:
                 i18n_build.write_tables()
