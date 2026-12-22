@@ -1310,10 +1310,12 @@
   <section id="planTab" hidden>
     <div class="panel">
       <h2>예정 시리즈</h2>
-      <p>앞으로 추가할 시리즈를 미리 적어 둡니다. 칸을 바로 고치면 저장됩니다. <code>upcoming.json</code>·<code>upcoming/</code> 폴더에 저장되고 올리기 탭으로 함께 올라갑니다. 같은 이름의 시리즈가 생기면 "등록됨"으로 표시됩니다.</p>
+      <p>앞으로 추가할 시리즈를 미리 적어 둡니다. 칸을 바로 고치면 저장됩니다. 이 브라우저(IndexedDB)에만 저장되고 GitHub에는 올라가지 않습니다. 브라우저 데이터를 지우기 전에는 "내보내기"로 백업하세요. 같은 이름의 시리즈가 생기면 "등록됨"으로 표시됩니다.</p>
       <div class="row">
         <button id="planNew" type="button" class="primary">+ 새 항목</button>
         <label class="check"><input id="planShowDone" type="checkbox">끝난 항목도 보기</label>
+        <button id="planExport" type="button">내보내기</button>
+        <label class="check"><input id="planImport" type="file" accept=".json,application/json" hidden>가져오기</label>
         <span id="planStatus" class="muted" role="status"></span>
       </div>
     </div>
@@ -2430,9 +2432,12 @@ function showLoadError() {
   $("grid").replaceChildren(box);
 }
 
-// ── 예정 탭: 앞으로 추가할 시리즈를 upcoming.json에 미리 적어 둔다. 카드의 칸을 바로 고치면 저장된다 ──
+// ── 예정 탭: 앞으로 추가할 시리즈를 이 브라우저(IndexedDB)에 적어 둔다. 카드의 칸을 바로 고치면 저장된다 ──
 
-const PLAN_FILE = "upcoming.json";
+const PLAN_DB = "wuwaPlan";
+const PLAN_OLD_FILE = "upcoming.json"; // 예전에 저장소에 두던 파일. 남아 있으면 처음 한 번 옮겨 온다
+let planDbOpen = null;
+let planUrls = [];
 let planItems = [];
 let planLoaded = false;
 let planNewId = null; // 방금 만든 항목은 맨 위에 둔다
@@ -2454,10 +2459,64 @@ function updatePlanTotal() {
   $("planTotal").textContent = open ? String(open) : "";
 }
 
+function planDb() {
+  planDbOpen ||= new Promise((resolve, reject) => {
+    const req = indexedDB.open(PLAN_DB, 1);
+    req.onupgradeneeded = () => req.result.createObjectStore("items", { keyPath: "id" });
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+  return planDbOpen;
+}
+
+async function planDbAll() {
+  const db = await planDb();
+  return new Promise((resolve, reject) => {
+    const req = db.transaction("items").objectStore("items").getAll();
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function planDbWrite(items) {
+  const db = await planDb();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction("items", "readwrite");
+    const store = tx.objectStore("items");
+    store.clear();
+    for (const item of items) store.put(item);
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  });
+}
+
+// 예전 upcoming.json·upcoming/ 사진이 있으면 처음 한 번 브라우저로 옮긴다
+async function migratePlan() {
+  if (localStorage.getItem("planMigrated")) return [];
+  const data = await siteJson(PLAN_OLD_FILE);
+  const items = [];
+  for (const old of Array.isArray(data) ? data : []) {
+    const { image, imageVersion, ...item } = old;
+    if (image) {
+      const res = await fetch(`upcoming/${encodeURIComponent(image)}`).catch(() => null);
+      if (res?.ok) item.imageBlob = await res.blob();
+    }
+    items.push(item);
+  }
+  if (items.length) await planDbWrite(items);
+  localStorage.setItem("planMigrated", "1");
+  return items;
+}
+
 async function loadPlan() {
   if (planLoaded) return;
-  const data = await siteJson(PLAN_FILE);
-  planItems = Array.isArray(data) ? data : [];
+  try {
+    planItems = await planDbAll();
+    if (!planItems.length) planItems = await migratePlan();
+  } catch (error) {
+    planItems = [];
+    $("planStatus").textContent = `불러오기 실패: ${error.message}`;
+  }
   planLoaded = true;
   updatePlanTotal();
 }
@@ -2465,16 +2524,7 @@ async function loadPlan() {
 // 저장은 하나씩 차례로 보낸다(빨리 여러 칸을 고쳐도 순서가 뒤바뀌지 않게)
 function savePlan(message) {
   const run = async () => {
-    const ok = await checkServer();
-    if (!ok) throw new Error("serve.py로 띄웠을 때만 저장할 수 있습니다");
-    const sorted = [...planItems].sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999") || (a.name || "").localeCompare(b.name || ""));
-    const res = await fetch("api/save", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "X-Goods-Save": "1" },
-      body: JSON.stringify({ files: { [PLAN_FILE]: JSON.stringify(sorted, null, 2) } }),
-    });
-    const data = await res.json();
-    if (!res.ok) throw new Error(data.error || res.status);
+    await planDbWrite(planItems);
     updatePlanTotal();
     $("planStatus").textContent = `${message} · 저장됨`;
   };
@@ -2492,38 +2542,61 @@ function patchPlan(id, values, message) {
   return savePlan(message || `고침: ${item.name || "(이름 없음)"}`);
 }
 
-function btoaBuffer(buffer) {
-  let text = "";
-  const bytes = new Uint8Array(buffer);
-  for (let i = 0; i < bytes.length; i += 0x8000) text += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
-  return btoa(text);
-}
-
-async function sendPlanImage(body) {
-  const res = await fetch("api/upcoming/image", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "X-Goods-Save": "1" },
-    body: JSON.stringify(body),
-  });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.error || res.status);
-}
-
 async function setPlanImage(item, file) {
   try {
     if (file) {
       const webp = await file.arrayBuffer().then(toWebp).catch(() => null);
-      const ext = webp ? "webp" : (file.name.split(".").pop() || "png").toLowerCase().replace("jpeg", "jpg");
-      const name = `${item.id}.${ext}`;
-      await sendPlanImage({ name, image: webp ? btoaBuffer(webp) : await fileBase64(file) });
-      if (item.image && item.image !== name) await sendPlanImage({ name: item.image, action: "delete" });
-      await patchPlan(item.id, { image: name, imageVersion: Date.now() }, `사진 바꿈: ${item.name}`);
-    } else if (item.image) {
-      await sendPlanImage({ name: item.image, action: "delete" });
-      await patchPlan(item.id, { image: "", imageVersion: undefined }, `사진 지움: ${item.name}`);
+      await patchPlan(item.id, { imageBlob: webp ? new Blob([webp], { type: "image/webp" }) : file }, `사진 바꿈: ${item.name}`);
+    } else {
+      await patchPlan(item.id, { imageBlob: null }, `사진 지움: ${item.name}`);
     }
   } catch (error) {
     $("planStatus").textContent = `사진 저장 실패: ${error.message}`;
+  }
+  renderPlan();
+}
+
+function blobToDataUrl(blob) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = () => reject(reader.error);
+    reader.readAsDataURL(blob);
+  });
+}
+
+// 백업: 사진까지 한 JSON 파일로 내려받는다
+async function exportPlan() {
+  await loadPlan();
+  const items = [];
+  for (const { imageBlob, ...item } of planItems) {
+    items.push(imageBlob ? { ...item, imageData: await blobToDataUrl(imageBlob) } : item);
+  }
+  const url = URL.createObjectURL(new Blob([JSON.stringify(items, null, 2)], { type: "application/json" }));
+  const a = el("a");
+  a.href = url;
+  a.download = `예정시리즈_${planToday()}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  $("planStatus").textContent = `${items.length}개 내보냄`;
+}
+
+// 내보낸 파일을 다시 넣는다. 같은 id는 파일 내용으로 바꾼다
+async function importPlan(file) {
+  try {
+    const data = JSON.parse(await file.text());
+    if (!Array.isArray(data)) throw new Error("예정 시리즈 백업 파일이 아닙니다");
+    await loadPlan();
+    const byId = new Map(planItems.map((item) => [item.id, item]));
+    for (const { imageData, ...item } of data) {
+      if (!item.id) continue;
+      if (imageData) item.imageBlob = await fetch(imageData).then((res) => res.blob());
+      byId.set(item.id, item);
+    }
+    planItems = [...byId.values()];
+    await savePlan(`${data.length}개 가져옴`);
+  } catch (error) {
+    $("planStatus").textContent = `가져오기 실패: ${error.message}`;
   }
   renderPlan();
 }
@@ -2590,14 +2663,15 @@ function planCard(item) {
 
   // 왼쪽: 사진
   const side = el("div", "side");
-  if (item.image) {
+  if (item.imageBlob) {
     const zoom = el("button", "plan-img");
     zoom.type = "button";
     zoom.setAttribute("aria-label", `${item.name} 사진 크게 보기`);
     const img = el("img");
     img.loading = "lazy";
     img.alt = "";
-    img.src = `upcoming/${encodeURIComponent(item.image)}${item.imageVersion ? `?v=${item.imageVersion}` : ""}`;
+    img.src = URL.createObjectURL(item.imageBlob);
+    planUrls.push(img.src);
     zoom.onclick = () => zoomImage(img.src);
     zoom.append(img);
     side.append(zoom);
@@ -2605,14 +2679,14 @@ function planCard(item) {
     side.append(el("div", "no-img", "사진 없음"));
   }
   const imgRow = el("div", "row");
-  const pick = el("label", "file-btn", item.image ? "사진 바꾸기" : "사진 넣기");
+  const pick = el("label", "file-btn", item.imageBlob ? "사진 바꾸기" : "사진 넣기");
   const file = el("input");
   file.type = "file";
   file.accept = "image/*";
   file.onchange = () => file.files[0] && setPlanImage(item, file.files[0]);
   pick.append(file);
   imgRow.append(pick);
-  if (item.image) {
+  if (item.imageBlob) {
     const drop = el("button", "small", "사진 지우기");
     drop.type = "button";
     drop.onclick = () => setPlanImage(item, null);
@@ -2709,7 +2783,6 @@ function planCard(item) {
   remove.onclick = async () => {
     const ok = await askConfirm({ title: "이 예정 항목을 삭제할까요?", images: [], rows: [["이름", item.name || "(이름 없음)"], ["예정일", item.date || "미정"]], ok: "삭제", danger: true });
     if (!ok) return;
-    if (item.image) await sendPlanImage({ name: item.image, action: "delete" }).catch(() => {});
     planItems = planItems.filter((p) => p.id !== item.id);
     savePlan(`삭제: ${item.name}`).finally(renderPlan);
   };
@@ -2733,6 +2806,8 @@ async function renderPlan() {
   const hidden = planItems.length - items.length;
   if (!$("planStatus").textContent) $("planStatus").textContent = `${planItems.length}개${hidden ? ` (끝남·등록됨 ${hidden}개 숨김)` : ""}`;
   planCards.clear();
+  for (const url of planUrls) URL.revokeObjectURL(url);
+  planUrls = [];
   $("planList").replaceChildren(...(items.length ? items.map(planCard)
     : [el("div", "empty", planItems.length ? "남은 예정 시리즈가 없습니다." : "적어 둔 예정 시리즈가 없습니다.")]));
   updatePlanTotal();
@@ -2740,12 +2815,18 @@ async function renderPlan() {
 
 $("planNew").onclick = async () => {
   await loadPlan();
-  const item = { id: Date.now().toString(36), name: "", country: "", date: "", charas: "", links: [], memo: "", image: "", done: false, created: planToday() };
+  const item = { id: Date.now().toString(36), name: "", country: "", date: "", charas: "", links: [], memo: "", done: false, created: planToday() };
   planItems.push(item);
   planNewId = item.id;
   await renderPlan();
   planCards.get(item.id)?.box.querySelector(".head input")?.focus();
   savePlan("새 항목").catch(() => {});
+};
+$("planExport").onclick = exportPlan;
+$("planImport").onchange = (event) => {
+  const file = event.target.files[0];
+  event.target.value = "";
+  if (file) importPlan(file);
 };
 $("planShowDone").onchange = () => {
   $("planStatus").textContent = "";
