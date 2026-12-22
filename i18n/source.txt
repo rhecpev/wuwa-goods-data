@@ -317,6 +317,8 @@ With 에이메스 기념 캠페인 | With Aemeath Campaign | Withエイメス �
 안나 pv 캠페인 | Anna PV Campaign | アンナPVキャンペーン | 安娜PV宣传活动
 안나 성우 메시지 캠페인 | Anna Voice Actor Message Campaign | アンナ 声優メッセージ公開記念キャンペーン | 安娜声优寄语公开纪念活动
 네오 유니온 직전 방송 캠페인 | Neo Union Pre-Release Broadcast Campaign | ネオユニオン直前番組記念キャンペーン | Neo Union前瞻节目纪念活动
+대만 크리스마스 팝업 | Taiwan Christmas Pop-up | 台湾クリスマスポップアップ | 台湾圣诞快闪店
+레노버 리전 콜라보 | Lenovo Legion Collab | Lenovo Legionコラボ | 鸣潮×联想拯救者联动
 
 [category]
 캔뱃지 | Can badge | 缶バッジ | 吧唧
@@ -531,6 +533,7 @@ LP그립 | LP grip | LPグリップ | LP支架
 부적 | Omikuji | おみくじ | 御神签
 넥타이 | Tie | ネクタイ | 领带
 설명서 | Manual | 説明書 | 说明书
+펄러비즈키링 | Perler bead keychain | アイロンビーズキーホルダー | 拼豆吊飾
 
 [memo]
 단품 | Single | 単品 | 单品
@@ -609,6 +612,9 @@ _웰컴세트 | Welcome set | ウェルカムセット | 欢迎套装
 그 외 지류 | Other paper goods | その他紙類 | 其他纸品
 오프라인 이벤트 한정 | Offline event only | オフラインイベント限定 | 线下活动限定
 엽서세트구매사은품 | Gift with postcard set purchase | ポストカードセット購入特典 | 购买明信片套装赠品
+노트북세트 | Laptop set | ノートPCセット | 笔记本电脑套装
+태블릿세트 | Tablet set | タブレットセット | 平板套装
+공통 | Common | 共通 | 通用
 
 [price]
 위안 | CNY | %s元 | %s元
@@ -867,3 +873,6 @@ ID카드 | ID card | IDカード | ID卡
 품으로만 | only as set item | 構成品のみ | 仅作为单品
 대마왕 | Great Demon King | 大魔王 | 大魔王
 디퓨저 | Diffuser | ディフューザー | 香薰
+노트북 | Laptop | ノートPC | 笔记本电脑
+태블릿 | Tablet | タブレット | 平板
+공통 | Common | 共通 | 通用

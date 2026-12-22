@@ -1,5 +1,5 @@
 {
- "version": 202612212322,
+ "version": 202612220916,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -307,7 +307,9 @@
   "With 에이메스 기념 캠페인": "With Aemeath Campaign",
   "안나 pv 캠페인": "Anna PV Campaign",
   "안나 성우 메시지 캠페인": "Anna Voice Actor Message Campaign",
-  "네오 유니온 직전 방송 캠페인": "Neo Union Pre-Release Broadcast Campaign"
+  "네오 유니온 직전 방송 캠페인": "Neo Union Pre-Release Broadcast Campaign",
+  "대만 크리스마스 팝업": "Taiwan Christmas Pop-up",
+  "레노버 리전 콜라보": "Lenovo Legion Collab"
  },
  "category": {
   "캔뱃지": "Can badge",
@@ -521,7 +523,8 @@
   "슬라이드블럭": "Slide & Pop Block",
   "부적": "Omikuji",
   "넥타이": "Tie",
-  "설명서": "Manual"
+  "설명서": "Manual",
+  "펄러비즈키링": "Perler bead keychain"
  },
  "memo": {
   "단품": "Single",
@@ -599,7 +602,10 @@
   "오프라인온라인둘다": "Both offline and online",
   "그 외 지류": "Other paper goods",
   "오프라인 이벤트 한정": "Offline event only",
-  "엽서세트구매사은품": "Gift with postcard set purchase"
+  "엽서세트구매사은품": "Gift with postcard set purchase",
+  "노트북세트": "Laptop set",
+  "태블릿세트": "Tablet set",
+  "공통": "Common"
  },
  "price": {
   "위안": "CNY",
@@ -857,6 +863,9 @@
   "블랙위도우": "BlackWidow",
   "품으로만": "only as set item",
   "대마왕": "Great Demon King",
-  "디퓨저": "Diffuser"
+  "디퓨저": "Diffuser",
+  "노트북": "Laptop",
+  "태블릿": "Tablet",
+  "공통": "Common"
  }
 }
