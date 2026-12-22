@@ -1,4 +1,4 @@
-{"version": 202612222135, "goods": {
+{"version": 202612222203, "goods": {
  "1": ["Plush", "Single", "59 CNY"],
  "2": ["Plush keychain", "Single", "39 CNY"],
  "3": ["Laser ticket", "Bonus gift", "Bonus gift"],
@@ -5286,6 +5286,7 @@
  "4648": ["Photo card", "Photo card Set", "Type 2"],
  "4649": ["Hoodie", "Black", "9900 JPY"],
  "4650": ["Hoodie", "White", "9900 JPY"],
+ "8694": ["Sticker", "Gift", "Gift"],
  "8566": ["Postcard", "Clear file Postcard Set", "Set item"],
  "8563": ["Set", "Clear file Postcard Set", "Gift"],
  "8565": ["Postcard", "Clear file Postcard Set", "Set item"],
@@ -8616,5 +8617,8 @@
  "8592": ["Postcard", "Postcard Set", "Type 1"],
  "8593": ["Postcard", "Postcard Set", "Type 2"],
  "8163": ["Shikishi", "Single", "Gift"],
- "8694": ["Sticker", "Gift", "Gift"]
+ "8695": ["Planner", "Single", "Admission bonus"],
+ "8696": ["Strap", "Single", "Admission bonus"],
+ "8697": ["Bookmark", "Single", "Event participation"],
+ "8698": ["Bookmark", "Single", "Event participation"]
 }}

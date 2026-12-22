@@ -103414,5 +103414,53 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/히유키 성우 메시지 캠페인_일본_2026-04-28/goods/히유키_색지_증정품_단품.webp",
     "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8695,
+    "goodsReleaseDate": "2026-12-25",
+    "goodsSeries": "중국미술학원 콜라보",
+    "goodsPrice": "입장특전",
+    "goodsChara": "금희,여우의 별자리",
+    "goodsCategory": "수첩",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/중국미술학원 콜라보_중국_2026-12-25/goods/금희,여우의 별자리_수첩_입장특전_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8696,
+    "goodsReleaseDate": "2026-12-25",
+    "goodsSeries": "중국미술학원 콜라보",
+    "goodsPrice": "입장특전",
+    "goodsChara": "금희,여우의 별자리",
+    "goodsCategory": "스트랩",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/중국미술학원 콜라보_중국_2026-12-25/goods/금희,여우의 별자리_스트랩_입장특전_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8697,
+    "goodsReleaseDate": "2026-12-25",
+    "goodsSeries": "중국미술학원 콜라보",
+    "goodsPrice": "행사참여",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "책갈피",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/중국미술학원 콜라보_중국_2026-12-25/goods/여우의 별자리_책갈피_행사참여_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8698,
+    "goodsReleaseDate": "2026-12-25",
+    "goodsSeries": "중국미술학원 콜라보",
+    "goodsPrice": "행사참여",
+    "goodsChara": "금희",
+    "goodsCategory": "책갈피",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/중국미술학원 콜라보_중국_2026-12-25/goods/금희_책갈피_행사참여_단품.webp",
+    "goodsMemo": "단품"
   }
 ]

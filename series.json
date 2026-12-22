@@ -2458,6 +2458,15 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "중국미술학원 콜라보",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/중국미술학원 콜라보_중국_2026-12-25/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "금희,여우의 별자리",
+    "seriesDate": "2026-12-25",
+    "seriesAdded": "2026-12-22"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "징동",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/징동_중국_2025-06-13/mainTheme.webp",
     "seriesCountry": "중국",
