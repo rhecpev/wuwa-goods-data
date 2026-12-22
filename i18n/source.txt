@@ -74,6 +74,10 @@
 아브대마왕 | Abbowser | アブ大王 | 阿布王
 루시엘 | Lucielle | ルシェル | 露希尔
 안나 | Anna | アンナ | 安娜
+고르디아 | Gordia | ゴルディア | 格尔黛
+시뮤시스 | Simulsys | シミュシス | 塞谬塞
+에이프릴 | April | エイプリル | 爱普利
+케언 | Cairn | ケアン | 砂
 
 [country]
 기타 | Other | その他 | 其他
@@ -355,6 +359,7 @@ With 에이메스 기념 캠페인 | With Aemeath Campaign | Withエイメス �
 양양현령 성우 메시지 캠페인 | Yangyang: Xuanling Voice Actor Message Campaign | 秧秧・玄翎 声優メッセージ公開記念キャンペーン | 秧秧·玄翎声优寄语公开纪念活动
 여우의 별자리 성우 메시지 캠페인 | Hsin Voice Actor Message Campaign | 心 声優メッセージ公開記念キャンペーン | 心声优寄语公开纪念活动
 GALLERIA 콜라보 | GALLERIA Collaboration | GALLERIAコラボ | GALLERIA联动
+《명조》 × Apple 공인 전문 매장 | Wuthering Waves × Apple Authorized Reseller | 『鳴潮』× Apple 正規取扱店 | 《鸣潮》× Apple 授权专营店
 
 [category]
 캔뱃지 | Can badge | 缶バッジ | 吧唧

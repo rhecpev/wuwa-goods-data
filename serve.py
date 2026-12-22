@@ -83,7 +83,7 @@ def encore_names():
     return names
 
 # 저장을 허용하는 파일 (이 외의 이름은 거부)
-SAVE_FILES = ("series.json", "goods.json", "categories.json")
+SAVE_FILES = ("series.json", "goods.json", "categories.json", "upcoming.json")
 
 RAW_PREFIX = "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/"
 BAD_NAME_CHARS = '_,/\\:*?"<>|.'
@@ -282,7 +282,7 @@ class Handler(SimpleHTTPRequestHandler):
         if not self.is_local_request():
             self.reply(403, {"error": "허용되지 않은 요청"})
             return
-        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/series/edit", "/api/git/push", "/api/i18n", "/api/i18n/goods"):
+        if self.path not in ("/api/save", "/api/character", "/api/goods", "/api/goods/edit", "/api/series/edit", "/api/git/push", "/api/i18n", "/api/i18n/goods", "/api/upcoming/image"):
             self.reply(404, {"error": "없는 주소"})
             return
 
@@ -318,6 +318,8 @@ class Handler(SimpleHTTPRequestHandler):
             self.i18n_save(body)
         elif self.path == "/api/i18n/goods":
             self.i18n_goods_save(body)
+        elif self.path == "/api/upcoming/image":
+            self.upcoming_image(body)
         else:
             self.git_push(body)
 
@@ -372,6 +374,32 @@ class Handler(SimpleHTTPRequestHandler):
             return
 
         self.reply(200, {"saved": list(files)})
+
+    def upcoming_image(self, body):
+        """예정 탭 사진: upcoming/ 폴더에 넣거나 지운다. 이름은 항목 id + 확장자만 받는다."""
+        name = str(body.get("name", ""))
+        if not re.fullmatch(r"[a-z0-9]{1,32}\.(webp|png|jpe?g)", name):
+            self.reply(400, {"error": f"쓸 수 없는 파일 이름: {name}"})
+            return
+        folder = os.path.join(self.directory, "upcoming")
+        path = os.path.join(folder, name)
+        try:
+            if body.get("action") == "delete":
+                if os.path.exists(path):
+                    os.remove(path)
+                self.reply(200, {"deleted": name})
+                return
+            data = base64.b64decode(body.get("image", ""), validate=True)
+            if not data:
+                raise ValueError("빈 이미지")
+            os.makedirs(folder, exist_ok=True)
+            with open(path + ".tmp", "wb") as f:
+                f.write(data)
+            os.replace(path + ".tmp", path)
+        except Exception as e:
+            self.reply(400, {"error": f"사진 저장 실패: {e}"})
+            return
+        self.reply(200, {"saved": name})
 
     def character_image(self, item):
         """캐릭터 이미지 파일 경로. character 폴더의 png가 아니면 None"""

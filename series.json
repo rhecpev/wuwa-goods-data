@@ -1171,6 +1171,15 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "《명조》 × Apple 공인 전문 매장",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/《명조》 × Apple 공인 전문 매장_중국_2026-12-22/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "I·YA,고르디아,루시엘,릴리,시뮤시스,안나,에이프릴,케언",
+    "seriesDate": "2026-12-22",
+    "seriesAdded": "2026-12-22"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "갈브레나 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/갈브레나 pv 캠페인_일본_2025-10-07/mainTheme.webp",
     "seriesCountry": "일본",

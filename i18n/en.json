@@ -1,5 +1,5 @@
 {
- "version": 202612221928,
+ "version": 202612222140,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -64,7 +64,11 @@
   "쇄명": "Suoming",
   "아브대마왕": "Abbowser",
   "루시엘": "Lucielle",
-  "안나": "Anna"
+  "안나": "Anna",
+  "고르디아": "Gordia",
+  "시뮤시스": "Simulsys",
+  "에이프릴": "April",
+  "케언": "Cairn"
  },
  "country": {
   "기타": "Other",
@@ -345,7 +349,8 @@
   "칸타렐라 성우 메시지 캠페인": "Cantarella Voice Actor Message Campaign",
   "양양현령 성우 메시지 캠페인": "Yangyang: Xuanling Voice Actor Message Campaign",
   "여우의 별자리 성우 메시지 캠페인": "Hsin Voice Actor Message Campaign",
-  "GALLERIA 콜라보": "GALLERIA Collaboration"
+  "GALLERIA 콜라보": "GALLERIA Collaboration",
+  "《명조》 × Apple 공인 전문 매장": "Wuthering Waves × Apple Authorized Reseller"
  },
  "category": {
   "캔뱃지": "Can badge",

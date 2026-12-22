@@ -25477,6 +25477,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8689,
+    "goodsReleaseDate": "2026-09-19",
+    "goodsSeries": "2026 GIGO",
+    "goodsPrice": "사은품",
+    "goodsChara": "양양현령,수수,데니아,청초,에이메스,루크",
+    "goodsCategory": "장패드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/2026 GIGO_일본_2026-09-19/goods/양양현령,수수,데니아,청초,에이메스,루크_장패드_사은품_사은품.webp",
+    "goodsMemo": "사은품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 2053,
     "goodsReleaseDate": "2026-09-19",
     "goodsSeries": "2026 GIGO",
@@ -53233,6 +53245,66 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8684,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "339980엔",
+    "goodsChara": "플로로",
+    "goodsCategory": "PC",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_PC_339980엔_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8688,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "리딤코드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_리딤코드_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8685,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "세트",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_세트_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8686,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "아크릴스탠드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_아크릴스탠드_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8687,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "키링",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_키링_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 3821,
     "goodsReleaseDate": "2026-06-06",
     "goodsSeries": "IPSTAR",
@@ -62113,6 +62185,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8690,
+    "goodsReleaseDate": "2025-12-12",
+    "goodsSeries": "yogoods",
+    "goodsPrice": "사은품",
+    "goodsChara": "브렌트",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/yogoods_중국_2025-12-12/goods/브렌트_엽서_사은품_팝업특전.webp",
+    "goodsMemo": "팝업특전"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 4550,
     "goodsReleaseDate": "2025-12-12",
     "goodsSeries": "yogoods",
@@ -62314,6 +62398,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/yogoods_중국_2025-12-12/goods/젠니_안대_48위안_단품.webp",
     "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8691,
+    "goodsReleaseDate": "2025-12-12",
+    "goodsSeries": "yogoods",
+    "goodsPrice": "사은품",
+    "goodsChara": "젠니",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/yogoods_중국_2025-12-12/goods/젠니_엽서_사은품_팝업특전.webp",
+    "goodsMemo": "팝업특전"
   },
   {
     "goodsId": 0,
@@ -62521,6 +62617,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8692,
+    "goodsReleaseDate": "2025-12-12",
+    "goodsSeries": "yogoods",
+    "goodsPrice": "사은품",
+    "goodsChara": "카르티시아",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/yogoods_중국_2025-12-12/goods/카르티시아_엽서_사은품_팝업특전.webp",
+    "goodsMemo": "팝업특전"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 4584,
     "goodsReleaseDate": "2025-12-12",
     "goodsSeries": "yogoods",
@@ -62722,6 +62830,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/yogoods_중국_2025-12-12/goods/칸타렐라_안대_48위안_단품.webp",
     "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8693,
+    "goodsReleaseDate": "2025-12-12",
+    "goodsSeries": "yogoods",
+    "goodsPrice": "사은품",
+    "goodsChara": "칸타렐라",
+    "goodsCategory": "엽서",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/yogoods_중국_2025-12-12/goods/칸타렐라_엽서_사은품_팝업특전.webp",
+    "goodsMemo": "팝업특전"
   },
   {
     "goodsId": 0,
@@ -63325,6 +63445,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8694,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "《명조》 × Apple 공인 전문 매장",
+    "goodsPrice": "증정품",
+    "goodsChara": "안나,루시엘,케언,고르디아,I·YA,시뮤시스,에이프릴,릴리",
+    "goodsCategory": "스티커",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/《명조》 × Apple 공인 전문 매장_중국_2026-12-22/goods/안나,루시엘,케언,고르디아,I·YA,시뮤시스,에이프릴,릴리_스티커_증정품_증정품.webp",
+    "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8566,
     "goodsReleaseDate": "2025-10-07",
     "goodsSeries": "갈브레나 pv 캠페인",
@@ -63370,6 +63502,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/갈브레나 pv 캠페인_일본_2025-10-07/goods/페비,샤콘,젠니,카를로타,유노,아우구스타,카르티시아,여랑자,남랑자,칸타렐라,루파,브렌트,로코코,갈브레나,구원_클리어파일_구성품_클리어파일엽서세트.webp",
     "goodsMemo": "클리어파일엽서세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8124,
+    "goodsReleaseDate": "2025-10-07",
+    "goodsSeries": "갈브레나 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "갈브레나",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/갈브레나 성우 메시지 캠페인_일본_2025-10-07/goods/갈브레나_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -63538,6 +63682,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/경연 pv 캠페인_일본_2026-09-08/goods/경연_쿠션_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8125,
+    "goodsReleaseDate": "2026-09-08",
+    "goodsSeries": "경연 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "경연",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/경연 성우 메시지 캠페인_일본_2026-09-08/goods/경연_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -64114,6 +64270,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/구원 pv 캠페인_일본_2025-10-28/goods/구원_엽서_구성품_클리어파일엽서세트.webp",
     "goodsMemo": "클리어파일엽서세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8126,
+    "goodsReleaseDate": "2025-10-28",
+    "goodsSeries": "구원 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "구원",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/구원 성우 메시지 캠페인_일본_2025-10-28/goods/구원_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -67318,6 +67486,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/데니아 레이저 오프라인 행사_기타_2026-08-22/goods/데니아_키링_증정품_타입2.webp",
     "goodsMemo": "타입2"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8133,
+    "goodsReleaseDate": "2026-05-19",
+    "goodsSeries": "데니아 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "데니아",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/데니아 성우 메시지 캠페인_일본_2026-05-19/goods/데니아_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -78721,6 +78901,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8134,
+    "goodsReleaseDate": "2026-06-09",
+    "goodsSeries": "레베카 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "레베카",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/레베카 성우 메시지 캠페인_일본_2026-06-09/goods/레베카_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 5776,
     "goodsReleaseDate": "2025-05-31",
     "goodsSeries": "로손1차(중국)",
@@ -82561,6 +82753,30 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8135,
+    "goodsReleaseDate": "2025-01-20",
+    "goodsSeries": "로코코 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "로코코",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로코코 성우 메시지 캠페인_일본_2025-01-20/goods/로코코_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8136,
+    "goodsReleaseDate": "2026-06-09",
+    "goodsSeries": "루시 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "루시",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루시 성우 메시지 캠페인_일본_2026-06-09/goods/루시_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8599,
     "goodsReleaseDate": "2026-06-11",
     "goodsSeries": "루실라 pv 캠페인",
@@ -82609,6 +82825,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8137,
+    "goodsReleaseDate": "2026-06-11",
+    "goodsSeries": "루실라 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "루실라",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루실라 성우 메시지 캠페인_일본_2026-06-11/goods/루실라_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8584,
     "goodsReleaseDate": "2026-02-24",
     "goodsSeries": "루크 pv 캠페인",
@@ -82618,6 +82846,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루크 pv 캠페인_일본_2026-02-24/goods/루크_인형_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8138,
+    "goodsReleaseDate": "2026-02-24",
+    "goodsSeries": "루크 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "루크",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루크 성우 메시지 캠페인_일본_2026-02-24/goods/루크_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -82642,6 +82882,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루파 pv 캠페인_일본_2025-06-30/goods/루파_클리어파일_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8139,
+    "goodsReleaseDate": "2025-07-03",
+    "goodsSeries": "루파 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "루파",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루파 성우 메시지 캠페인_일본_2025-07-03/goods/루파_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -82705,6 +82957,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8140,
+    "goodsReleaseDate": "2025-12-23",
+    "goodsSeries": "린네 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "린네",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/린네 성우 메시지 캠페인_일본_2025-12-23/goods/린네_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8627,
     "goodsReleaseDate": "2026-11-10",
     "goodsSeries": "릴리 pv 캠페인",
@@ -82750,6 +83014,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/릴리 pv 캠페인_일본_2026-11-10/goods/릴리_쿠션_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8141,
+    "goodsReleaseDate": "2026-11-10",
+    "goodsSeries": "릴리 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "릴리",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/릴리 성우 메시지 캠페인_일본_2026-11-10/goods/릴리_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -89761,6 +90037,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8142,
+    "goodsReleaseDate": "2026-01-13",
+    "goodsSeries": "모니에 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "모니에",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/모니에 성우 메시지 캠페인_일본_2026-01-13/goods/모니에_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 6601,
     "goodsReleaseDate": "2026-05-19",
     "goodsSeries": "무신사",
@@ -91057,6 +91345,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8143,
+    "goodsReleaseDate": "2025-03-06",
+    "goodsSeries": "브렌트 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "브렌트",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/브렌트 성우 메시지 캠페인_일본_2025-03-06/goods/브렌트_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8164,
     "goodsReleaseDate": "2024-09-04",
     "goodsSeries": "상리요 pv 캠페인",
@@ -91066,6 +91366,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/상리요 pv 캠페인_일본_2024-09-04/goods/상리요_클리어파일_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8129,
+    "goodsReleaseDate": "2024-09-03",
+    "goodsSeries": "상리요 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "상리요",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/상리요 성우 메시지 캠페인_일본_2024-09-03/goods/상리요_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -91117,38 +91429,14 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 8124,
-    "goodsReleaseDate": "2025-10-07",
-    "goodsSeries": "갈브레나 성우 메시지 캠페인",
+    "goodsUid": 8144,
+    "goodsReleaseDate": "2025-05-20",
+    "goodsSeries": "샤콘 성우 메시지 캠페인",
     "goodsPrice": "증정품",
-    "goodsChara": "갈브레나",
+    "goodsChara": "샤콘",
     "goodsCategory": "색지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/갈브레나 성우 메시지 캠페인_일본_2025-10-07/goods/갈브레나_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8125,
-    "goodsReleaseDate": "2026-09-08",
-    "goodsSeries": "경연 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "경연",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/경연 성우 메시지 캠페인_일본_2026-09-08/goods/경연_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8126,
-    "goodsReleaseDate": "2025-10-28",
-    "goodsSeries": "구원 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "구원",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/구원 성우 메시지 캠페인_일본_2025-10-28/goods/구원_색지_증정품_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/샤콘 성우 메시지 캠페인_일본_2025-05-20/goods/샤콘_색지_증정품_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -91174,18 +91462,6 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/성우 사인 색지_일본_2024-05-18/goods/남랑자,설지,치샤,양양,기염,금희_색지_증정품_기염.webp",
     "goodsMemo": "기염"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8129,
-    "goodsReleaseDate": "2024-09-03",
-    "goodsSeries": "상리요 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "상리요",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/상리요 성우 메시지 캠페인_일본_2024-09-03/goods/상리요_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -91225,378 +91501,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 8133,
-    "goodsReleaseDate": "2026-05-19",
-    "goodsSeries": "데니아 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "데니아",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/데니아 성우 메시지 캠페인_일본_2026-05-19/goods/데니아_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8134,
-    "goodsReleaseDate": "2026-06-09",
-    "goodsSeries": "레베카 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "레베카",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/레베카 성우 메시지 캠페인_일본_2026-06-09/goods/레베카_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8135,
-    "goodsReleaseDate": "2025-01-20",
-    "goodsSeries": "로코코 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "로코코",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/로코코 성우 메시지 캠페인_일본_2025-01-20/goods/로코코_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8136,
-    "goodsReleaseDate": "2026-06-09",
-    "goodsSeries": "루시 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "루시",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루시 성우 메시지 캠페인_일본_2026-06-09/goods/루시_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8137,
-    "goodsReleaseDate": "2026-06-11",
-    "goodsSeries": "루실라 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "루실라",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루실라 성우 메시지 캠페인_일본_2026-06-11/goods/루실라_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8138,
-    "goodsReleaseDate": "2026-02-24",
-    "goodsSeries": "루크 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "루크",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루크 성우 메시지 캠페인_일본_2026-02-24/goods/루크_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8139,
-    "goodsReleaseDate": "2025-07-03",
-    "goodsSeries": "루파 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "루파",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/루파 성우 메시지 캠페인_일본_2025-07-03/goods/루파_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8140,
-    "goodsReleaseDate": "2025-12-23",
-    "goodsSeries": "린네 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "린네",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/린네 성우 메시지 캠페인_일본_2025-12-23/goods/린네_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8141,
-    "goodsReleaseDate": "2026-11-10",
-    "goodsSeries": "릴리 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "릴리",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/릴리 성우 메시지 캠페인_일본_2026-11-10/goods/릴리_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8142,
-    "goodsReleaseDate": "2026-01-13",
-    "goodsSeries": "모니에 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "모니에",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/모니에 성우 메시지 캠페인_일본_2026-01-13/goods/모니에_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8143,
-    "goodsReleaseDate": "2025-03-06",
-    "goodsSeries": "브렌트 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "브렌트",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/브렌트 성우 메시지 캠페인_일본_2025-03-06/goods/브렌트_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8144,
-    "goodsReleaseDate": "2025-05-20",
-    "goodsSeries": "샤콘 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "샤콘",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/샤콘 성우 메시지 캠페인_일본_2025-05-20/goods/샤콘_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8145,
-    "goodsReleaseDate": "2026-10-20",
-    "goodsSeries": "쇄명 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "쇄명",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/쇄명 성우 메시지 캠페인_일본_2026-10-20/goods/쇄명_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8146,
-    "goodsReleaseDate": "2026-07-28",
-    "goodsSeries": "수수 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "수수",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/수수 성우 메시지 캠페인_일본_2026-07-28/goods/수수_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8147,
-    "goodsReleaseDate": "2026-03-17",
-    "goodsSeries": "시그리카 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "시그리카",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/시그리카 성우 메시지 캠페인_일본_2026-03-17/goods/시그리카_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8148,
-    "goodsReleaseDate": "2025-08-26",
-    "goodsSeries": "아우구스타 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "아우구스타",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/아우구스타 성우 메시지 캠페인_일본_2025-08-26/goods/아우구스타_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8149,
-    "goodsReleaseDate": "2026-07-08",
-    "goodsSeries": "양양현령 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "양양현령",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/양양현령 성우 메시지 캠페인_일본_2026-07-08/goods/양양현령_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8150,
-    "goodsReleaseDate": "2026-02-03",
-    "goodsSeries": "에이메스 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "에이메스",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/에이메스 성우 메시지 캠페인_일본_2026-02-03/goods/에이메스_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8151,
-    "goodsReleaseDate": "2026-09-30",
-    "goodsSeries": "여우의 별자리 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "여우의 별자리",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/여우의 별자리 성우 메시지 캠페인_일본_2026-09-30/goods/여우의 별자리_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8152,
-    "goodsReleaseDate": "2025-09-15",
-    "goodsSeries": "유노 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "유노",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/유노 성우 메시지 캠페인_일본_2025-09-15/goods/유노_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8153,
-    "goodsReleaseDate": "2025-04-27",
-    "goodsSeries": "젠니 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "젠니",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/젠니 성우 메시지 캠페인_일본_2025-04-27/goods/젠니_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8154,
-    "goodsReleaseDate": "2026-08-18",
-    "goodsSeries": "청초 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "청초",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/청초 성우 메시지 캠페인_일본_2026-08-18/goods/청초_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8155,
-    "goodsReleaseDate": "2025-11-18",
-    "goodsSeries": "치사 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "치사",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/치사 성우 메시지 캠페인_일본_2025-11-18/goods/치사_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8156,
-    "goodsReleaseDate": "2025-06-10",
-    "goodsSeries": "카르티시아 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "카르티시아",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카르티시아 성우 메시지 캠페인_일본_2025-06-10/goods/카르티시아_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8157,
-    "goodsReleaseDate": "2024-12-30",
-    "goodsSeries": "카를로타 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "카를로타",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카를로타 성우 메시지 캠페인_일본_2024-12-30/goods/카를로타_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8158,
-    "goodsReleaseDate": "2024-11-12",
-    "goodsSeries": "카멜리아 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "카멜리아",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카멜리아 성우 메시지 캠페인_일본_2024-11-12/goods/카멜리아_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8159,
-    "goodsReleaseDate": "2025-03-27",
-    "goodsSeries": "칸타렐라 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "칸타렐라",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/칸타렐라 성우 메시지 캠페인_일본_2025-03-27/goods/칸타렐라_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8160,
-    "goodsReleaseDate": "2024-09-27",
-    "goodsSeries": "파수인 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "파수인",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/파수인 성우 메시지 캠페인_일본_2024-09-27/goods/파수인_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8161,
-    "goodsReleaseDate": "2025-02-12",
-    "goodsSeries": "페비 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "페비",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/페비 성우 메시지 캠페인_일본_2025-02-12/goods/페비_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8162,
-    "goodsReleaseDate": "2025-07-22",
-    "goodsSeries": "플로로 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "플로로",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/플로로 성우 메시지 캠페인_일본_2025-07-22/goods/플로로_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8163,
-    "goodsReleaseDate": "2026-04-28",
-    "goodsSeries": "히유키 성우 메시지 캠페인",
-    "goodsPrice": "증정품",
-    "goodsChara": "히유키",
-    "goodsCategory": "색지",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/히유키 성우 메시지 캠페인_일본_2026-04-28/goods/히유키_색지_증정품_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 8625,
     "goodsReleaseDate": "2026-10-20",
     "goodsSeries": "쇄명 pv 캠페인",
@@ -91621,6 +91525,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8145,
+    "goodsReleaseDate": "2026-10-20",
+    "goodsSeries": "쇄명 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "쇄명",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/쇄명 성우 메시지 캠페인_일본_2026-10-20/goods/쇄명_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8609,
     "goodsReleaseDate": "2026-07-28",
     "goodsSeries": "수수 pv 캠페인",
@@ -91642,6 +91558,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/수수 pv 캠페인_일본_2026-07-28/goods/수수_쿠션_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8146,
+    "goodsReleaseDate": "2026-07-28",
+    "goodsSeries": "수수 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "수수",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/수수 성우 메시지 캠페인_일본_2026-07-28/goods/수수_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -92494,6 +92422,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/시그리카 pv 캠페인_일본_2026-03-17/goods/시그리카_인형_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8147,
+    "goodsReleaseDate": "2026-03-17",
+    "goodsSeries": "시그리카 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "시그리카",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/시그리카 성우 메시지 캠페인_일본_2026-03-17/goods/시그리카_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -93709,6 +93649,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8148,
+    "goodsReleaseDate": "2025-08-26",
+    "goodsSeries": "아우구스타 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "아우구스타",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/아우구스타 성우 메시지 캠페인_일본_2025-08-26/goods/아우구스타_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 6862,
     "goodsReleaseDate": "2026-07-03",
     "goodsSeries": "아우구스타LD피규어",
@@ -93841,6 +93793,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8149,
+    "goodsReleaseDate": "2026-07-08",
+    "goodsSeries": "양양현령 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "양양현령",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/양양현령 성우 메시지 캠페인_일본_2026-07-08/goods/양양현령_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8582,
     "goodsReleaseDate": "2026-02-03",
     "goodsSeries": "에이메스 pv 캠페인",
@@ -93934,6 +93898,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/에이메스 빅스비_한국_2026-10-26/goods/에이메스_포토카드_구성품2_세트.webp",
     "goodsMemo": "세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8150,
+    "goodsReleaseDate": "2026-02-03",
+    "goodsSeries": "에이메스 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "에이메스",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/에이메스 성우 메시지 캠페인_일본_2026-02-03/goods/에이메스_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -95005,6 +94981,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8151,
+    "goodsReleaseDate": "2026-09-30",
+    "goodsSeries": "여우의 별자리 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "여우의 별자리",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/여우의 별자리 성우 메시지 캠페인_일본_2026-09-30/goods/여우의 별자리_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 6970,
     "goodsReleaseDate": "2025-07-21",
     "goodsSeries": "유광비어",
@@ -95818,6 +95806,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/유노 pv 캠페인_일본_2025-09-15/goods/유노_책갈피_구성품_유노세트.webp",
     "goodsMemo": "유노세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8152,
+    "goodsReleaseDate": "2025-09-15",
+    "goodsSeries": "유노 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "유노",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/유노 성우 메시지 캠페인_일본_2025-09-15/goods/유노_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -100489,6 +100489,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8153,
+    "goodsReleaseDate": "2025-04-27",
+    "goodsSeries": "젠니 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "젠니",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/젠니 성우 메시지 캠페인_일본_2025-04-27/goods/젠니_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 7410,
     "goodsReleaseDate": "2025-12-31",
     "goodsSeries": "젠니특설굿즈",
@@ -102109,6 +102121,30 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8154,
+    "goodsReleaseDate": "2026-08-18",
+    "goodsSeries": "청초 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "청초",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/청초 성우 메시지 캠페인_일본_2026-08-18/goods/청초_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8155,
+    "goodsReleaseDate": "2025-11-18",
+    "goodsSeries": "치사 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "치사",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/치사 성우 메시지 캠페인_일본_2025-11-18/goods/치사_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 7541,
     "goodsReleaseDate": "2025-12-04",
     "goodsSeries": "치사대만교통카드",
@@ -102781,6 +102817,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8156,
+    "goodsReleaseDate": "2025-06-10",
+    "goodsSeries": "카르티시아 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "카르티시아",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카르티시아 성우 메시지 캠페인_일본_2025-06-10/goods/카르티시아_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 7585,
     "goodsReleaseDate": "2026-09-28",
     "goodsSeries": "카르티시아,파수인 SD피규어",
@@ -102805,6 +102853,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8157,
+    "goodsReleaseDate": "2024-12-30",
+    "goodsSeries": "카를로타 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "카를로타",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카를로타 성우 메시지 캠페인_일본_2024-12-30/goods/카를로타_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 8527,
     "goodsReleaseDate": "2024-11-12",
     "goodsSeries": "카멜리아 pv 캠페인",
@@ -102814,6 +102874,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카멜리아 pv 캠페인_일본_2024-11-12/goods/카멜리아,앙코,절지,남랑자,여랑자,루미,음림,장리_클리어파일_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8158,
+    "goodsReleaseDate": "2024-11-12",
+    "goodsSeries": "카멜리아 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "카멜리아",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/카멜리아 성우 메시지 캠페인_일본_2024-11-12/goods/카멜리아_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -102985,6 +103057,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8159,
+    "goodsReleaseDate": "2025-03-27",
+    "goodsSeries": "칸타렐라 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "칸타렐라",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/칸타렐라 성우 메시지 캠페인_일본_2025-03-27/goods/칸타렐라_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 7600,
     "goodsReleaseDate": "2026-02-02",
     "goodsSeries": "쿠로카페(에이메스)",
@@ -103042,6 +103126,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/파수인 pv 캠페인_일본_2024-09-27/goods/음림_아크릴장식_증정품_랜덤.webp",
     "goodsMemo": "랜덤"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8160,
+    "goodsReleaseDate": "2024-09-27",
+    "goodsSeries": "파수인 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "파수인",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/파수인 성우 메시지 캠페인_일본_2024-09-27/goods/파수인_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -103129,6 +103225,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8161,
+    "goodsReleaseDate": "2025-02-12",
+    "goodsSeries": "페비 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "페비",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/페비 성우 메시지 캠페인_일본_2025-02-12/goods/페비_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 7607,
     "goodsReleaseDate": "2026-02-13",
     "goodsSeries": "페비LD피규어",
@@ -103174,6 +103282,18 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/플로로 pv 캠페인_일본_2025-07-22/goods/플로로_클리어파일_증정품_증정품.webp",
     "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8162,
+    "goodsReleaseDate": "2025-07-22",
+    "goodsSeries": "플로로 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "플로로",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/플로로 성우 메시지 캠페인_일본_2025-07-22/goods/플로로_색지_증정품_단품.webp",
+    "goodsMemo": "단품"
   },
   {
     "goodsId": 0,
@@ -103285,62 +103405,14 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 8684,
-    "goodsReleaseDate": "2026-12-22",
-    "goodsSeries": "GALLERIA 콜라보",
-    "goodsPrice": "339980엔",
-    "goodsChara": "플로로",
-    "goodsCategory": "PC",
+    "goodsUid": 8163,
+    "goodsReleaseDate": "2026-04-28",
+    "goodsSeries": "히유키 성우 메시지 캠페인",
+    "goodsPrice": "증정품",
+    "goodsChara": "히유키",
+    "goodsCategory": "색지",
     "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_PC_339980엔_단품.webp",
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/히유키 성우 메시지 캠페인_일본_2026-04-28/goods/히유키_색지_증정품_단품.webp",
     "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8685,
-    "goodsReleaseDate": "2026-12-22",
-    "goodsSeries": "GALLERIA 콜라보",
-    "goodsPrice": "구성품",
-    "goodsChara": "플로로",
-    "goodsCategory": "세트",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_세트_구성품_PC특전.webp",
-    "goodsMemo": "PC특전"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8686,
-    "goodsReleaseDate": "2026-12-22",
-    "goodsSeries": "GALLERIA 콜라보",
-    "goodsPrice": "구성품",
-    "goodsChara": "플로로",
-    "goodsCategory": "아크릴스탠드",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_아크릴스탠드_구성품_PC특전.webp",
-    "goodsMemo": "PC특전"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8687,
-    "goodsReleaseDate": "2026-12-22",
-    "goodsSeries": "GALLERIA 콜라보",
-    "goodsPrice": "구성품",
-    "goodsChara": "플로로",
-    "goodsCategory": "키링",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_키링_구성품_PC특전.webp",
-    "goodsMemo": "PC특전"
-  },
-  {
-    "goodsId": 0,
-    "goodsUid": 8688,
-    "goodsReleaseDate": "2026-12-22",
-    "goodsSeries": "GALLERIA 콜라보",
-    "goodsPrice": "구성품",
-    "goodsChara": "플로로",
-    "goodsCategory": "리딤코드",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_리딤코드_구성품_PC특전.webp",
-    "goodsMemo": "PC특전"
   }
 ]
