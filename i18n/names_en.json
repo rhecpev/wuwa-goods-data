@@ -1,5 +1,5 @@
 {
- "version": 202612221618,
+ "version": 202612221928,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -177,6 +177,7 @@
   "88vip 3.5버전": "88VIP Ver. 3.5",
   "C107코미케": "Comiket C107",
   "Cayenne카페": "Cayenne Café",
+  "GALLERIA 콜라보": "GALLERIA Collaboration",
   "M.RAGE 콜라보": "M.RAGE Collab",
   "NICEFUN 인형": "NICEFUN Plush",
   "REDMAGIC치사": "REDMAGIC Chisa",
@@ -616,6 +617,7 @@
   "LD아크릴코스터": "LD Acrylic coaster",
   "LD캔뱃지세트": "LD Can badge Set",
   "LED기능": "LED Function",
+  "PC특전": "PC Bonus",
   "RX7700 D6 12GB": "RX7700 D6 12GB",
   "S,M,L,XL": "S,M,L,XL",
   "SD": "SD",
@@ -1374,6 +1376,7 @@
   "3300엔": "3300 JPY",
   "3300엔,80위안": "3300 JPY,80 CNY",
   "330엔": "330 JPY",
+  "339980엔": "339980 JPY",
   "339위안": "339 CNY",
   "34000원": "34000 KRW",
   "3465엔": "3465 JPY",

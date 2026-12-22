@@ -103282,5 +103282,65 @@
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/히유키 pv 캠페인_일본_2026-04-28/goods/히유키_엽서_타입2_엽서세트.webp",
     "goodsMemo": "엽서세트"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8684,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "339980엔",
+    "goodsChara": "플로로",
+    "goodsCategory": "PC",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_PC_339980엔_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8685,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "세트",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_세트_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8686,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "아크릴스탠드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_아크릴스탠드_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8687,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "키링",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_키링_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 8688,
+    "goodsReleaseDate": "2026-12-22",
+    "goodsSeries": "GALLERIA 콜라보",
+    "goodsPrice": "구성품",
+    "goodsChara": "플로로",
+    "goodsCategory": "리딤코드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/GALLERIA 콜라보_일본_2026-12-22/goods/플로로_리딤코드_구성품_PC특전.webp",
+    "goodsMemo": "PC특전"
   }
 ]

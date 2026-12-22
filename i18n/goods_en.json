@@ -1,4 +1,4 @@
-{"version": 202612221611, "goods": {
+{"version": 202612221929, "goods": {
  "1": ["Plush", "Single", "59 CNY"],
  "2": ["Plush keychain", "Single", "39 CNY"],
  "3": ["Laser ticket", "Bonus gift", "Bonus gift"],
@@ -8605,5 +8605,10 @@
  "7615": ["Figure", "Set", "Set item"],
  "8591": ["Set", "Postcard Set", "Gift"],
  "8592": ["Postcard", "Postcard Set", "Type 1"],
- "8593": ["Postcard", "Postcard Set", "Type 2"]
+ "8593": ["Postcard", "Postcard Set", "Type 2"],
+ "8684": ["PC", "Single", "339980 JPY"],
+ "8685": ["Set", "PC Bonus", "Set item"],
+ "8686": ["Acrylic stand", "PC Bonus", "Set item"],
+ "8687": ["Keychain", "PC Bonus", "Set item"],
+ "8688": ["Redeem code", "PC Bonus", "Set item"]
 }}
