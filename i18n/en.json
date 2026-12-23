@@ -1,5 +1,5 @@
 {
- "version": 202612231547,
+ "version": 202612231727,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -351,7 +351,8 @@
   "여우의 별자리 성우 메시지 캠페인": "Hsin Voice Actor Message Campaign",
   "GALLERIA 콜라보": "GALLERIA Collaboration",
   "명조 × Apple 공인 전문 매장": "Wuthering Waves × Apple Authorized Reseller",
-  "중국미술학원 콜라보": "China Academy of Art Collaboration"
+  "중국미술학원 콜라보": "China Academy of Art Collaboration",
+  "비 갠 뒤 피어나는 꽃": "After Rain"
  },
  "category": {
   "캔뱃지": "Can badge",
@@ -566,7 +567,9 @@
   "부적": "Omikuji",
   "넥타이": "Tie",
   "설명서": "Manual",
-  "펄러비즈키링": "Perler bead keychain"
+  "펄러비즈키링": "Perler bead keychain",
+  "레인코트": "Raincoat",
+  "목베개": "Neck pillow"
  },
  "memo": {
   "단품": "Single",
@@ -647,7 +650,9 @@
   "엽서세트구매사은품": "Gift with postcard set purchase",
   "노트북세트": "Laptop set",
   "태블릿세트": "Tablet set",
-  "공통": "Common"
+  "공통": "Common",
+  "아크릴쉐이커": "Acrylic shaker",
+  "메탈키링": "Metal keychain"
  },
  "price": {
   "위안": "CNY",
@@ -679,7 +684,8 @@
   "캐릭세트굿즈포함": "Includes character set goods",
   "발판포함": "Includes footrest",
   "음료구매시": "With drink purchase",
-  "피자구매": "Pizza purchase"
+  "피자구매": "Pizza purchase",
+  "중국 일본만 판매": "China & Japan only"
  },
  "word": {
   "세트": "Set",

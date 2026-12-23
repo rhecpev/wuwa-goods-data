@@ -1981,6 +1981,15 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "비 갠 뒤 피어나는 꽃",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/비 갠 뒤 피어나는 꽃_한국_2027-01-30/mainTheme.webp",
+    "seriesCountry": "한국",
+    "seriesCharas": "데니아,루크,모니에,에이메스",
+    "seriesDate": "2027-01-30",
+    "seriesAdded": "2026-12-23"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "상리요 pv 캠페인",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/상리요 pv 캠페인_일본_2024-09-04/mainTheme.webp",
     "seriesCountry": "일본",
