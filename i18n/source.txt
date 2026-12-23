@@ -924,3 +924,8 @@ ID카드 | ID card | IDカード | ID卡
 노트북 | Laptop | ノートPC | 笔记本电脑
 태블릿 | Tablet | タブレット | 平板
 공통 | Common | 共通 | 通用
+1성 | 1star | 星1 | 1星
+2성 | 2star | 星2 | 2星
+3성 | 3star | 星3 | 3星
+4성 | 4star | 星4 | 4星
+5성 | 5star | 星5 | 5星

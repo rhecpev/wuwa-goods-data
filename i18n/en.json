@@ -1,5 +1,5 @@
 {
- "version": 202612231727,
+ "version": 202612240759,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -914,6 +914,11 @@
   "디퓨저": "Diffuser",
   "노트북": "Laptop",
   "태블릿": "Tablet",
-  "공통": "Common"
+  "공통": "Common",
+  "1성": "1star",
+  "2성": "2star",
+  "3성": "3star",
+  "4성": "4star",
+  "5성": "5star"
  }
 }
