@@ -1,4 +1,4 @@
-{"version": 202612241546, "goods": {
+{"version": 202612241917, "goods": {
  "1": ["Plush", "Single", "59 CNY"],
  "2": ["Plush keychain", "Single", "39 CNY"],
  "3": ["Laser ticket", "Bonus gift", "Bonus gift"],
@@ -5287,6 +5287,14 @@
  "4649": ["Hoodie", "Black", "9900 JPY"],
  "4650": ["Hoodie", "White", "9900 JPY"],
  "8694": ["Sticker", "Gift", "Gift"],
+ "8808": ["Phone grip", "Anna Phone case Set", "Set item"],
+ "8815": ["Box", "Anna Phone case Set", "Set item"],
+ "8809": ["Set", "Anna Phone case Set", "239 CNY"],
+ "8810": ["Acrylic stand", "Anna Phone case Set", "Set item"],
+ "8811": ["Can badge", "Anna Phone case Set", "Type 1"],
+ "8812": ["Can badge", "Anna Phone case Set", "Type 2"],
+ "8813": ["Phone case", "Anna Phone case Set", "Set item"],
+ "8814": ["Figure", "Anna Phone case Set", "Set item"],
  "8566": ["Postcard", "Clear file Postcard Set", "Set item"],
  "8563": ["Set", "Clear file Postcard Set", "Gift"],
  "8565": ["Postcard", "Clear file Postcard Set", "Set item"],
