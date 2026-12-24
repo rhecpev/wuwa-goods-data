@@ -41005,6 +41005,18 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 8816,
+    "goodsReleaseDate": "2026-06-03",
+    "goodsSeries": "3.3버전",
+    "goodsPrice": "구성품",
+    "goodsChara": "데니아",
+    "goodsCategory": "색지",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/3.3버전_버전_2026-06-03/goods/데니아_색지_구성품_데니아세트.webp",
+    "goodsMemo": "데니아세트"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 3115,
     "goodsReleaseDate": "2026-06-03",
     "goodsSeries": "3.3버전",
