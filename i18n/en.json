@@ -1,5 +1,5 @@
 {
- "version": 202612240759,
+ "version": 202612241546,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -652,7 +652,9 @@
   "태블릿세트": "Tablet set",
   "공통": "Common",
   "아크릴쉐이커": "Acrylic shaker",
-  "메탈키링": "Metal keychain"
+  "메탈키링": "Metal keychain",
+  "파이리팡": "Pailifang",
+  "FURYU": "FURYU"
  },
  "price": {
   "위안": "CNY",

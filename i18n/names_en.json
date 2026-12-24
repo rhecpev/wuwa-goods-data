@@ -1,5 +1,5 @@
 {
- "version": 202612240819,
+ "version": 202612241546,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -621,6 +621,7 @@
   "B2사이즈": "B2 Size",
   "B세트": "B Set",
   "C세트": "C Set",
+  "FURYU": "FURYU",
   "ID카드": "ID card",
   "L": "L",
   "LD": "LD",
@@ -1164,6 +1165,7 @@
   "파수인증명사진세트": "Shorekeeper ID photo Set",
   "파수인카드세트": "Shorekeeper Card Set",
   "파수인캔뱃지포토카드세트": "Shorekeeper Can badge Photo card Set",
+  "파이리팡": "Pailifang",
   "팔찌세트": "Bracelet Set",
   "팝업특전": "Pop-up Bonus",
   "페비가방세트": "Phoebe Bag Set",
@@ -1399,6 +1401,7 @@
   "34000원": "34000 KRW",
   "3465엔": "3465 JPY",
   "349위안": "349 CNY",
+  "35.9위안": "35.9 CNY",
   "35000원": "35000 KRW",
   "3500엔": "3500 JPY",
   "350NT": "350 TWD",
