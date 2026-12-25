@@ -7,3 +7,6 @@ upload_errors.log
 # 파이썬이 build.py 를 불러올 때 만드는 캐시. 실행할 때마다 다시 생기므로 올리지 않는다
 __pycache__/
 *.pyc
+
+# 후보 탭에서 고르는 중인 굿즈 후보. 이 PC에서만 본다
+candidates/

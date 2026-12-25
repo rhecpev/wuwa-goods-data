@@ -1230,6 +1230,31 @@
   .dp-foot { display: flex; justify-content: flex-end; gap: 4px; padding-top: 6px; }
   .dp-foot button { background: none; border: 0; color: var(--accent); font: inherit; font-weight: 600; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
   .dp-foot button:hover { background: var(--accent-soft); }
+  /* ── 후보 탭 ── */
+  #candShow { height: 38px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); color: var(--text); font: inherit; font-size: 14px; }
+  .cand-groups { display: flex; flex-wrap: wrap; gap: 20px 24px; margin-top: 18px; }
+  .cand-group { max-width: 100%; }
+  .cand-group > header { position: static; display: flex; flex-wrap: wrap; gap: 2px 10px; width: 0; min-width: 100%; align-items: baseline; margin: 0 0 10px; padding: 0; border: 0; background: none; }
+  .cand-group h3 { margin: 0; font-size: 17px; }
+  .cand-group header span, .cand-group header a { font-size: 13px; color: var(--muted); }
+  .cand-group header a { color: var(--accent); }
+  .cand-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cand { width: 188px; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+  .cand.off { opacity: .45; }
+  .cand .pic { display: block; width: 100%; height: 180px; padding: 8px; border: 0; background: var(--surface-2); cursor: zoom-in; }
+  .cand .pic img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .cand .info { display: grid; gap: 6px; padding: 10px; }
+  .cand .pick { display: flex; gap: 8px; align-items: center; font-weight: 700; cursor: pointer; }
+  .cand .pick input { width: 18px; height: 18px; accent-color: var(--accent); }
+  .cand .edit { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .cand .edit input { width: 100%; min-width: 0; height: 32px; padding: 0 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); font: inherit; font-size: 13px; }
+  .cand .edit input.changed { border-color: var(--accent); }
+  .cand .zh { font-size: 12px; color: var(--muted); }
+  .cand .note { font-size: 12px; color: var(--danger); }
+  #candZoom { max-width: 94vw; max-height: 94vh; padding: 0; border: 0; border-radius: var(--radius); background: var(--surface); }
+  #candZoom::backdrop { background: rgba(0, 0, 0, .75); }
+  #candZoom img { display: block; max-width: 94vw; max-height: 94vh; cursor: zoom-out; }
+
   .plan-item { display: grid; grid-template-columns: 220px 1fr; gap: 12px 16px; padding: 12px 14px; }
   @media (max-width: 700px) { .plan-item { grid-template-columns: 1fr; } }
   .plan-item.overdue { border-color: #d64545; }
@@ -1276,6 +1301,7 @@
         <button role="tab" data-view="goods" aria-selected="false">굿즈<small id="goodsTotal"></small></button>
         <button role="tab" data-view="chara" aria-selected="false">캐릭터<small id="charaTotal"></small></button>
         <button role="tab" data-view="plan" aria-selected="false">예정<small id="planTotal"></small></button>
+        <button role="tab" data-view="cand" aria-selected="false">후보<small id="candTotal"></small></button>
         <button role="tab" data-view="add" aria-selected="false">추가</button>
         <button role="tab" data-view="stitch" aria-selected="false">합치기</button>
         <button role="tab" data-view="build" aria-selected="false">JSON 생성</button>
@@ -1320,6 +1346,26 @@
       </div>
     </div>
     <div id="planList"></div>
+  </section>
+
+  <section id="candTab" hidden>
+    <div class="panel">
+      <h2 id="candTitle">추가 후보</h2>
+      <p>아직 등록하지 않은 굿즈 후보입니다. 넣지 않을 것은 사진의 체크를 끄고, 캐릭터·카테고리·가격·메모는 칸에서 바로 고칩니다. 고른 내용은 이 브라우저에만 저장되고, 여기서 바로 등록되지는 않습니다.</p>
+      <div class="row">
+        <select id="candShow" aria-label="보기">
+          <option value="all">전체 보기</option>
+          <option value="on">넣을 것만</option>
+          <option value="off">뺄 것만</option>
+          <option value="note">확인 필요만</option>
+        </select>
+        <button id="candCopy" type="button" class="primary">선택 결과 복사</button>
+        <button id="candReset" type="button">처음 상태로</button>
+        <span id="candStatus" class="muted" role="status"></span>
+      </div>
+    </div>
+    <div id="candList"></div>
+    <dialog id="candZoom" aria-label="사진 크게 보기"><img alt=""></dialog>
   </section>
 
   <section id="build" hidden>
@@ -2022,8 +2068,9 @@ function apply() {
   for (const tab of document.querySelectorAll(".tabs button")) {
     tab.setAttribute("aria-selected", String(tab.dataset.view === state.view));
   }
-  const isBuild = ["plan", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view);
+  const isBuild = ["plan", "cand", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view);
   $("planTab").hidden = state.view !== "plan";
+  $("candTab").hidden = state.view !== "cand";
   $("build").hidden = state.view !== "build";
   $("issues").hidden = state.view !== "issues";
   $("characters").hidden = state.view !== "chara";
@@ -2041,6 +2088,7 @@ function apply() {
   if (isBuild) {
     writeHash();
     if (state.view === "plan") renderPlan();
+    else if (state.view === "cand") renderCand();
     else if (state.view === "chara") renderCharacters();
     else if (state.view === "add") renderAdd();
     else if (state.view === "stitch") renderStitch();
@@ -2352,7 +2400,7 @@ function readHash() {
     if (params.has(key)) state[key] = params.get(key);
   }
   if (state.sort !== "asc") state.sort = "desc";
-  if (!["series", "goods", "plan", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view)) state.view = "series";
+  if (!["series", "goods", "plan", "cand", "build", "issues", "chara", "add", "stitch", "push", "i18n"].includes(state.view)) state.view = "series";
   if (state.series && !seriesByName.has(state.series)) state.series = "";
 }
 
@@ -2431,6 +2479,151 @@ function showLoadError() {
   $("grid").className = "";
   $("grid").replaceChildren(box);
 }
+
+// ── 후보 탭: candidates/candidates.json 의 후보를 한눈에 보고 고른다. 고른 내용은 localStorage 에만 둔다 ──
+
+const CAND_KEY = "candPicks";
+const CAND_FIELDS = [["chara", "캐릭터"], ["category", "카테고리"], ["price", "가격"], ["memo", "메모"]];
+let candData = null;
+let candPicks = {};
+try { candPicks = JSON.parse(localStorage.getItem(CAND_KEY)) || {}; } catch { candPicks = {}; }
+
+const candItems = () => (candData?.groups || []).flatMap((group) => group.items);
+const candOn = (item) => !candPicks[item.id]?.off;
+const candValue = (item, key) => candPicks[item.id]?.[key] ?? item[key];
+
+function candSet(item, key, value) {
+  const pick = { ...candPicks[item.id] };
+  if (value === undefined) delete pick[key];
+  else pick[key] = value;
+  if (Object.keys(pick).length) candPicks[item.id] = pick;
+  else delete candPicks[item.id];
+  localStorage.setItem(CAND_KEY, JSON.stringify(candPicks));
+  updateCandTotal();
+}
+
+function updateCandTotal() {
+  const items = candItems();
+  const on = items.filter(candOn).length;
+  $("candTotal").textContent = items.length ? String(items.length) : "";
+  $("candStatus").textContent = items.length ? `넣을 것 ${on}개 · 뺄 것 ${items.length - on}개` : "";
+}
+
+function candCard(item) {
+  const card = el("article", "cand" + (candOn(item) ? "" : " off"));
+  const pic = el("button", "pic");
+  pic.type = "button";
+  const img = el("img");
+  img.src = item.image;
+  img.loading = "lazy";
+  img.alt = `${item.chara} ${item.category}`;
+  pic.append(img);
+  pic.onclick = () => {
+    const big = $("candZoom").querySelector("img");
+    big.src = item.image;
+    big.alt = img.alt;
+    $("candZoom").showModal();
+  };
+
+  const info = el("div", "info");
+  const label = el("label", "pick");
+  const check = el("input");
+  check.type = "checkbox";
+  check.checked = candOn(item);
+  check.onchange = () => {
+    candSet(item, "off", check.checked ? undefined : true);
+    card.classList.toggle("off", !check.checked);
+  };
+  label.append(check, `${item.no}번 넣기`);
+
+  const edit = el("div", "edit");
+  for (const [key, name] of CAND_FIELDS) {
+    const input = el("input");
+    input.type = "text";
+    input.autocomplete = "off";
+    input.placeholder = name;
+    input.title = name;
+    input.setAttribute("aria-label", `${item.no}번 ${name}`);
+    input.value = candValue(item, key);
+    const mark = () => input.classList.toggle("changed", input.value.trim() !== item[key]);
+    mark();
+    input.onchange = () => {
+      const value = input.value.trim();
+      candSet(item, key, value === item[key] ? undefined : value);
+      mark();
+    };
+    edit.append(input);
+  }
+  info.append(label, edit, el("div", "zh", `${item.zh || "원문 표기 없음"} · ${item.size}`));
+  if (item.note) info.append(el("div", "note", item.note));
+  card.append(pic, info);
+  return card;
+}
+
+function drawCand() {
+  const show = $("candShow").value;
+  const visible = (item) => show === "all" || (show === "note" ? Boolean(item.note) : candOn(item) === (show === "on"));
+  const list = el("div", "cand-groups");
+  for (const group of candData?.groups || []) {
+    const items = group.items.filter(visible);
+    if (!items.length) continue;
+    const box = el("section", "cand-group");
+    const head = el("header");
+    const link = el("a", "", "원문 보기");
+    link.href = group.source;
+    link.target = "_blank";
+    link.rel = "noopener";
+    head.append(el("h3", "", group.series), el("span", "", `${group.country} · ${group.date}`), el("span", "", group.drink), link);
+    const grid = el("div", "cand-grid");
+    grid.append(...items.map(candCard));
+    box.append(head, grid);
+    list.append(box);
+  }
+  if (!list.children.length) list.append(el("p", "muted", candItems().length ? "해당하는 후보가 없습니다." : "후보가 없습니다."));
+  $("candList").replaceChildren(list);
+  updateCandTotal();
+}
+
+async function loadCand() {
+  candData ||= await siteJson("candidates/candidates.json");
+  if (candData?.title) $("candTitle").textContent = `추가 후보 · ${candData.title}`;
+  updateCandTotal();
+}
+
+async function renderCand() {
+  await loadCand();
+  drawCand();
+}
+
+$("candShow").onchange = drawCand;
+$("candZoom").onclick = () => $("candZoom").close();
+$("candReset").onclick = () => {
+  const before = candPicks;
+  candPicks = {};
+  localStorage.removeItem(CAND_KEY);
+  drawCand();
+  const undo = el("button", "", "되돌리기");
+  undo.type = "button";
+  undo.onclick = () => {
+    candPicks = before;
+    localStorage.setItem(CAND_KEY, JSON.stringify(candPicks));
+    drawCand();
+  };
+  $("candStatus").append(" · 처음 상태로 바꿈 ", undo);
+};
+$("candCopy").onclick = async () => {
+  const items = candItems();
+  const line = (item) => `${item.no}. ` + CAND_FIELDS.map(([key]) => candValue(item, key)).join("_");
+  const text = `넣을 것\n${items.filter(candOn).map(line).join("\n")}\n\n뺄 것: ${items.filter((item) => !candOn(item)).map((item) => item.no).join(", ") || "없음"}`;
+  try {
+    await navigator.clipboard.writeText(text);
+    updateCandTotal();
+    $("candStatus").append(" · 복사했습니다");
+  } catch {
+    $("candStatus").textContent = "복사하지 못했습니다. 브라우저의 클립보드 권한을 확인하세요.";
+  }
+};
+loadCand();
 
 // ── 예정 탭: 앞으로 추가할 시리즈를 이 브라우저(IndexedDB)에 적어 둔다. 카드의 칸을 바로 고치면 저장된다 ──
 
