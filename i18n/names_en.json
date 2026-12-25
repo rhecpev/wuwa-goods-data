@@ -1,5 +1,5 @@
 {
- "version": 202612251901,
+ "version": 202612252109,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -306,6 +306,7 @@
   "샤콘 pv 캠페인": "Ciaccona PV Campaign",
   "샤콘 성우 메시지 캠페인": "Ciaccona Voice Actor Message Campaign",
   "성우 사인 색지": "Shikishi Board Signed by a Voice Actor",
+  "세난춘생 테마 굿즈": "Warm Year, Spring Reborn Themed Goods",
   "쇄명 pv 캠페인": "Suoming PV Campaign",
   "쇄명 성우 메시지 캠페인": "Suoming Voice Actor Message Campaign",
   "수수 pv 캠페인": "Suisui PV Campaign",
@@ -635,6 +636,7 @@
   "7000엔이상구매증정": "Gift with 7000 JPY+ purchase",
   "7만원이상구매시랜덤": "Random with 70,000 KRW+ purchase",
   "8종세트": "8 kinds Set",
+  "99위안이상구매랜덤": "Random with purchase of 99 CNY or more",
   "9종세트": "9 kinds Set",
   "A5사이즈": "A5 Size",
   "A세트": "A Set",
@@ -913,6 +915,7 @@
   "샤콘카드세트": "Ciaccona Card Set",
   "샤콘캔뱃지세트": "Ciaccona Can badge Set",
   "설지세트": "Baizhi Set",
+  "세난춘생세트": "Warm Year, Spring Reborn Set",
   "세라믹장식": "Ceramic Ornament",
   "세로": "Portrait",
   "세트": "Set",

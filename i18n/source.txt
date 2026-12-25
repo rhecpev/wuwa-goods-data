@@ -380,6 +380,7 @@ GALLERIA 콜라보 | GALLERIA Collaboration | GALLERIAコラボ | GALLERIA联动
 명조카페(히유키) | WuWa Café (Hiyuki) | 鳴潮カフェ（緋雪） | 鸣潮咖啡（绯雪）
 명조 랜덤 포토카드 | Wuthering Waves Random Photo Cards | 鳴潮 ランダムフォトカード | 鸣潮随机小卡
 대만 캐릭터 수집 카드 | Taiwan Character Collection Cards | 台湾キャラクターコレクションカード | 台湾角色收藏卡
+세난춘생 테마 굿즈 | Warm Year, Spring Reborn Themed Goods | 「歳暖春生」テーマグッズ | 岁暖春生主题周边
 
 [category]
 캔뱃지 | Can badge | 缶バッジ | 吧唧
@@ -696,6 +697,8 @@ FURYU | FURYU | FURYU | FURYU
 랜덤우체통 | Random (mailbox) | ランダム（ポスト） | 随机（邮筒）
 랜덤표지판 | Random (signpost) | ランダム（標識） | 随机（路牌）
 일반 | Regular | 通常 | 普通
+세난춘생세트 | Warm Year, Spring Reborn Set | 歳暖春生セット | 岁暖春生新春礼盒
+99위안이상구매랜덤 | Random with purchase of 99 CNY or more | 99元以上購入でランダム進呈 | 单笔满99元随机赠送
 
 [price]
 위안 | CNY | %s元 | %s元

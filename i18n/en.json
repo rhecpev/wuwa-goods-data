@@ -1,5 +1,5 @@
 {
- "version": 202612251859,
+ "version": 202612252109,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -370,7 +370,8 @@
   "명조카페(치사)": "WuWa Café (Chisa)",
   "명조카페(히유키)": "WuWa Café (Hiyuki)",
   "명조 랜덤 포토카드": "Wuthering Waves Random Photo Cards",
-  "대만 캐릭터 수집 카드": "Taiwan Character Collection Cards"
+  "대만 캐릭터 수집 카드": "Taiwan Character Collection Cards",
+  "세난춘생 테마 굿즈": "Warm Year, Spring Reborn Themed Goods"
  },
  "category": {
   "캔뱃지": "Can badge",
@@ -686,7 +687,9 @@
   "랜덤SD3": "Random SD 3",
   "랜덤우체통": "Random (mailbox)",
   "랜덤표지판": "Random (signpost)",
-  "일반": "Regular"
+  "일반": "Regular",
+  "세난춘생세트": "Warm Year, Spring Reborn Set",
+  "99위안이상구매랜덤": "Random with purchase of 99 CNY or more"
  },
  "price": {
   "위안": "CNY",
