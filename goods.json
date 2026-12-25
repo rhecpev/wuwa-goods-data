@@ -73189,18 +73189,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 5289,
-    "goodsReleaseDate": "2025-05-30",
-    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
-    "goodsPrice": "6000원",
-    "goodsChara": "샤콘",
-    "goodsCategory": "카드",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/샤콘_카드_6000원_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 5290,
     "goodsReleaseDate": "2025-05-30",
     "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
@@ -73233,6 +73221,18 @@
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/샤콘_포토카드_1800원_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 5289,
+    "goodsReleaseDate": "2025-05-30",
+    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
+    "goodsPrice": "6000원",
+    "goodsChara": "샤콘",
+    "goodsCategory": "포토카드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/샤콘_포토카드_6000원_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -73561,18 +73561,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 5319,
-    "goodsReleaseDate": "2025-05-30",
-    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
-    "goodsPrice": "6000원",
-    "goodsChara": "젠니",
-    "goodsCategory": "카드",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/젠니_카드_6000원_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 5320,
     "goodsReleaseDate": "2025-05-30",
     "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
@@ -73653,6 +73641,18 @@
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/젠니_포토카드_1800원_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 5319,
+    "goodsReleaseDate": "2025-05-30",
+    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
+    "goodsPrice": "6000원",
+    "goodsChara": "젠니",
+    "goodsCategory": "포토카드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/젠니_포토카드_6000원_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -73813,18 +73813,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 5339,
-    "goodsReleaseDate": "2025-05-30",
-    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
-    "goodsPrice": "6000원",
-    "goodsChara": "카르티시아",
-    "goodsCategory": "카드",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/카르티시아_카드_6000원_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 5340,
     "goodsReleaseDate": "2025-05-30",
     "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
@@ -73893,6 +73881,18 @@
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/카르티시아_포토카드_1800원_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 5339,
+    "goodsReleaseDate": "2025-05-30",
+    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
+    "goodsPrice": "6000원",
+    "goodsChara": "카르티시아",
+    "goodsCategory": "포토카드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/카르티시아_포토카드_6000원_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -73981,18 +73981,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 5352,
-    "goodsReleaseDate": "2025-05-30",
-    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
-    "goodsPrice": "6000원",
-    "goodsChara": "카를로타",
-    "goodsCategory": "카드",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/카를로타_카드_6000원_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 5353,
     "goodsReleaseDate": "2025-05-30",
     "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
@@ -74037,6 +74025,18 @@
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/카를로타_포토카드_1800원_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 5352,
+    "goodsReleaseDate": "2025-05-30",
+    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
+    "goodsPrice": "6000원",
+    "goodsChara": "카를로타",
+    "goodsCategory": "포토카드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/카를로타_포토카드_6000원_단품.webp",
     "goodsMemo": "단품"
   },
   {
@@ -74101,18 +74101,6 @@
   },
   {
     "goodsId": 0,
-    "goodsUid": 5361,
-    "goodsReleaseDate": "2025-05-30",
-    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
-    "goodsPrice": "6000원",
-    "goodsChara": "페비",
-    "goodsCategory": "카드",
-    "goodsIsGotten": false,
-    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/페비_카드_6000원_단품.webp",
-    "goodsMemo": "단품"
-  },
-  {
-    "goodsId": 0,
     "goodsUid": 5362,
     "goodsReleaseDate": "2025-05-30",
     "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
@@ -74145,6 +74133,18 @@
     "goodsCategory": "포토카드",
     "goodsIsGotten": false,
     "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/페비_포토카드_1800원_단품.webp",
+    "goodsMemo": "단품"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 5361,
+    "goodsReleaseDate": "2025-05-30",
+    "goodsSeries": "띵조 페스티벌 변함없이, 당신과 함께",
+    "goodsPrice": "6000원",
+    "goodsChara": "페비",
+    "goodsCategory": "포토카드",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/띵조 페스티벌 변함없이, 당신과 함께_한국_2025-05-30/goods/페비_포토카드_6000원_단품.webp",
     "goodsMemo": "단품"
   },
   {
