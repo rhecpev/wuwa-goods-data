@@ -1,5 +1,5 @@
 {
- "version": 202612251121,
+ "version": 202612251725,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -368,7 +368,8 @@
   "명조카페(여우의 별자리)": "WuWa Café (Hsin)",
   "명조카페(청초)": "WuWa Café (Qingxiao)",
   "명조카페(치사)": "WuWa Café (Chisa)",
-  "명조카페(히유키)": "WuWa Café (Hiyuki)"
+  "명조카페(히유키)": "WuWa Café (Hiyuki)",
+  "명조 랜덤 포토카드": "Wuthering Waves Random Photo Cards"
  },
  "category": {
   "캔뱃지": "Can badge",
@@ -670,7 +671,15 @@
   "아크릴쉐이커": "Acrylic shaker",
   "메탈키링": "Metal keychain",
   "파이리팡": "Pailifang",
-  "FURYU": "FURYU"
+  "FURYU": "FURYU",
+  "랜덤LD": "Random LD",
+  "랜덤SD": "Random SD",
+  "랜덤SD1": "Random SD 1",
+  "랜덤SD2": "Random SD 2",
+  "랜덤SD3": "Random SD 3",
+  "랜덤우체통": "Random (mailbox)",
+  "랜덤표지판": "Random (signpost)",
+  "일반": "Regular"
  },
  "price": {
   "위안": "CNY",
