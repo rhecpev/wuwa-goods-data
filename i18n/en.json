@@ -1,5 +1,5 @@
 {
- "version": 202612251725,
+ "version": 202612251859,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -369,7 +369,8 @@
   "명조카페(청초)": "WuWa Café (Qingxiao)",
   "명조카페(치사)": "WuWa Café (Chisa)",
   "명조카페(히유키)": "WuWa Café (Hiyuki)",
-  "명조 랜덤 포토카드": "Wuthering Waves Random Photo Cards"
+  "명조 랜덤 포토카드": "Wuthering Waves Random Photo Cards",
+  "대만 캐릭터 수집 카드": "Taiwan Character Collection Cards"
  },
  "category": {
   "캔뱃지": "Can badge",
@@ -672,6 +673,12 @@
   "메탈키링": "Metal keychain",
   "파이리팡": "Pailifang",
   "FURYU": "FURYU",
+  "여름대작전": "Summer Operation",
+  "2026 TGS": "TGS 2026",
+  "대만2주년": "Taiwan 2nd Anniversary",
+  "여름대작전 저화질": "Summer Operation (low quality)",
+  "2026 TGS 저화질": "TGS 2026 (low quality)",
+  "대만2주년 저화질": "Taiwan 2nd Anniversary (low quality)",
   "랜덤LD": "Random LD",
   "랜덤SD": "Random SD",
   "랜덤SD1": "Random SD 1",

@@ -379,6 +379,7 @@ GALLERIA 콜라보 | GALLERIA Collaboration | GALLERIAコラボ | GALLERIA联动
 명조카페(치사) | WuWa Café (Chisa) | 鳴潮カフェ（千咲） | 鸣潮咖啡（千咲）
 명조카페(히유키) | WuWa Café (Hiyuki) | 鳴潮カフェ（緋雪） | 鸣潮咖啡（绯雪）
 명조 랜덤 포토카드 | Wuthering Waves Random Photo Cards | 鳴潮 ランダムフォトカード | 鸣潮随机小卡
+대만 캐릭터 수집 카드 | Taiwan Character Collection Cards | 台湾キャラクターコレクションカード | 台湾角色收藏卡
 
 [category]
 캔뱃지 | Can badge | 缶バッジ | 吧唧
@@ -681,6 +682,12 @@ _웰컴세트 | Welcome set | ウェルカムセット | 欢迎套装
 메탈키링 | Metal keychain | メタルキーホルダー | 金属挂件
 파이리팡 | Pailifang | 拍立方 | 拍立方
 FURYU | FURYU | FURYU | FURYU
+여름대작전 | Summer Operation | 夏の大作戦 | 夏日大作战
+2026 TGS | TGS 2026 | TGS 2026 | TGS 2026
+대만2주년 | Taiwan 2nd Anniversary | 台湾2周年 | 台湾2周年
+여름대작전 저화질 | Summer Operation (low quality) | 夏の大作戦（低画質） | 夏日大作战（低画质）
+2026 TGS 저화질 | TGS 2026 (low quality) | TGS 2026（低画質） | TGS 2026（低画质）
+대만2주년 저화질 | Taiwan 2nd Anniversary (low quality) | 台湾2周年（低画質） | 台湾2周年（低画质）
 랜덤LD | Random LD | ランダムLD | 随机LD
 랜덤SD | Random SD | ランダムSD | 随机SD
 랜덤SD1 | Random SD 1 | ランダムSD1 | 随机SD1
