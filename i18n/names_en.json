@@ -1,5 +1,5 @@
 {
- "version": 202612252109,
+ "version": 202612291321,
  "chara": {
   "갈브레나": "Galbrena",
   "감심": "Jianxin",
@@ -186,6 +186,7 @@
   "NICEFUN 인형": "NICEFUN Plush",
   "REDMAGIC치사": "REDMAGIC Chisa",
   "REDMAGIC카멜리아": "REDMAGIC Camellya",
+  "TCG 2탄 선행 체험회": "TCG Vol. 2 Early Access Event",
   "TCG 카멜리아 대회": "TCG Camellya Tournament",
   "TCG 파수인 대회": "TCG Shorekeeper Tournament",
   "With 에이메스 기념 캠페인": "With Aemeath Campaign",
@@ -633,6 +634,7 @@
   "4성": "4star",
   "5개입": "5 pcs/pack",
   "5성": "5star",
+  "60위안이상구매": "With purchase of 60 CNY or more",
   "7000엔이상구매증정": "Gift with 7000 JPY+ purchase",
   "7만원이상구매시랜덤": "Random with 70,000 KRW+ purchase",
   "8종세트": "8 kinds Set",

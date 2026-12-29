@@ -1063,6 +1063,15 @@
   },
   {
     "seriesId": 0,
+    "seriesNm": "TCG 2탄 선행 체험회",
+    "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/TCG 2탄 선행 체험회_중국_2027-01-04/mainTheme.webp",
+    "seriesCountry": "중국",
+    "seriesCharas": "금희,샤콘,아우구스타,앙코,유노,카르티시아,카멜리아,파수인",
+    "seriesDate": "2027-01-04",
+    "seriesAdded": "2026-12-29"
+  },
+  {
+    "seriesId": 0,
     "seriesNm": "TCG 카멜리아 대회",
     "seriesUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/TCG 카멜리아 대회_중국_2026-11-14/mainTheme.webp",
     "seriesCountry": "중국",

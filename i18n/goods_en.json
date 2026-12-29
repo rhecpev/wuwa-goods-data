@@ -1,4 +1,4 @@
-{"version": 202612252109, "goods": {
+{"version": 202612291321, "goods": {
  "1": ["Plush", "Single", "59 CNY"],
  "2": ["Plush keychain", "Single", "39 CNY"],
  "3": ["Laser ticket", "Bonus gift", "Bonus gift"],
@@ -4872,6 +4872,8 @@
  "4249": ["Acrylic stand", "Single", "880 JPY"],
  "4250": ["Can badge", "Single", "440 JPY"],
  "4251": ["Photo card", "Single", "330 JPY"],
+ "9017": ["Sticker", "With purchase of 60 CNY or more", "Gift"],
+ "9018": ["Clear file", "Gift", "Event participation"],
  "7623": ["Card", "PR 2star", "Bonus gift"],
  "7624": ["Card", "PR 2star", "Bonus gift"],
  "7625": ["Card", "PR 2star", "Bonus gift"],

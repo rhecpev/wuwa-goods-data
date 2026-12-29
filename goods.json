@@ -58477,6 +58477,30 @@
   },
   {
     "goodsId": 0,
+    "goodsUid": 9017,
+    "goodsReleaseDate": "2027-01-04",
+    "goodsSeries": "TCG 2탄 선행 체험회",
+    "goodsPrice": "증정품",
+    "goodsChara": "샤콘,금희,파수인,앙코,카멜리아,카르티시아,아우구스타,유노",
+    "goodsCategory": "스티커",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/TCG 2탄 선행 체험회_중국_2027-01-04/goods/샤콘,금희,파수인,앙코,카멜리아,카르티시아,아우구스타,유노_스티커_증정품_60위안이상구매.webp",
+    "goodsMemo": "60위안이상구매"
+  },
+  {
+    "goodsId": 0,
+    "goodsUid": 9018,
+    "goodsReleaseDate": "2027-01-04",
+    "goodsSeries": "TCG 2탄 선행 체험회",
+    "goodsPrice": "행사참여",
+    "goodsChara": "카르티시아",
+    "goodsCategory": "클리어파일",
+    "goodsIsGotten": false,
+    "goodsUrl": "https://raw.githubusercontent.com/rhecpev/wuwa-goods-data/refs/heads/main/picture/TCG 2탄 선행 체험회_중국_2027-01-04/goods/카르티시아_클리어파일_행사참여_증정품.webp",
+    "goodsMemo": "증정품"
+  },
+  {
+    "goodsId": 0,
     "goodsUid": 7623,
     "goodsReleaseDate": "2026-11-14",
     "goodsSeries": "TCG 카멜리아 대회",
